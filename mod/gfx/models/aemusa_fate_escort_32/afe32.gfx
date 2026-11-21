@@ -1,0 +1,42 @@
+# 择途级32槽独立网格；二进制资源只留本地。
+objectTypes = {
+  pdxmesh = {
+    name = "afe32_bow_mesh"
+    file = "gfx/models/aemusa_fate_escort_32/afe32_bow.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "afe32_bow"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+  pdxmesh = {
+    name = "afe32_mid_mesh"
+    file = "gfx/models/aemusa_fate_escort_32/afe32_mid.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "afe32_mid"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+  pdxmesh = {
+    name = "afe32_stern_mesh"
+    file = "gfx/models/aemusa_fate_escort_32/afe32_stern.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "afe32_stern"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+}

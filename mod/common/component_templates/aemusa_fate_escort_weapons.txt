@@ -1,0 +1,46 @@
+# 择途级专用T适配：本机4.5.4泰坦光束数值，由结局后的P05解锁；复用现有银紫细束表现。
+# 不授予唯一旗舰身份，不修改原版或旗舰的武器白名单。
+weapon_component_template = {
+	key = "AEMUSA_FATE_ESCORT_T_BEAM"
+	size = titanic
+	type = instant
+	prio_projectile = yes
+	icon = "GFX_ship_part_perdition_beam"
+	icon_frame = 1
+	component_set = "PERDITION_BEAM"
+	projectile_gfx = "aemusa_constancy_beam"
+	prerequisites = { "tech_aemusa_fate_escort_weapons" }
+	potential = {
+		is_ship_size = aemusa_fate_escort
+		from = {
+			aemusa_fate_hull_available = yes
+			aemusa_fate_reward_available = yes
+		}
+	}
+	damage = { min = 5000 max = 10000 }
+	windup = { min = 30 max = 120 }
+	total_fire_time = 180
+	power = -500
+	hull_damage = 1.25
+	shield_damage = 0.75
+	armor_damage = 1.50
+	range = 250
+	accuracy = 0.85
+	tracking = 0
+	# 沿用原版泰坦光束的默认射界，炮击电脑拉开距离时仍能从固定挂点发射。
+	use_ship_main_target = no
+	tags = { weapon_type_energy weapon_role_artillery t_slot }
+	ai_tags = { weapon_role_artillery artillery }
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = @titanic_t6_cost
+			rare_crystals = @titanic_t6_rare
+		}
+		upkeep = {
+			energy = @titanic_t6_upkeep_energy
+			alloys = @titanic_t6_upkeep_alloys
+		}
+	}
+	ai_weight = { weight = 10 }
+}

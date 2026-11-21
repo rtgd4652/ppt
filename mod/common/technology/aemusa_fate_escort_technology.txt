@@ -1,0 +1,23 @@
+# P05/P06为命运主宰尾声后的个人军备研究，独立于公共80项科技。
+# 只解锁择途级组件；不授予旗舰身份、不发舰、不免除正常建造与维护。
+tech_aemusa_fate_escort_weapons = {
+	area = physics
+	tier = 5
+	category = { particles }
+	cost = 18000
+	weight = 100
+	icon = "tech_artifact_tarot_calculation"
+	prerequisites = { "tech_aemusa_fate_hull_interface" }
+	potential = { aemusa_fate_reward_available = yes }
+}
+
+tech_aemusa_fate_escort_power = {
+	area = engineering
+	tier = 5
+	category = { voidcraft }
+	cost = 18000
+	weight = 100
+	icon = "tech_artifact_destiny_lord"
+	prerequisites = { "tech_aemusa_fate_hull_interface" }
+	potential = { aemusa_fate_reward_available = yes }
+}

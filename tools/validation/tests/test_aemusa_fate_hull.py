@@ -15,6 +15,14 @@ TECHNOLOGY = load('mod/common/technology/aemusa_fate_hull_technology.txt')[TECH]
 SHIP = load('mod/common/ship_sizes/aemusa_fate_escort.txt')[SIZE]
 TRIGGERS = load('mod/common/scripted_triggers/aemusa_fate_hull_triggers.txt')
 PARTS = public.components('aemusa_fate_escort_components.txt')
+ARRAY_REACTOR = PARTS.pop('AEMUSA_FATE_ESCORT_ARRAY_REACTOR')
+WEAPON = public.components('aemusa_fate_escort_weapons.txt')['AEMUSA_FATE_ESCORT_T_BEAM']
+POST_TECHS = load('mod/common/technology/aemusa_fate_escort_technology.txt')
+REWARDS = load('mod/common/scripted_triggers/aemusa_fate_reward_triggers.txt')
+RESEARCH = load('mod/common/scripted_effects/aemusa_fate_reward_effects.txt')['aemusa_fate_reward_research']
+REWARD_EVENTS = {scalar(e.value, 'id'): e.value for e in parse(
+    (ROOT / 'mod/events/aemusa_fate_reward_events.txt').read_text(encoding='utf-8')) if isinstance(e.value, list)}
+EPILOGUE = 'aemusa_ms_country_settlement_epilogue_done'
 SECTIONS = {scalar(e.value, 'key'): e.value for e in parse(
     (ROOT / 'mod/common/section_templates/aemusa_fate_escort_sections.txt').read_text(encoding='utf-8'))}
 
@@ -31,10 +39,22 @@ class World(public.World):
         self.ledger = ledger
 
     def term(self, entry, obj, ctx, prev):
+        if entry.key == 'last_increased_tech':
+            return obj.get('last_tech') == entry.value
+        if entry.key == 'aemusa_fate_reward_available':
+            result = obj is self.countries['A'] and self.ledger.condition(REWARDS[entry.key])
+            return result == (entry.value == 'yes')
         if entry.key == 'aemusa_personal_research_eligible':
             result = obj is self.countries['A'] and self.ledger.condition(personal.PERSONAL[entry.key])
             return result == (entry.value == 'yes')
         return super().term(entry, obj, ctx, prev)
+
+    def execute(self, entries, obj, ctx, prev=None):
+        # 只记录正式效果请求登记的科技；不模拟原生研究UI、抽取或耗时。
+        if len(entries) == 1 and entries[0].key == 'add_research_option':
+            obj.setdefault('research_options', set()).add(entries[0].value)
+            return
+        return super().execute(entries, obj, ctx, prev)
 
     def may_research(self):
         country = self.countries['A']
@@ -54,7 +74,7 @@ class World(public.World):
 
 class FateHullTests(unittest.TestCase):
     def setUp(self):
-        self.enterContext(patch.dict(finale.TRIGGERS, personal.PERSONAL))
+        self.enterContext(patch.dict(finale.TRIGGERS, {**personal.PERSONAL, **REWARDS}))
         self.enterContext(patch.dict(foundation.TRIGGERS,
                                     {**public.supply.TRIGGERS, **public.TRIGGERS, **TRIGGERS}))
         ledger = personal.accepted()
@@ -139,8 +159,8 @@ class FateHullTests(unittest.TestCase):
         self.assertTrue(self.w.may_fit(public.PARTS['ARTIFACT_STRATEGIC_REACTOR'], public.SIZE))
 
     def test_regular_sections_exist_before_x_weapon_research(self):
-        ready = [s for s in SECTIONS.values()
-                 if prerequisites_met(child(s, 'prerequisites', []), self.a['techs'])]
+        ready = [s for key, s in SECTIONS.items()
+                 if '_ARRAY_' not in key and prerequisites_met(child(s, 'prerequisites', []), self.a['techs'])]
         self.assertEqual({scalar(s, 'fits_on_slot') for s in ready}, {'bow', 'mid', 'stern'})
         self.assertEqual(len(ready), 3)
         self.assertEqual(sum(e.key == 'component_slot' for s in ready for e in s), 6)
@@ -149,9 +169,68 @@ class FateHullTests(unittest.TestCase):
         self.assertFalse(prerequisites_met(child(spinal, 'prerequisites'), self.a['techs']))
         self.a['techs'].add('tech_energy_lance_1')
         self.assertTrue(prerequisites_met(child(spinal, 'prerequisites'), self.a['techs']))
-        for section in SECTIONS.values():
+        for key, section in SECTIONS.items():
+            if '_ARRAY_' in key:
+                continue
             self.assertEqual(scalar(section, 'ship_size'), SIZE)
             self.assertTrue(all('titanic' not in str(e.value) for e in section if e.key == 'component_slot'))
+
+    def test_array_complete_loadout_and_legacy_slot_names(self):
+        from collections import Counter
+        new = [s for key, s in SECTIONS.items() if '_ARRAY_' in key]
+        self.assertEqual(len(new), 3)
+        counts = Counter(scalar(e.value, 'template') for section in new
+                         for e in section if e.key == 'component_slot')
+        self.assertEqual(counts, {'invisible_titanic_fixed': 4, 'large_turret': 12,
+                                  'medium_turret': 8, 'point_defence_turret': 8})
+        for section in new:
+            slots = [e.value for e in section if e.key == 'component_slot']
+            for field in ('name', 'locatorname'):
+                self.assertEqual(len({scalar(s, field) for s in slots}), len(slots))
+        self.assertEqual(sum(int(scalar(s, 'large_utility_slots') or 0) for s in new), 8)
+        self.assertEqual(sum(int(scalar(s, 'aux_utility_slots') or 0) for s in new), 2)
+        self.assertEqual(scalar(PARTS['AEMUSA_FATE_ESCORT_REACTOR'], 'power'), '3200')
+
+    def test_post_ending_research_gates_components_and_excludes_flagship(self):
+        self.w.ledger.flags.discard(EPILOGUE)
+        for tech, part in zip(POST_TECHS, (WEAPON, ARRAY_REACTOR)):
+            self.a['techs'].add(tech)
+            self.assertFalse(self.w.condition(child(POST_TECHS[tech], 'potential'), self.a, {}))
+            self.assertFalse(self.w.may_fit(part))
+        self.w.ledger.flags.add(EPILOGUE)
+        for tech, part in zip(POST_TECHS, (WEAPON, ARRAY_REACTOR)):
+            self.assertTrue(self.w.may_fit(part))
+            self.assertFalse(self.w.may_fit(part, 'aemusa_reality_flagship'))
+            self.assertFalse(self.w.may_fit(part, 'titan'))
+            self.a['techs'].remove(tech)
+            self.assertFalse(self.w.may_fit(part))
+            self.a['techs'].add(tech)
+        self.a['techs'].remove(TECH)
+        self.assertFalse(self.w.may_fit(WEAPON))
+        self.assertFalse(self.w.may_fit(ARRAY_REACTOR))
+
+    def test_fixed_research_branches_and_callback_do_not_complete_tech(self):
+        self.w.ledger.flags.add(EPILOGUE)
+        for known, expected in [
+            (set(), {personal.TECH}),
+            ({personal.TECH}, {TECH}),
+            ({personal.TECH, TECH}, set(POST_TECHS)),
+            ({personal.TECH, TECH, next(iter(POST_TECHS))}, set(list(POST_TECHS)[1:])),
+            ({personal.TECH, TECH, *POST_TECHS}, set()),
+        ]:
+            self.a['techs'] = set(known)
+            self.a['research_options'] = set()
+            self.w.execute(RESEARCH, self.a, {})
+            self.w.execute(RESEARCH, self.a, {})
+            self.assertEqual(self.a['research_options'], expected)
+            self.assertEqual(self.a['techs'], known)
+        callback = child(REWARD_EVENTS['aemusa_fate_reward.4'], 'trigger')
+        for tech, allowed in [(personal.TECH, True), (TECH, True), ('tech_lasers_1', False)]:
+            self.a['last_tech'] = tech
+            self.assertEqual(self.w.condition(callback, self.a, {}), allowed)
+        self.w.ledger.flags.discard(EPILOGUE)
+        self.a['last_tech'] = TECH
+        self.assertFalse(self.w.condition(callback, self.a, {}))
 
 
 if __name__ == '__main__':

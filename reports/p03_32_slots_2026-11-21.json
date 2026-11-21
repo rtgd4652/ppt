@@ -1,0 +1,30 @@
+{
+  "base_commit": "8a1886e",
+  "slots": {
+    "T": 4,
+    "L": 12,
+    "M": 8,
+    "P": 8
+  },
+  "legacy_section_ast_unchanged": true,
+  "unique_weapon_positions": 32,
+  "exported_locator_match": true,
+  "triangles": 11164,
+  "power_example": {
+    "reactor": 6500,
+    "weapons": {
+      "PERDITION_BEAM_TITAN": -500.0,
+      "LARGE_PLASMA_3": -107.0,
+      "MEDIUM_PLASMA_3": -47.0,
+      "POINT_DEFENCE_3": -10.0
+    },
+    "large_hyper_shields": 8,
+    "core_draw": 395,
+    "used": 5575.0,
+    "remaining": 925.0
+  },
+  "static": "pass",
+  "targeted_tests": 9,
+  "runtime": "pending",
+  "media": "local_only"
+}

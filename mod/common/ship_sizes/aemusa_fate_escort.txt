@@ -1,5 +1,5 @@
 # 择途级：P03 独立个人重舰，走正常设计、付费建造和改装，不取得唯一旗舰的身份或复原权。
-# 首版复用已接入的中庭级实体作表现占位；这是新舰种代码，不是已制作独立舰模。
+# 装配根沿用公共无网格实体；32槽区段使用独立本地模型，旧区段保留原模型。
 aemusa_fate_escort = {
 	entity = "ccv04_strategic_cruiser_entity"
 	use_shipnames_from = battleship
@@ -73,7 +73,7 @@ aemusa_fate_escort = {
 			}
 		}
 	}
-	# 舰体2000加三段1000/1000/800合金，X舰首另加200；武器、防护和必需核心照价计费。
+	# 舰体2000合金；旧三段1000/1000/800，新阵列三段1800/1800/1400；组件另计。
 	resources = {
 		category = ships
 		cost = { alloys = 2000 }

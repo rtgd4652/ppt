@@ -1,4 +1,4 @@
-# 旧档打开通讯时补发固定研究。取得 P01 后才开放 P03 固定选项。
+# 旧档打开通讯时补发固定研究。P01 → P03 → P05/P06并列，调用入口均复核尾声资格。
 aemusa_fate_reward_research = {
 	if = {
 		limit = { NOT = { has_technology = "tech_aemusa_possibility_branch_modeling" } }
@@ -7,6 +7,17 @@ aemusa_fate_reward_research = {
 	else_if = {
 		limit = { NOT = { has_technology = "tech_aemusa_fate_hull_interface" } }
 		add_research_option = tech_aemusa_fate_hull_interface
+	}
+	# 两项结局军备并列开放，不替代另一学科的选项，也不直接完成研究。
+	else = {
+		if = {
+			limit = { NOT = { has_technology = "tech_aemusa_fate_escort_weapons" } }
+			add_research_option = tech_aemusa_fate_escort_weapons
+		}
+		if = {
+			limit = { NOT = { has_technology = "tech_aemusa_fate_escort_power" } }
+			add_research_option = tech_aemusa_fate_escort_power
+		}
 	}
 }
 

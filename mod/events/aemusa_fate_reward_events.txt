@@ -112,13 +112,16 @@ country_event = {
 	}
 }
 
-# P01 研究完成时开放 P03 的固定工程学选项。
+# P01完成时登记P03，P03完成时并列登记武器与供能研究。
 country_event = {
 	id = aemusa_fate_reward.4
 	hide_window = yes
 	is_triggered_only = yes
 	trigger = {
-		last_increased_tech = "tech_aemusa_possibility_branch_modeling"
+		OR = {
+			last_increased_tech = "tech_aemusa_possibility_branch_modeling"
+			last_increased_tech = "tech_aemusa_fate_hull_interface"
+		}
 		aemusa_fate_reward_available = yes
 	}
 	immediate = { aemusa_fate_reward_research = yes }

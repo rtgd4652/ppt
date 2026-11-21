@@ -1642,7 +1642,7 @@
         "prerequisites": [
           "P01"
         ],
-        "capability": "解锁独立择途级重舰、基础6L或可选1X+4L构型及五类专用核心。正常付费建造、改装与承担战损，公共舰体定型及运行工业只在建造时单向核对，不替代主线唯一旗舰。",
+        "capability": "独立择途级三段阵列4T+12L+8M+8P，旧6L或1X+4L构型保留。五类基础核心由P03开放，专用T炮和6500核心分别由P05/P06解锁。正常付费建造、改装和承担战损，不替代唯一旗舰。",
         "implementation_key": "tech_aemusa_fate_hull_interface",
         "research_cost": 18000,
         "weight": 100,
@@ -1653,19 +1653,31 @@
           "naval_capacity": 60,
           "hull_points": 12000,
           "base_build_days": 1080,
-          "hull_and_sections_alloys": {"standard": 4800, "spinal": 5000},
+          "hull_and_sections_alloys": {
+            "standard": 4800,
+            "spinal": 5000,
+            "array": 7000
+          },
           "core_components": 5,
           "native_construction": true,
           "resurrection": false,
-          "model_status": "public_model_in_production_independent_six_large_model_seen_in_game",
-          "balance_status": "initial_values_pending_runtime"
+          "model_status": "array_local_independent_mesh_exported_runtime_pending_legacy_unchanged",
+          "balance_status": "initial_values_pending_runtime",
+          "array_weapon_slots": {
+            "T": 4,
+            "L": 12,
+            "M": 8,
+            "P": 8
+          }
         },
         "status": "implemented_static_passed",
         "runtime_status": "six_large_design_build_same_ship_refit_passed",
         "runtime_limits": "研究与工业前置受控。基础6L设计已保存，五类专用核心均有实装；正常船坞实扣6502合金建成舰船2940，改装后同一舰采用设计3130。自然抽取、实弹与平衡待验。",
         "runtime_report": "reports/p03_designer_runtime_2026-11-18.md",
         "decision_date": "2026-11-15",
-        "report": "reports/aemusa_personal_hull_2026-11-15.md"
+        "report": "reports/aemusa_personal_hull_2026-11-15.md",
+        "array_report": "reports/p03_32_slots_2026-11-21.md",
+        "array_runtime_status": "pending"
       },
       {
         "id": "P04",
@@ -1681,8 +1693,14 @@
         "weight": 100,
         "consumer": "decision_aemusa_choose_world_former_climate",
         "recipes": {
-          "pc_arid": {"energy": 1500, "rare_crystals": 100},
-          "pc_arctic": {"energy": 1500, "exotic_gases": 100}
+          "pc_arid": {
+            "energy": 1500,
+            "rare_crystals": 100
+          },
+          "pc_arctic": {
+            "energy": 1500,
+            "exotic_gases": 100
+          }
         },
         "status": "implemented_static_passed",
         "runtime_status": "arid_and_arctic_planetary_decisions_passed_controlled_research",
@@ -1690,9 +1708,43 @@
         "runtime_report": "reports/engineering_world_runtime_2026-11-11.md",
         "runtime_save": "temp/world_native_20261121/evidence/arctic_settled_2299.12.13.sav",
         "report": "reports/aemusa_world_former_climates_2026-11-10.md"
+      },
+      {
+        "id": "P05",
+        "name": "择途主炮适配",
+        "area": "physics",
+        "tier": 5,
+        "prerequisites": [
+          "P03"
+        ],
+        "entry": "合法命运主宰结局且尾声完成",
+        "capability": "择途级专用T炮，原版炼狱射线数值和正常制造维护。",
+        "implementation_key": "tech_aemusa_fate_escort_weapons",
+        "research_cost": 18000,
+        "weight": 100,
+        "status": "implemented_static_passed",
+        "runtime_status": "pending",
+        "report": "reports/p03_32_slots_2026-11-21.md"
+      },
+      {
+        "id": "P06",
+        "name": "择途阵列供能",
+        "area": "engineering",
+        "tier": 5,
+        "prerequisites": [
+          "P03"
+        ],
+        "entry": "合法命运主宰结局且尾声完成",
+        "capability": "6500供能的择途阵列核心；旧3200核心保留。",
+        "implementation_key": "tech_aemusa_fate_escort_power",
+        "research_cost": 18000,
+        "weight": 100,
+        "status": "implemented_static_passed",
+        "runtime_status": "pending",
+        "report": "reports/p03_32_slots_2026-11-21.md"
       }
     ],
-    "difficulty": "四项个人研究均已实现。现有样本采用受控研究，分别验证了工坊比较、在途升级效果、基础择途级造舰改装和两种气候决议。自然抽取与各节点的未验步骤单列。",
+    "difficulty": "六项个人研究已实现；P05/P06为尾声后P03的并列固定选项。此前代表实机证据保留，新32槽与两项军备科研运行待验。",
     "asset_boundary": "不计入80项公共研究或27类公共建筑；人物组合不恢复。"
   },
   "buildings": [

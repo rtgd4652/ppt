@@ -1,5 +1,5 @@
-# 择途级独立区段，首版沿用公共三段表现占位。X舰首只复用已存在的XL定位器。
-# 基础6L构型不依赖X武器；主炮构型为1X+4L，不提供新武器科技或任何T槽。
+# 旧6L及1X+4L区段保留原键、槽名和实体，供既有存档与混装改装使用。
+# 新32槽完整构型使用下方ARRAY三段：4T+12L+8M+8P；防护8L、辅助2A另计。
 ship_section_template = {
 	key = "AEMUSA_FATE_ESCORT_BOW"
 	ship_size = aemusa_fate_escort
@@ -100,4 +100,206 @@ ship_section_template = {
 	}
 	aux_utility_slots = 2
 	resources = { category = ship_sections cost = { alloys = 800 } }
+}
+
+# 32槽构型：BOW，武器数量 8。
+ship_section_template = {
+	key = "AEMUSA_FATE_ESCORT_ARRAY_BOW"
+	ship_size = aemusa_fate_escort
+	fits_on_slot = bow
+	should_draw_components = yes
+	entity = "afe32_bow_entity"
+	icon = "GFX_ship_part_core_bow"
+	ai_tags = { artillery }
+	ai_weight = { weight = 100 }
+	component_slot = {
+		name = "TITANIC_GUN_01"
+		template = "invisible_titanic_fixed"
+		locatorname = "t_gun_01"
+	}
+	component_slot = {
+		name = "TITANIC_GUN_02"
+		template = "invisible_titanic_fixed"
+		locatorname = "t_gun_02"
+	}
+	component_slot = {
+		name = "TITANIC_GUN_03"
+		template = "invisible_titanic_fixed"
+		locatorname = "t_gun_03"
+	}
+	component_slot = {
+		name = "TITANIC_GUN_04"
+		template = "invisible_titanic_fixed"
+		locatorname = "t_gun_04"
+	}
+	component_slot = {
+		name = "LARGE_GUN_01"
+		template = "large_turret"
+		locatorname = "large_gun_01"
+	}
+	component_slot = {
+		name = "LARGE_GUN_02"
+		template = "large_turret"
+		locatorname = "large_gun_02"
+	}
+	component_slot = {
+		name = "LARGE_GUN_03"
+		template = "large_turret"
+		locatorname = "large_gun_03"
+	}
+	component_slot = {
+		name = "LARGE_GUN_04"
+		template = "large_turret"
+		locatorname = "large_gun_04"
+	}
+	large_utility_slots = 4
+	resources = { category = ship_sections cost = { alloys = 1800 } }
+}
+
+# 32槽构型：MID，武器数量 14。
+ship_section_template = {
+	key = "AEMUSA_FATE_ESCORT_ARRAY_MID"
+	ship_size = aemusa_fate_escort
+	fits_on_slot = mid
+	should_draw_components = yes
+	entity = "afe32_mid_entity"
+	icon = "GFX_ship_part_core_mid"
+	ai_tags = { artillery }
+	ai_weight = { weight = 100 }
+	component_slot = {
+		name = "LARGE_GUN_01"
+		template = "large_turret"
+		locatorname = "large_gun_01"
+	}
+	component_slot = {
+		name = "LARGE_GUN_02"
+		template = "large_turret"
+		locatorname = "large_gun_02"
+	}
+	component_slot = {
+		name = "LARGE_GUN_03"
+		template = "large_turret"
+		locatorname = "large_gun_03"
+	}
+	component_slot = {
+		name = "LARGE_GUN_04"
+		template = "large_turret"
+		locatorname = "large_gun_04"
+	}
+	component_slot = {
+		name = "LARGE_GUN_05"
+		template = "large_turret"
+		locatorname = "large_gun_05"
+	}
+	component_slot = {
+		name = "LARGE_GUN_06"
+		template = "large_turret"
+		locatorname = "large_gun_06"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_01"
+		template = "medium_turret"
+		locatorname = "medium_gun_01"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_02"
+		template = "medium_turret"
+		locatorname = "medium_gun_02"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_03"
+		template = "medium_turret"
+		locatorname = "medium_gun_03"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_04"
+		template = "medium_turret"
+		locatorname = "medium_gun_04"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_01"
+		template = "point_defence_turret"
+		locatorname = "point_defence_01"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_02"
+		template = "point_defence_turret"
+		locatorname = "point_defence_02"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_03"
+		template = "point_defence_turret"
+		locatorname = "point_defence_03"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_04"
+		template = "point_defence_turret"
+		locatorname = "point_defence_04"
+	}
+	large_utility_slots = 4
+	resources = { category = ship_sections cost = { alloys = 1800 } }
+}
+
+# 32槽构型：STERN，武器数量 10。
+ship_section_template = {
+	key = "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+	ship_size = aemusa_fate_escort
+	fits_on_slot = stern
+	should_draw_components = yes
+	entity = "afe32_stern_entity"
+	icon = "GFX_ship_part_core_stern"
+	ai_tags = { artillery }
+	ai_weight = { weight = 100 }
+	component_slot = {
+		name = "LARGE_GUN_01"
+		template = "large_turret"
+		locatorname = "large_gun_01"
+	}
+	component_slot = {
+		name = "LARGE_GUN_02"
+		template = "large_turret"
+		locatorname = "large_gun_02"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_01"
+		template = "medium_turret"
+		locatorname = "medium_gun_01"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_02"
+		template = "medium_turret"
+		locatorname = "medium_gun_02"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_03"
+		template = "medium_turret"
+		locatorname = "medium_gun_03"
+	}
+	component_slot = {
+		name = "MEDIUM_GUN_04"
+		template = "medium_turret"
+		locatorname = "medium_gun_04"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_01"
+		template = "point_defence_turret"
+		locatorname = "point_defence_01"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_02"
+		template = "point_defence_turret"
+		locatorname = "point_defence_02"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_03"
+		template = "point_defence_turret"
+		locatorname = "point_defence_03"
+	}
+	component_slot = {
+		name = "POINT_DEFENCE_04"
+		template = "point_defence_turret"
+		locatorname = "point_defence_04"
+	}
+	aux_utility_slots = 2
+	resources = { category = ship_sections cost = { alloys = 1400 } }
 }
