@@ -1028,6 +1028,7 @@ country_event = {
 					which = aemusa_ms_country_chapter_index
 					value = 18
 				}
+				country_event = { id = aemusa_fate_reward.5 }
 				log = "AEMUSA-MS|AWP-09|epilogue_completed"
 				country_event = {
 					id = aemusa_finale.1

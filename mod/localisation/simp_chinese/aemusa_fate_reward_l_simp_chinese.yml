@@ -1,0 +1,13 @@
+﻿l_simp_chinese:
+ aemusa_fate_reward.contact:0 "与爱缪莎谈谈银河的未来"
+ aemusa_fate_reward.title:0 "银河的未来"
+ aemusa_fate_reward.1.desc:0 "危机已经结束。你可以请爱缪莎补充帝国储备，也可以决定银河现有的势力与疆界该如何处置。"
+ aemusa_fate_reward.supply:0 "将有限库存补至仓储上限"
+ aemusa_fate_reward.claim:0 "接管银河全境"
+ aemusa_fate_reward.destroy:0 "毁灭其他势力"
+ aemusa_fate_reward.back:0 "回到通讯"
+ aemusa_fate_reward.cancel:0 "返回，暂不执行"
+ aemusa_fate_reward.2.desc:0 "现有星堡、殖民地和已有所有者的巨构将转归本国，原有殖民人口和设施随领地保留。可设立星堡的空置星系将建立本国前哨。确认后立即执行。"
+ aemusa_fate_reward.2.confirm:0 "确认接管"
+ aemusa_fate_reward.3.desc:0 "其他拥有军事舰队、星堡或殖民地的势力及其他帝国将被销毁。其舰船和殖民地按游戏的势力覆灭规则处理。确认后立即执行。"
+ aemusa_fate_reward.3.confirm:0 "确认毁灭"

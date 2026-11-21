@@ -1,0 +1,134 @@
+namespace = aemusa_fate_reward
+
+country_event = {
+	id = aemusa_fate_reward.1
+	title = aemusa_fate_reward.title
+	desc = aemusa_fate_reward.1.desc
+	is_triggered_only = yes
+	picture = GFX_evt_aemusa_white_night_pavilion
+	trigger = { aemusa_fate_reward_available = yes }
+	immediate = { aemusa_fate_reward_research = yes }
+
+	option = {
+		name = aemusa_fate_reward.supply
+		hidden_effect = {
+			if = {
+				limit = { aemusa_fate_reward_available = yes }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = energy }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = minerals }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = food }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = influence }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = trade }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = consumer_goods }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = alloys }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = volatile_motes }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = exotic_gases }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = rare_crystals }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = sr_living_metal }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = sr_zro }
+				aemusa_fate_reward_fill_stockpile = { RESOURCE = sr_dark_matter }
+				if = {
+					limit = { has_ancrel = yes }
+					aemusa_fate_reward_fill_stockpile = { RESOURCE = minor_artifacts }
+				}
+				if = {
+					limit = { has_astral_planes_dlc = yes }
+					aemusa_fate_reward_fill_stockpile = { RESOURCE = astral_threads }
+				}
+				log = "AEMUSA-FATE|stockpiles_supplied"
+			}
+		}
+	}
+	option = {
+		name = aemusa_fate_reward.claim
+		hidden_effect = {
+			country_event = { id = aemusa_fate_reward.2 }
+		}
+	}
+	option = {
+		name = aemusa_fate_reward.destroy
+		hidden_effect = {
+			country_event = { id = aemusa_fate_reward.3 }
+		}
+	}
+	option = {
+		name = aemusa_fate_reward.back
+		default_hide_option = yes
+		hidden_effect = {
+			country_event = { id = aemusa_dialogue.10 }
+		}
+	}
+}
+
+country_event = {
+	id = aemusa_fate_reward.2
+	title = aemusa_fate_reward.title
+	desc = aemusa_fate_reward.2.desc
+	is_triggered_only = yes
+	picture = GFX_evt_aemusa_white_night_pavilion
+	trigger = { aemusa_fate_reward_available = yes }
+	option = {
+		name = aemusa_fate_reward.2.confirm
+		hidden_effect = {
+			if = {
+				limit = { aemusa_fate_reward_available = yes }
+				aemusa_fate_reward_claim_galaxy = yes
+				log = "AEMUSA-FATE|claim_galaxy"
+			}
+		}
+	}
+	option = {
+		name = aemusa_fate_reward.cancel
+		default_hide_option = yes
+		hidden_effect = {
+			country_event = { id = aemusa_fate_reward.1 }
+		}
+	}
+}
+
+country_event = {
+	id = aemusa_fate_reward.3
+	title = aemusa_fate_reward.title
+	desc = aemusa_fate_reward.3.desc
+	is_triggered_only = yes
+	picture = GFX_evt_aemusa_white_night_pavilion
+	trigger = { aemusa_fate_reward_available = yes }
+	option = {
+		name = aemusa_fate_reward.3.confirm
+		hidden_effect = {
+			if = {
+				limit = { aemusa_fate_reward_available = yes }
+				aemusa_fate_reward_destroy_powers = yes
+				log = "AEMUSA-FATE|destroy_powers"
+			}
+		}
+	}
+	option = {
+		name = aemusa_fate_reward.cancel
+		default_hide_option = yes
+		hidden_effect = {
+			country_event = { id = aemusa_fate_reward.1 }
+		}
+	}
+}
+
+# P01 研究完成时开放 P03 的固定工程学选项。
+country_event = {
+	id = aemusa_fate_reward.4
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		last_increased_tech = "tech_aemusa_possibility_branch_modeling"
+		aemusa_fate_reward_available = yes
+	}
+	immediate = { aemusa_fate_reward_research = yes }
+}
+
+# 尾声结算后只登记研究，奖励菜单由玩家主动打开。
+country_event = {
+	id = aemusa_fate_reward.5
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = { aemusa_fate_reward_available = yes }
+	immediate = { aemusa_fate_reward_research = yes }
+}

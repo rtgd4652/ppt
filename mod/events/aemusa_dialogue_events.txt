@@ -178,6 +178,12 @@ country_event = {
     }
 
     option = {
+        name = aemusa_fate_reward.contact
+        trigger = { aemusa_fate_reward_available = yes }
+        hidden_effect = { country_event = { id = aemusa_fate_reward.1 } }
+    }
+
+    option = {
         name = aemusa_contact.recall_flagship
         trigger = {
             NOT = { exists = event_target:aemusa_leader }

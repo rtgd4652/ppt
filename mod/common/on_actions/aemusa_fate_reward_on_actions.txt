@@ -1,0 +1,4 @@
+# P01 完成后注册 P03 的固定选项。结局资格由事件复核。
+on_tech_increased = {
+	events = { aemusa_fate_reward.4 }
+}

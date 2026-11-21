@@ -1,0 +1,69 @@
+# 旧档打开通讯时补发固定研究。取得 P01 后才开放 P03 固定选项。
+aemusa_fate_reward_research = {
+	if = {
+		limit = { NOT = { has_technology = "tech_aemusa_possibility_branch_modeling" } }
+		add_research_option = tech_aemusa_possibility_branch_modeling
+	}
+	else_if = {
+		limit = { NOT = { has_technology = "tech_aemusa_fate_hull_interface" } }
+		add_research_option = tech_aemusa_fate_hull_interface
+	}
+}
+
+# 已过仓储上限的旧档不参与补给。实际入账由原生资源库存处理。
+aemusa_fate_reward_fill_stockpile = {
+	if = {
+		limit = { resource_stockpile_percent = { resource = $RESOURCE$ value < 1 } }
+		add_resource = { $RESOURCE$ = 100000000 }
+	}
+}
+
+# 逐星系改变控制权。沿用已有星堡、殖民地和巨构，对空置星系建前哨。
+aemusa_fate_reward_claim_galaxy = {
+	every_system = {
+		if = {
+			limit = { exists = starbase }
+			starbase = {
+				if = {
+					limit = { NOT = { is_owned_by = root } }
+					set_owner = root
+				}
+			}
+		}
+		else_if = {
+			limit = { any_system_planet = { is_star = yes } }
+			create_starbase = {
+				owner = root
+				size = starbase_outpost
+			}
+		}
+		every_system_planet_colony = {
+			limit = { NOT = { is_owned_by = root } }
+			set_owner = root
+			set_controller = root
+		}
+		every_system_megastructure = {
+			limit = {
+				exists = owner
+				NOT = { is_owned_by = root }
+			}
+			set_owner = root
+		}
+	}
+}
+
+# 国家作用域。清除拥有领土、殖民地或实际舰队的其他势力。
+aemusa_fate_reward_destroy_powers = {
+	every_country = {
+		limit = {
+			NOT = { is_same_value = root }
+			OR = {
+				any_owned_colony = { always = yes }
+				any_owned_starbase = { always = yes }
+				any_owned_fleet = { is_ship_class = shipclass_military }
+				is_country_type = default
+			}
+		}
+		destroy_country = yes
+	}
+}

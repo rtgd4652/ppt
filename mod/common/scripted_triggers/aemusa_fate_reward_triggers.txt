@@ -1,0 +1,5 @@
+# 只向完成命运主宰路线及尾声的玩家开放终局权能。
+aemusa_fate_reward_available = {
+	aemusa_personal_research_eligible = yes
+	has_country_flag = aemusa_ms_country_settlement_epilogue_done
+}
