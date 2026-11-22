@@ -1038,6 +1038,18 @@ country_event = {
         room = ethic_spaceship_room # 使用原版太空船通讯背景。
     }
 
+    # 法令直接进入此领袖通讯页；结局入口与白夜馆通讯台使用同一资格和奖励页。
+    option = {
+        name = aemusa_fate_reward.contact
+        trigger = { aemusa_fate_reward_available = yes }
+        hidden_effect = {
+            country_event = {
+                id = aemusa_fate_reward.1
+                days = 1 # 沿用跨窗口类型的一日分隔，先关闭领袖故事窗口再打开普通奖励页。
+            }
+        }
+    }
+
     option = {
         name = aemusa_contact.recall_flagship
         trigger = { aemusa_ms_flagship_can_contact_recall = yes }

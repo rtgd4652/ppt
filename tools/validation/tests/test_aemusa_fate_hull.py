@@ -232,6 +232,25 @@ class FateHullTests(unittest.TestCase):
         self.a['last_tech'] = TECH
         self.assertFalse(self.w.condition(callback, self.a, {}))
 
+    def test_both_contact_routes_offer_guarded_reward_page(self):
+        # 读取两个正式通讯页，防止只补白夜馆而漏掉法令直达的领袖通讯页。
+        events = {scalar(e.value, 'id'): e.value for e in parse(
+            (ROOT / 'mod/events/aemusa_dialogue_events.txt').read_text(encoding='utf-8'))
+            if isinstance(e.value, list)}
+        for event_id in ('aemusa_dialogue.3', 'aemusa_dialogue.10'):
+            entry, = [e.value for e in events[event_id] if e.key == 'option'
+                      and scalar(e.value, 'name') == 'aemusa_fate_reward.contact']
+            trigger = child(entry, 'trigger')
+            self.w.ledger.flags.discard(EPILOGUE)
+            self.assertFalse(self.w.condition(trigger, self.a, {}))
+            self.w.ledger.flags.add(EPILOGUE)
+            self.assertTrue(self.w.condition(trigger, self.a, {}))
+            self.assertFalse(self.w.condition(trigger, self.b, {}))
+            call = child(child(entry, 'hidden_effect'), 'country_event')
+            self.assertEqual(scalar(call, 'id'), 'aemusa_fate_reward.1')
+            if event_id == 'aemusa_dialogue.10':
+                self.assertEqual(scalar(call, 'days'), '1')
+
 
 if __name__ == '__main__':
     unittest.main()
