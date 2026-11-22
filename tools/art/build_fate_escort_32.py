@@ -1,4 +1,4 @@
-"""后台生成择途级32槽本地模型。继承11月21日本地候选造型，保留旧模型。"""
+"""后台生成择途级32槽本地模型。继承11月21日造型，炮位分布于舰背、舰腹和两舷。"""
 import json
 import math
 import sys
@@ -19,7 +19,8 @@ ADDON = Path.home() / 'AppData/Roaming/Blender Foundation/Blender/5.1/extensions
 sys.path[:0] = [str(ROOT/'tools/art'), str(ADDON)]
 import bpy
 import bmesh
-from mathutils import Vector
+from mathutils import Vector, Matrix, Euler, Quaternion
+from mathutils.bvhtree import BVHTree
 import build_milestone4_surface as pipeline
 import build_milestone4_graybox as geometry
 from build_endgame_runtime_v03 import runtime_material
@@ -235,55 +236,122 @@ def stern():
 nose('bow',False)
 middle()
 stern()
-# 作者空间：x为左右，s向舰首，z为高度；导出为PDX (x,z,-s)。
+# 作者空间：x为左右，-Y为前向，+Z为舰背；导出PDX坐标为(x,z,y)。
+# 所有旋转只绕舰体纵轴滚转，腹部和侧舷炮座的法线朝外，T炮仍向舰首。
+def hull_bvh(objects):
+    vertices, polygons = [], []
+    for obj in objects:
+        if obj.type != 'MESH':
+            continue
+        offset = len(vertices)
+        vertices.extend(obj.matrix_world @ v.co for v in obj.data.vertices)
+        polygons.extend(tuple(offset+i for i in p.vertices) for p in obj.data.polygons)
+    return BVHTree.FromPolygons(vertices, polygons, all_triangles=False)
+
+base_hull = {part:hull_bvh(list(c.objects)) for part,c in collections.items()}
 layout = {part: [] for part in collections}
-def bank(part, kind, pairs):
-    for s,x,z in pairs:
-        for sign in (-1,1):
-            n = sum(row['kind']==kind for row in layout[part])+1
-            prefix={'T':'t_gun','L':'large_gun','M':'medium_gun','P':'point_defence'}[kind]
-            layout[part].append(dict(kind=kind,name=f'{prefix}_{n:02d}',position=[sign*x,-s,z]))
-bank('bow','T',[(29.5,0.85,1.45),(27.5,2.25,1.45)])
-bank('bow','L',[(10.2,3.8,1.55),(16.4,4.0,1.6)])
-bank('mid','L',[(3.5,4.2,1.65),(-1,4.9,1.75),(-7,4.3,1.65)])
-bank('mid','M',[(2,6.75,1.35),(-5,6.6,1.35)])
-bank('mid','P',[(5.1,2.2,1.35),(-9.1,2.5,1.4)])
-bank('stern','L',[(-13.2,3.0,1.55)])
-bank('stern','M',[(-19,4.4,1.3),(-24,5.5,1.3)])
-bank('stern','P',[(-27,6.2,1.45),(-30,6.3,1.3)])
+roll = {'dorsal':0, 'ventral':math.pi, 'port':-math.pi/2, 'starboard':math.pi/2}
+
+def mount(part, kind, face, station, lateral=0):
+    rotation = Euler((0,roll[face],0), 'XYZ')
+    normal = rotation.to_matrix() @ Vector((0,0,1))
+    origin = Vector((lateral,-station,0))
+    hit, _, _, _ = base_hull[part].ray_cast(origin+normal*50, -normal, 100)
+    assert hit is not None, (part,kind,face,station,lateral,'无承力表面')
+    position = hit+normal*.25
+    index = sum(row['kind']==kind for row in layout[part])+1
+    prefix={'T':'t_gun','L':'large_gun','M':'medium_gun','P':'point_defence'}[kind]
+    row=dict(kind=kind,name=f'{prefix}_{index:02d}',surface=face,
+             position=list(position),rotation_euler=list(rotation),normal=list(normal),
+             forward=list(rotation.to_matrix() @ Vector((0,-1,0))),surface_anchor=list(hit))
+    layout[part].append(row)
+    return row
+
+# T炮后膛在实体前舱落座，长炮道伸向舰首；上下两组纵向错开。
+for face,station,lateral in [('dorsal',20.5,.85),('ventral',18.5,1.35)]:
+    for sign in (-1,1):
+        row=mount('bow','T',face,station,sign*lateral)
+        row['position'][1]-=9.12
+        row['position'][2]+=row['normal'][2]*.40
+        row['muzzle_offset_from_casing']=.12
+# L炮背6/腹6；每组上下纵向错开，避免全部投影到同一条甲板线。
+for sign in (-1,1):
+    mount('bow','L','dorsal',10.2,sign*3.8)
+for sign in (-1,1):
+    mount('bow','L','ventral',16.4,sign*4.0)
+mount('mid','L','dorsal',4.0,0)
+for sign in (-1,1):
+    mount('mid','L','dorsal',-3.5,sign*5.2)
+mount('mid','L','ventral',-7.0,0)
+for sign in (-1,1):
+    mount('mid','L','ventral',1.5,sign*4.7)
+mount('stern','L','dorsal',-13.3,0)
+mount('stern','L','ventral',-17.7,0)
+# M炮沿左右侧舷布置，端面竖直；P炮分散覆盖背、腹和两舷。
+for part,stations in [('mid',(2.5,-4.0)),('stern',(-19.3,-24.6))]:
+    for station in stations:
+        for face in ('port','starboard'):
+            mount(part,'M',face,station)
+for part,upper,lower,side in [('mid',-9.5,4.8,-8.5),('stern',-23.8,-27.5,-29.2)]:
+    mount(part,'P','dorsal',upper)
+    mount(part,'P','ventral',lower)
+    for face in ('port','starboard'):
+        mount(part,'P',face,side)
+
+# 统一用炮座局部坐标造型，之后和定位器使用同一个刚体旋转与平移。
 for part,rows in layout.items():
     for row in rows:
-        x,y,z=row['position']; s=-y; kind=row['kind']
-        geometry.locator(collections[part],row['name'],(x,y,z))
+        position=Vector(row['position']); rotation=Euler(row['rotation_euler'],'XYZ')
+        geometry.locator(collections[part],row['name'],position,rotation)
+        previous=set(collections[part].objects)
+        kind=row['kind']
         if kind=='T':
-            # 四条实体炮道的末端各有一个独立发射口；不与唯一旗舰共用挂点。
-            hull(part,'T炮道护鞘',[(s-9,x,.52,z-.33,.32),(s-2,x,.43,z-.18,.22),
-                                  (s,x,.31,z-.10,.15)],'pearl')
-            hull(part,'T炮道内芯',[(s-8,x,.18,z-.01,.05),(s+.04,x,.18,z-.01,.05)],'violet')
+            hull(part,'T炮道护鞘',[(-9,0,.52,-.33,.32),(-2,0,.43,-.18,.22),
+                                  (0,0,.31,-.10,.15)],'pearl')
+            hull(part,'T炮道内芯',[(-8,0,.18,-.01,.05),(.04,0,.18,-.01,.05)],'violet')
+            # 后膛承力榫与本段实体舰壳重叠连接；炮口比护鞘最前缘伸出0.08。
+            hull(part,'T后膛承力榫',[(-9,0,.48,-.66,.26),(-7.6,0,.43,-.60,.22)],'slate')
+            position += Vector((0,.12,0))
         else:
             radius={'L':1.05,'M':.65,'P':.42}[kind]
-            # 边缘炮台用封闭楔座连到现有舷台，小炮位避免挤占舰桥。
-            hull(part,'炮台承力座',[(s-radius*1.3,x,radius*.6,z-.42,.2),
-                                   (s,x,radius,z-.25,.16),
-                                   (s+radius*1.3,x,radius*.6,z-.42,.2)],'slate')
+            hull(part,'炮台承力座',[(-radius*1.3,0,radius*.6,-.42,.2),
+                                   (0,0,radius,-.25,.16),
+                                   (radius*1.3,0,radius*.6,-.42,.2)],'slate')
             for factor,dz,role in [(1,-.12,'shadow'),(.88,-.06,'pearl'),(.65,-.015,'void')]:
-                points=[(x+radius*factor*math.cos(i*math.tau/16),s+radius*factor*math.sin(i*math.tau/16)) for i in range(16)]
-                plaque(part,'炮位承载环',points,z+dz-.05,z+dz,role)
+                points=[(radius*factor*math.cos(i*math.tau/16),radius*factor*math.sin(i*math.tau/16)) for i in range(16)]
+                plaque(part,'炮位承载环',points,dz-.05,dz,role)
+        transform=Matrix.Translation(position) @ rotation.to_matrix().to_4x4()
+        for obj in set(collections[part].objects)-previous:
+            obj.data.transform(transform)
+            obj.data.update()
 for i,x in enumerate((-6.30,6.30),1):
     geometry.locator(collections['stern'],f'engine_large_{i:02d}',(x,31.22,-.2),(0,0,math.pi))
+
+# 只核对模型几何：T炮口前向与其余炮座法线方向离开本舰，没有宣称实机射界通过。
+whole_hull=hull_bvh([obj for c in collections.values() for obj in c.objects])
+for part,rows in layout.items():
+    for row in rows:
+        direction=Vector(row['forward'] if row['kind']=='T' else row['normal'])
+        start=Vector(row['position'])+direction*.01
+        hit,_,_,distance=whole_hull.ray_cast(start,direction,250)
+        row['outward_clearance']='clear' if hit is None else distance
+        assert hit is None, (part,row['name'],'出射方向被本舰模型遮挡',distance)
 records=[]
 for part,c in collections.items():
-    row=pipeline.export_group(c,export_meshfile,read_meshfile)
+    record=pipeline.export_group(c,export_meshfile,read_meshfile)
     tree=read_meshfile(str(ASSETS/(c.name+'.mesh')))
     actual={n.tag:n.attrib for n in tree.findall('./locator/*')}
-    for mount in layout[part]:
-        x,y,z=mount['position']
-        assert max(abs(a-b) for a,b in zip(actual[mount['name']]['p'],(x,z,y)))<1e-4
-    # 使用本机已验证的原生前向旋转作交叉核对。
-    source=read_meshfile(str(ORIGINAL/'ccv04_runtime_bow_standard.mesh'))
-    native=source.find('./locator/large_gun_01').attrib['q']
-    assert all(abs(sum(a*b for a,b in zip(actual[m['name']]['q'],native)))>.9999 for m in layout[part])
-    records.append(row)
+    for row in layout[part]:
+        x,y,z=row['position']; p=actual[row['name']]['p']; q=actual[row['name']]['q']
+        assert max(abs(a-b) for a,b in zip(p,(x,z,y)))<1e-4
+        native_q=Quaternion((q[3],q[0],q[1],q[2]))
+        native_normal=native_q @ Vector((0,1,0))
+        nx,ny,nz=row['normal']
+        assert (native_normal-Vector((nx,nz,ny))).length<1e-4
+        assert (native_q @ Vector((0,0,-1))-Vector((0,0,-1))).length<1e-4
+        row['pdx_position']=p
+        row['pdx_quaternion_xyzw']=q
+    records.append(record)
 gfx=['# 择途级32槽独立网格；二进制资源只留本地。','objectTypes = {']
 entities=['# 新三段与公共装配根对齐；不覆盖旧6L和X区段。']
 for row in records:
@@ -302,7 +370,7 @@ for row in records:
     entities += ['  state = { name = "death" state_time = 5 looping = no }','}']
 (ASSETS/'afe32.gfx').write_text('\n'.join(gfx+['}'])+'\n',encoding='utf-8')
 (ASSETS/'afe32.asset').write_text('\n'.join(entities)+'\n',encoding='utf-8')
-(HERE/'meshes.json').write_text(json.dumps(dict(meshes=records,layout=layout),indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+(HERE/'meshes.json').write_text(json.dumps(dict(schema_version=2,updated='2026-11-22',author_space='X左右 Y舰尾 Z舰背',pdx_space='X左右 Y舰背 Z舰尾',meshes=records,layout=layout),indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 
 def camera_view(offset,scale):
     scene.camera.location=Vector(offset)
@@ -328,6 +396,8 @@ world.node_tree.nodes['Background'].inputs['Strength'].default_value=.38
 area('左上柔光',(-30,-26,46),43000,38,(.91,.94,1))
 area('暖侧补光',(22,15,34),29000,30,(1,.94,.92))
 area('后方轮廓',(-20,44,21),30000,26,(.60,.67,1))
+area('舰腹柔光',(-28,-24,-40),42000,38,(.91,.94,1))
+area('舰腹侧补',(26,25,-28),26000,30,(.84,.87,1))
 cam=bpy.data.cameras.new('预览正交')
 scene.camera=bpy.data.objects.new(cam.name,cam)
 scene.collection.objects.link(scene.camera)
@@ -355,11 +425,11 @@ out=HERE/'previews'
 out.mkdir(exist_ok=True)
 camera_view((54,-32,42),73)
 bpy.ops.wm.save_as_mainfile(filepath=str(HERE/'择途级_32槽.blend'))
-for view in ('hero','plan'):
+for view,offset,scale in [('hero',(54,-32,42),73),('ventral',(54,-32,-42),73),
+                          ('starboard',(75,0,0),74),('plan',(0,0,75),75)]:
+    camera_view(offset,scale)
     if view=='plan':
-        scene.camera.location=(0,0,75)
         scene.camera.rotation_euler=(0,0,math.pi/2)
-        scene.camera.data.ortho_scale=75
     scene.render.filepath=str(out/(view+'.png'))
     bpy.ops.render.render(write_still=True)
-print('AFE32: 32 weapon locators exported and read back; local blend saved.',flush=True)
+print('AFE32: 32 distributed locators; surface anchors, outward paths and PDX rotations checked.',flush=True)

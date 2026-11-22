@@ -1661,7 +1661,8 @@
           "core_components": 5,
           "native_construction": true,
           "resurrection": false,
-          "model_status": "array_local_independent_mesh_exported_runtime_pending_legacy_unchanged",
+          "model_status": "array_dorsal_ventral_broadside_local_pdx_verified_runtime_pending",
+          "spatial_layout_report": "reports/p03_spatial_layout_2026-11-22.md",
           "balance_status": "initial_values_pending_runtime",
           "array_weapon_slots": {
             "T": 4,

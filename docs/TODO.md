@@ -1,8 +1,10 @@
 # 当前执行清单
 
-更新于 2026-11-21。先读[跨 AI 接手入口](../HANDOFF.md)，全项目状态见[PROJECT_STATUS](PROJECT_STATUS.md)。早期已完成项保存在[历史快照](../project/history/TODO_before_handoff_2026-10-31.md)。
+更新于 2026-11-22。先读[跨 AI 接手入口](../HANDOFF.md)，全项目状态见[PROJECT_STATUS](PROJECT_STATUS.md)。早期已完成项保存在[历史快照](../project/history/TODO_before_handoff_2026-10-31.md)。
 
 ## 当前接手点
+
+- [x] 11月22日三线并行完成立体炮位：T上下2+2、L背腹6+6、M左右4+4、P四面各2；模型与PDX朝向同步，独立32条中心射线及静态通过，旧槽名保持。[本轮](../reports/p03_spatial_layout_2026-11-22.md)
 
 - [x] 11月21日晚完成择途级32槽（4T＋12L＋8M＋8P）独立区段、挂点及本地模型，新增P05武器／P06供能两项结局科研；9项定向与4.5.4静态通过。[本轮](../reports/p03_32_slots_2026-11-21.md)
 - [ ] 集中验证32槽设计保存、P05/P06实际科研登记与完成、旧舰换段改装及实弹。媒体保留本地。

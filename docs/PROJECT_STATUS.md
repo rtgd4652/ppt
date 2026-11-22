@@ -1,8 +1,10 @@
 # PROJECT_STATUS
 
-更新于 2026-11-21。接手以[当前交接](../HANDOFF.md)和[执行清单](TODO.md)为准。阶段验收遵循[开发与验收工作流](DEVELOPMENT_WORKFLOW.md)。早期资料见[整理前快照](../project/history/PROJECT_STATUS_before_handoff_2026-10-31.md)。
+更新于 2026-11-22。接手以[当前交接](../HANDOFF.md)和[执行清单](TODO.md)为准。阶段验收遵循[开发与验收工作流](DEVELOPMENT_WORKFLOW.md)。早期资料见[整理前快照](../project/history/PROJECT_STATUS_before_handoff_2026-10-31.md)。
 
 ## 当前任务与交付层级
+
+11月22日三线并行：择途级立体炮位与本地模型已完成，实际PDX确认背／腹／左右舷分布及前向，32条中心射线无阻挡。保留原槽名和科研／战斗数值，9项定向与总静态通过；实机射界及转动仍待验。[立体布局](../reports/p03_spatial_layout_2026-11-22.md)。
 
 11月21日晚：择途级32槽、独立本地模型及P05/P06结局军备研究已接；9项定向和静态通过，32槽实显／保存、研究实际登记、改装与实弹待验。[本轮记录](../reports/p03_32_slots_2026-11-21.md)。旧6L实机证据继续有效，模型和图片不入Git。
 

@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "base_commit": "30e9864",
+  "section_ast_unchanged": true,
+  "source": "actual_pdx_mesh_binary",
+  "unique_weapon_positions": 32,
+  "weapon_surface_counts": {
+    "T": {
+      "dorsal": 2,
+      "ventral": 2
+    },
+    "L": {
+      "dorsal": 6,
+      "ventral": 6
+    },
+    "M": {
+      "port": 4,
+      "starboard": 4
+    },
+    "P": {
+      "dorsal": 2,
+      "ventral": 2,
+      "port": 2,
+      "starboard": 2
+    }
+  },
+  "normalized_quaternions": true,
+  "normal_matches_surface_and_position": true,
+  "all_locators_forward_minus_z": true,
+  "section_entity_mesh_links": "pass",
+  "author_positions_match_export": true,
+  "clearance_rays": {
+    "count": 32,
+    "blocked": [],
+    "scope": "T forward; L/M/P outward normal"
+  },
+  "triangles": 11308,
+  "runtime": "pending",
+  "limits": [
+    "仅检查炮口或挂点中心射线，未模拟真实炮塔包络或转动",
+    "未启动游戏；实际显示、射界、配装及开火仍待验"
+  ]
+}
