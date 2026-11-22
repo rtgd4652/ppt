@@ -1,0 +1,276 @@
+{
+  "date": "2026-11-22",
+  "game_version": "Cygnus v4.5.4",
+  "production_snapshot": "7348e45",
+  "overall_status": "partial_runtime_evidence_fixture_core_order_error_preserved",
+  "original_source_save": "temp/p03_build_20261119/evidence/p03_refit_2232.01.01.sav",
+  "registration_checkpoint": {
+    "source": "temp/p03_spatial_runtime_20261122/profile/save games/P03_Spatial22/2232.01.01.sav",
+    "preserved": "temp/p03_spatial_runtime_20261122/review/options_registered_2232.01.01.sav",
+    "bytes": 1481322,
+    "game_date": "2232.01.01",
+    "country_id": 0,
+    "zip_integrity": "pass",
+    "new_fixed_options": [
+      "tech_aemusa_fate_escort_power",
+      "tech_aemusa_fate_escort_weapons"
+    ],
+    "p05_p06_researched": false,
+    "original_ship_design_and_loadout_unchanged": true,
+    "owned_design_collection_unchanged": true,
+    "ship_id": 2940,
+    "fleet_id": 1160,
+    "design_id": 3130,
+    "registration": "passed_native_save",
+    "entry": "white_night_hall_to_contact_to_galaxy_future",
+    "direct_edict_fix": "not_loaded_runtime_pending"
+  },
+  "controlled_sample_checkpoint": {
+    "save": "temp/p03_spatial_runtime_20261122/review/sample_core_order_error_2232.01.01.sav",
+    "bytes": 1484138,
+    "saved_local_time": "2026-11-22 10:00:52 Asia/Shanghai",
+    "game_date": "2232.01.01",
+    "country_id": 0,
+    "ship_id": 2946,
+    "fleet_id": 1162,
+    "design_id": 117441791,
+    "design_name": "AE_P03_SPATIAL22",
+    "design_in_player_collection": false,
+    "weapon_slots": {
+      "T": 4,
+      "L": 12,
+      "M": 8,
+      "P": 8
+    },
+    "section_component_count": 42,
+    "large_defense_slots": 8,
+    "auxiliary_slots": 2,
+    "required_components_count": 5,
+    "research": {
+      "tech_aemusa_fate_escort_weapons": true,
+      "tech_aemusa_fate_escort_power": true
+    },
+    "research_source": "controlled_research_technology; native_save_and_on_tech_increased_callback_confirmed",
+    "creation_source": "fixture_create_ship; not_native_shipyard_build",
+    "core_order_error": {
+      "expected_component_sets": [
+        "power_core",
+        "ftl_components",
+        "thruster_components",
+        "sensor_components",
+        "combat_computers"
+      ],
+      "saved_components": [
+        "AEMUSA_FATE_ESCORT_ARRAY_REACTOR",
+        "AEMUSA_FATE_ESCORT_THRUSTER",
+        "AEMUSA_FATE_ESCORT_HYPER_DRIVE",
+        "AEMUSA_FATE_ESCORT_SENSOR",
+        "AEMUSA_FATE_ESCORT_COMPUTER"
+      ],
+      "saved_component_sets": [
+        "power_core",
+        "thruster_components",
+        "ftl_components",
+        "sensor_components",
+        "combat_computers"
+      ],
+      "mismatched_indices_zero_based": [
+        1,
+        2
+      ],
+      "future_fixture_components": [
+        "AEMUSA_FATE_ESCORT_ARRAY_REACTOR",
+        "AEMUSA_FATE_ESCORT_HYPER_DRIVE",
+        "AEMUSA_FATE_ESCORT_THRUSTER",
+        "AEMUSA_FATE_ESCORT_SENSOR",
+        "AEMUSA_FATE_ESCORT_COMPUTER"
+      ],
+      "future_fixture_status": "corrected_on_disk_not_loaded_in_this_sample"
+    }
+  },
+  "player_designs": [
+    {
+      "id": 117441787,
+      "name": "HUMAN1_SHIP_Tsushima",
+      "owned": true,
+      "auto_generated": true,
+      "component_count": 42,
+      "required_components_in_serialized_order": [
+        "AEMUSA_FATE_ESCORT_ARRAY_REACTOR",
+        "AEMUSA_FATE_ESCORT_HYPER_DRIVE",
+        "AEMUSA_FATE_ESCORT_THRUSTER",
+        "AEMUSA_FATE_ESCORT_SENSOR",
+        "AEMUSA_FATE_ESCORT_COMPUTER"
+      ]
+    },
+    {
+      "id": 3130,
+      "name": "HUMAN1_SHIP_Freedom",
+      "owned": true,
+      "auto_generated": false,
+      "component_count": 16,
+      "required_components_in_serialized_order": [
+        "AEMUSA_FATE_ESCORT_REACTOR",
+        "AEMUSA_FATE_ESCORT_HYPER_DRIVE",
+        "AEMUSA_FATE_ESCORT_THRUSTER",
+        "AEMUSA_FATE_ESCORT_SENSOR",
+        "AEMUSA_FATE_ESCORT_COMPUTER"
+      ]
+    }
+  ],
+  "manual_design_save": {
+    "requested_name": "AFE32 Manual22",
+    "found_in_native_save": false,
+    "status": "not_saved"
+  },
+  "legacy_ship": {
+    "ship_id": 2940,
+    "fleet_id": 1160,
+    "design_id": 3130,
+    "loadout_and_cores_unchanged": true
+  },
+  "logs": {
+    "game": "temp/p03_spatial_runtime_20261122/review/sample_core_order_error_game.log",
+    "error": "temp/p03_spatial_runtime_20261122/review/sample_core_order_error_error.log",
+    "runtime_markers": [
+      "[09:38:45][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 15. AE-P03-SPATIAL22|LOAD|original_6L_profile_accepted",
+      "[09:38:45][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 17. AE-P03-SPATIAL22|READ|P05_not_known",
+      "[09:38:45][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 19. AE-P03-SPATIAL22|READ|P06_not_known",
+      "[09:51:13][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 46. AE-P03-SPATIAL22|PASS|both_fixed_options_registered_or_known",
+      "[09:51:13][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 77. AE-P03-SPATIAL22|CALLBACK|P05_on_tech_increased",
+      "[09:51:13][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 50. AE-P03-SPATIAL22|CONTROLLED|P05_instant_grant_requested",
+      "[09:51:13][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 78. AE-P03-SPATIAL22|CALLBACK|P06_on_tech_increased",
+      "[09:51:13][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 55. AE-P03-SPATIAL22|CONTROLLED|P06_instant_grant_requested",
+      "[09:51:13][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_research22_events.txt line: 59. AE-P03-SPATIAL22|PASS|research_and_country_equipment_gates_ready",
+      "[09:51:51][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_visual22_events.txt line: 47. AE-P03-VIS22|CONTROLLED_TECH|tech_shield_rechargers_1",
+      "[09:51:51][effect_impl.cpp:22232]: [2232.1.1] Log effect, file: events/aep03_visual22_events.txt line: 82. AE-P03-VIS22|CREATED_CONTROLLED|ship=庭AFE32 Spatial22|fleet=AFE32 Trial22|weapon_types_and_reactor_present"
+    ],
+    "error_summary": {
+      "missing_workshop_mod_messages": 286,
+      "invalid_timed_modifier_messages": [
+        "[09:38:42][modifier.cpp:3597]: Invalid timed modifier found in file: save games/P03_Spatial22/2232.01.01.sav/gamestate near line: 433762"
+      ]
+    }
+  },
+  "not_claimed": [
+    "natural_research_completion",
+    "manual_32_slot_design_saved",
+    "native_shipyard_build",
+    "original_ship_refit_to_32_slots",
+    "combat_or_weapon_damage",
+    "direct_edict_reward_entry_fix_runtime"
+  ],
+  "next_check": "在新的隔离副本使用正确required_component顺序；保留本错误原档，不重放授予/造舰命令。",
+  "reusable_automatic_design": {
+    "id": 117441787,
+    "name": "HUMAN1_SHIP_Tsushima",
+    "owned": true,
+    "sections": {
+      "bow": "AEMUSA_FATE_ESCORT_ARRAY_BOW",
+      "mid": "AEMUSA_FATE_ESCORT_ARRAY_MID",
+      "stern": "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+    },
+    "components": {
+      "bow": {
+        "TITANIC_GUN_01": "AEMUSA_FATE_ESCORT_T_BEAM",
+        "TITANIC_GUN_02": "AEMUSA_FATE_ESCORT_T_BEAM",
+        "TITANIC_GUN_03": "AEMUSA_FATE_ESCORT_T_BEAM",
+        "TITANIC_GUN_04": "AEMUSA_FATE_ESCORT_T_BEAM",
+        "LARGE_GUN_01": "LARGE_RED_LASER",
+        "LARGE_GUN_02": "LARGE_RED_LASER",
+        "LARGE_GUN_03": "LARGE_RED_LASER",
+        "LARGE_GUN_04": "LARGE_RED_LASER",
+        "LARGE_UTILITY_1": "LARGE_ARMOR_1",
+        "LARGE_UTILITY_2": "LARGE_SHIELD_1",
+        "LARGE_UTILITY_3": "LARGE_ARMOR_1",
+        "LARGE_UTILITY_4": "LARGE_ARMOR_1"
+      },
+      "mid": {
+        "LARGE_GUN_01": "LARGE_RED_LASER",
+        "LARGE_GUN_02": "LARGE_RED_LASER",
+        "LARGE_GUN_03": "LARGE_RED_LASER",
+        "LARGE_GUN_04": "LARGE_RED_LASER",
+        "LARGE_GUN_05": "LARGE_RED_LASER",
+        "LARGE_GUN_06": "LARGE_RED_LASER",
+        "MEDIUM_GUN_01": "MEDIUM_RED_LASER",
+        "MEDIUM_GUN_02": "MEDIUM_RED_LASER",
+        "MEDIUM_GUN_03": "MEDIUM_RED_LASER",
+        "MEDIUM_GUN_04": "MEDIUM_RED_LASER",
+        "POINT_DEFENCE_01": "POINT_DEFENCE_1",
+        "POINT_DEFENCE_02": "POINT_DEFENCE_1",
+        "POINT_DEFENCE_03": "POINT_DEFENCE_1",
+        "POINT_DEFENCE_04": "POINT_DEFENCE_1",
+        "LARGE_UTILITY_1": "LARGE_ARMOR_1",
+        "LARGE_UTILITY_2": "LARGE_SHIELD_1",
+        "LARGE_UTILITY_3": "LARGE_ARMOR_1",
+        "LARGE_UTILITY_4": "LARGE_ARMOR_1"
+      },
+      "stern": {
+        "LARGE_GUN_01": "LARGE_RED_LASER",
+        "LARGE_GUN_02": "LARGE_RED_LASER",
+        "MEDIUM_GUN_01": "MEDIUM_RED_LASER",
+        "MEDIUM_GUN_02": "MEDIUM_RED_LASER",
+        "MEDIUM_GUN_03": "MEDIUM_RED_LASER",
+        "MEDIUM_GUN_04": "MEDIUM_RED_LASER",
+        "POINT_DEFENCE_01": "POINT_DEFENCE_1",
+        "POINT_DEFENCE_02": "POINT_DEFENCE_1",
+        "POINT_DEFENCE_03": "POINT_DEFENCE_1",
+        "POINT_DEFENCE_04": "POINT_DEFENCE_1",
+        "AUX_UTILITY_1": "SHIELD_BOOSTER",
+        "AUX_UTILITY_2": "SHIELD_BOOSTER"
+      }
+    },
+    "component_count": 42,
+    "required_components_in_serialized_order": [
+      "AEMUSA_FATE_ESCORT_ARRAY_REACTOR",
+      "AEMUSA_FATE_ESCORT_HYPER_DRIVE",
+      "AEMUSA_FATE_ESCORT_THRUSTER",
+      "AEMUSA_FATE_ESCORT_SENSOR",
+      "AEMUSA_FATE_ESCORT_COMPUTER"
+    ],
+    "auto_generated": true,
+    "component_totals": {
+      "AEMUSA_FATE_ESCORT_T_BEAM": 4,
+      "LARGE_RED_LASER": 12,
+      "LARGE_ARMOR_1": 6,
+      "LARGE_SHIELD_1": 2,
+      "MEDIUM_RED_LASER": 8,
+      "POINT_DEFENCE_1": 8,
+      "SHIELD_BOOSTER": 2
+    },
+    "power_core": "AEMUSA_FATE_ESCORT_ARRAY_REACTOR",
+    "base_power_output": 6500,
+    "all_required_cores_present": true,
+    "shield_booster_technology_known": true,
+    "reuse_assessment": "已在国家0原生设计集合内，区段42组件和5核心均填齐且核心顺序正确，可优先在设计器选择现有自动设计以减少手填。未验证UI保存或船坞改装；原受控船2946仍引用错误设计117441791，不会因选择本设计而自动修正。此ID只对应已保全的错误现场档，新开分支须以实际新档核对。"
+  },
+  "retry": {
+    "production_snapshot": "71beff6",
+    "local_validation": "10 targeted tests and static check passed",
+    "cold_load": "passed on preserved 2232.01.01 copy",
+    "source_copy": "temp/p03_spatial_retry_20261122/profile/save games/P03_SpatialRetry22/2232.01.01.sav",
+    "native_auto_design": {
+      "id": 117441787,
+      "shown_in_designer": true,
+      "free_power": 3441,
+      "weapon_slots": {
+        "T": 4,
+        "L": 12,
+        "M": 8,
+        "P": 8
+      }
+    },
+    "manual_design": "name entry left designer; no manual design in latest autosave",
+    "latest_checked_autosave": "temp/p03_spatial_retry_20261122/profile/save games/P03_SpatialRetry22/autosave_2233.03.01.sav",
+    "visible_paused_date": "2233.03.24",
+    "continue_from": "2232.01.01 manual starting save",
+    "ordered_fixture": "prepared, not executed",
+    "direct_edict_link": "fixed in code, runtime pending",
+    "remaining": [
+      "manual design save",
+      "direct contact page transition",
+      "native refit",
+      "firing"
+    ]
+  }
+}
