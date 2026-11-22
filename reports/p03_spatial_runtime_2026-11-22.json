@@ -2,7 +2,7 @@
   "date": "2026-11-22",
   "game_version": "Cygnus v4.5.4",
   "production_snapshot": "7348e45",
-  "overall_status": "partial_runtime_evidence_fixture_core_order_error_preserved",
+  "overall_status": "direct_contact_manual_design_native_same_ship_refit_and_representative_live_fire_passed",
   "original_source_save": "temp/p03_build_20261119/evidence/p03_refit_2232.01.01.sav",
   "registration_checkpoint": {
     "source": "temp/p03_spatial_runtime_20261122/profile/save games/P03_Spatial22/2232.01.01.sav",
@@ -301,5 +301,27 @@
     "first_seen_in_progress": "2233.01.11",
     "completion_window": "(2234.04.01,2234.05.01]",
     "completed_manual_save": "temp/p03_spatial_retry_20261122/evidence/refit_complete_2234.05.13.sav"
+  },
+  "original_ship_live_fire": {
+    "controlled_arena": true,
+    "source_refit_save": "temp/p03_spatial_retry_20261122/profile/save games/P03_SpatialRetry22/autosave_2234.05.01.sav",
+    "start": "2234.05.02",
+    "original_ship_id": 2940,
+    "original_fleet_id": 1160,
+    "design_id": 100665475,
+    "target_ship_id": 16778713,
+    "valid_starting_shield": 16600,
+    "shield_broken": "2234.05.23",
+    "target_armor_at_2234_06_05_fraction": 0.80315,
+    "statistics_at_2234_06_01": {
+      "T_hits": 8,
+      "L_hits": 88,
+      "M_hits": 29,
+      "missiles_intercepted_fleet_total": 10,
+      "armor_damage": 7646.2305
+    },
+    "battle_winner": "not_observed",
+    "last_confirmed_pause": "2234.06.17",
+    "evidence": "temp/p03_spatial_fire_timed_20261122/evidence/combat_shield_broken_readback.json"
   }
 }
