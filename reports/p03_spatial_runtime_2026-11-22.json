@@ -272,5 +272,34 @@
       "native refit",
       "firing"
     ]
+  },
+  "normal_entry_and_refit": {
+    "production_snapshot": "71beff6",
+    "direct_contact": {
+      "selected": "2232.01.07",
+      "reward_page_seen_paused": "2232.01.08",
+      "status": "pass"
+    },
+    "manual_design": {
+      "name": "列克星敦",
+      "id": 100665475,
+      "free_power": 3441,
+      "status": "saved_in_player_collection",
+      "save": "temp/p03_spatial_retry_20261122/evidence/manual_design_2232.11.07.sav"
+    },
+    "ship_id": 2940,
+    "fleet_id": 1160,
+    "old_design": 3130,
+    "new_design": 100665475,
+    "queue_item_id": 1291845642,
+    "fees": {
+      "alloys": 12606.3,
+      "exotic_gases": 2,
+      "rare_crystals": 88
+    },
+    "resupply_source": "native post-ending stockpile action at 2233.01.09",
+    "first_seen_in_progress": "2233.01.11",
+    "completion_window": "(2234.04.01,2234.05.01]",
+    "completed_manual_save": "temp/p03_spatial_retry_20261122/evidence/refit_complete_2234.05.13.sav"
   }
 }
