@@ -63,7 +63,7 @@ edict_contact_white_night_pavilion = {
     }
 }
 
-# 通讯法令：打开爱缪莎的职责选择对话。
+# 通讯法令：职责选择、结局通讯与旗舰召回共用入口。
 edict_contact_aemusa = {
     length = 1 # 立即打开对话，一天后可再次启用；避免零时长法令的内阁崩溃。
     icon = "GFX_edict_type_policy" # 临时使用原版占位图标，避免自定义图标 sprite 未注册时崩溃。
@@ -72,8 +72,10 @@ edict_contact_aemusa = {
         OR = {
             exists = event_target:aemusa_leader
             aemusa_ms_flagship_can_contact_recall = yes
+            # 结局通讯读取本国尾声记录，领袖暂不在场时仍可办理。
+            aemusa_fate_reward_available = yes
         }
-        is_ai = no # 只允许玩家手动选择职责。
+        is_ai = no
     }
 
     effect = {
@@ -82,7 +84,7 @@ edict_contact_aemusa = {
             country_event = { id = aemusa_dialogue.10 }
         }
         else = {
-            # 即便领袖已离场，既有授舰记录仍能在联络处办理召回。
+            # 白夜馆通讯台各自核对结局和旗舰召回资格。
             country_event = { id = aemusa_dialogue.3 }
         }
     }

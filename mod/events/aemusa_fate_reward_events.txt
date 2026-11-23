@@ -178,7 +178,14 @@ country_event = {
 		name = aemusa_fate_reward.back
 		default_hide_option = yes
 		hidden_effect = {
-			country_event = { id = aemusa_dialogue.10 }
+			# 领袖不在场时，返回可显示本国结局和召回资格的通讯台。
+			if = {
+				limit = { exists = event_target:aemusa_leader }
+				country_event = { id = aemusa_dialogue.10 }
+			}
+			else = {
+				country_event = { id = aemusa_dialogue.3 }
+			}
 		}
 	}
 }
