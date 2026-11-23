@@ -11,6 +11,10 @@
  aemusa_fate_reward.2.confirm:0 "确认接管"
  aemusa_fate_reward.3.desc:0 "其他拥有军事舰队、星堡或殖民地的势力及其他帝国将被销毁。其舰船和殖民地按游戏的势力覆灭规则处理。确认后立即执行。"
  aemusa_fate_reward.3.confirm:0 "确认毁灭"
+ aemusa_fate_reward.message_title:0 "银河的未来：操作回执"
+ aemusa_fate_reward.message_supply:0 "仓储补给已执行。可在资源栏查看入库后的库存。"
+ aemusa_fate_reward.message_claim:0 "银河接管指令已执行。可在星图查看更新后的领地。"
+ aemusa_fate_reward.message_destroy:0 "其他势力的毁灭指令已执行。可在星图及通讯列表查看结果。"
 
  # 固定科研状态说明：复用既有科技名，不追加设定或直接发放研究。
  aemusa_fate_reward.research.note:0 "固定选项仍需在科技界面选择并完成；打开本页不会直接完成研究。"

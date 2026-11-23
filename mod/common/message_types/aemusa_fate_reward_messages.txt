@@ -1,0 +1,12 @@
+# 结局操作的常规通知，可在消息设置中关闭。
+message_type = {
+	key = "AEMUSA_FATE_REWARD_MESSAGE"
+	name = "aemusa_fate_reward.message_title"
+	icon = "GFX_message_event_completion"
+	icon_frame = 1
+	category = government
+	default_notification = yes
+	default_toast = no
+	default_popup = no
+	default_autopause = no
+}

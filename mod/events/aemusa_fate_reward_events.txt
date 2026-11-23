@@ -159,6 +159,12 @@ country_event = {
 					aemusa_fate_reward_fill_stockpile = { RESOURCE = astral_threads }
 				}
 				log = "AEMUSA-FATE|stockpiles_supplied"
+				create_message = {
+					type = AEMUSA_FATE_REWARD_MESSAGE
+					localization = aemusa_fate_reward.message_supply
+					days = 30
+					target = root
+				}
 			}
 		}
 	}
@@ -204,6 +210,12 @@ country_event = {
 				limit = { aemusa_fate_reward_available = yes }
 				aemusa_fate_reward_claim_galaxy = yes
 				log = "AEMUSA-FATE|claim_galaxy"
+				create_message = {
+					type = AEMUSA_FATE_REWARD_MESSAGE
+					localization = aemusa_fate_reward.message_claim
+					days = 30
+					target = root
+				}
 			}
 		}
 	}
@@ -230,6 +242,12 @@ country_event = {
 				limit = { aemusa_fate_reward_available = yes }
 				aemusa_fate_reward_destroy_powers = yes
 				log = "AEMUSA-FATE|destroy_powers"
+				create_message = {
+					type = AEMUSA_FATE_REWARD_MESSAGE
+					localization = aemusa_fate_reward.message_destroy
+					days = 30
+					target = root
+				}
 			}
 		}
 	}
