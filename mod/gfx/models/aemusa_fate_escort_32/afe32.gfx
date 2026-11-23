@@ -1,8 +1,8 @@
-# 择途级32槽独立网格；二进制资源只留本地。
+# 择途级三档原生LOD；原单档主网格保留，复合文件继承近景几何与全部定位器。
 objectTypes = {
   pdxmesh = {
     name = "afe32_bow_mesh"
-    file = "gfx/models/aemusa_fate_escort_32/afe32_bow.mesh"
+    file = "gfx/models/aemusa_fate_escort_32/afe32_bow_lods.mesh"
     scale = 1.0
     meshsettings = {
       name = "afe32_bow"
@@ -12,10 +12,26 @@ objectTypes = {
       texture_specular = "afe32_hull_properties.dds"
       shader = "PdxMeshShip"
     }
+    meshsettings = {
+      name = "afe32_bow_lod1"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+    meshsettings = {
+      name = "afe32_bow_lod2"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
   }
   pdxmesh = {
     name = "afe32_mid_mesh"
-    file = "gfx/models/aemusa_fate_escort_32/afe32_mid.mesh"
+    file = "gfx/models/aemusa_fate_escort_32/afe32_mid_lods.mesh"
     scale = 1.0
     meshsettings = {
       name = "afe32_mid"
@@ -25,13 +41,45 @@ objectTypes = {
       texture_specular = "afe32_hull_properties.dds"
       shader = "PdxMeshShip"
     }
+    meshsettings = {
+      name = "afe32_mid_lod1"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+    meshsettings = {
+      name = "afe32_mid_lod2"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
   }
   pdxmesh = {
     name = "afe32_stern_mesh"
-    file = "gfx/models/aemusa_fate_escort_32/afe32_stern.mesh"
+    file = "gfx/models/aemusa_fate_escort_32/afe32_stern_lods.mesh"
     scale = 1.0
     meshsettings = {
       name = "afe32_stern"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+    meshsettings = {
+      name = "afe32_stern_lod1"
+      index = 0
+      texture_diffuse = "afe32_hull_diffuse.dds"
+      texture_normal = "afe32_hull_normal.dds"
+      texture_specular = "afe32_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+    meshsettings = {
+      name = "afe32_stern_lod2"
       index = 0
       texture_diffuse = "afe32_hull_diffuse.dds"
       texture_normal = "afe32_hull_normal.dds"

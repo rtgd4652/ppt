@@ -1,0 +1,271 @@
+{
+  "date": "2026-11-23",
+  "mode": "native_loddist_per_shape_lod",
+  "reference": "F:\\steam\\steamapps\\common\\Stellaris\\gfx\\models\\planets\\meteor.mesh",
+  "reference_distances": [
+    0.0,
+    2.3811025619506836,
+    9.524410247802734
+  ],
+  "distances": [
+    0.0,
+    220.0,
+    560.0
+  ],
+  "ratios": [
+    0.5,
+    0.22
+  ],
+  "parts": [
+    {
+      "part": "bow",
+      "file": "afe32_bow_lods.mesh",
+      "levels": [
+        {
+          "level": 0,
+          "triangles": 2392,
+          "bounds": [
+            [
+              -6.0,
+              -1.7086060047149658,
+              -33.70000076293945
+            ],
+            [
+              6.0,
+              1.88086998462677,
+              -5.920000076293945
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.0,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        },
+        {
+          "level": 1,
+          "triangles": 1196,
+          "bounds": [
+            [
+              -6.0,
+              -1.7178282737731934,
+              -33.700279235839844
+            ],
+            [
+              6.0,
+              1.890092372894287,
+              -5.920000076293945
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.0025692854040258836,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        },
+        {
+          "level": 2,
+          "triangles": 526,
+          "bounds": [
+            [
+              -6.0521416664123535,
+              -1.7476568222045898,
+              -33.70760726928711
+            ],
+            [
+              6.0521416664123535,
+              1.9199209213256836,
+              -5.914675235748291
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.010879286228649497,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        }
+      ],
+      "locators": 8,
+      "high_shape_data_unchanged": true,
+      "locator_tree_unchanged": true
+    },
+    {
+      "part": "mid",
+      "file": "afe32_mid_lods.mesh",
+      "levels": [
+        {
+          "level": 0,
+          "triangles": 5136,
+          "bounds": [
+            [
+              -7.03000020980835,
+              -1.7009958028793335,
+              -6.579999923706055
+            ],
+            [
+              7.03000020980835,
+              3.380000114440918,
+              10.5
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.0,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        },
+        {
+          "level": 1,
+          "triangles": 2568,
+          "bounds": [
+            [
+              -7.03000020980835,
+              -1.6909958124160767,
+              -6.579999923706055
+            ],
+            [
+              7.03000020980835,
+              3.3772547245025635,
+              10.5
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.0019681162169740323,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        },
+        {
+          "level": 2,
+          "triangles": 1128,
+          "bounds": [
+            [
+              -7.030000686645508,
+              -1.6867101192474365,
+              -6.580721378326416
+            ],
+            [
+              7.030000686645508,
+              3.344339609146118,
+              10.504011154174805
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.00701840857089438,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        }
+      ],
+      "locators": 14,
+      "high_shape_data_unchanged": true,
+      "locator_tree_unchanged": true
+    },
+    {
+      "part": "stern",
+      "file": "afe32_stern_lods.mesh",
+      "levels": [
+        {
+          "level": 0,
+          "triangles": 3780,
+          "bounds": [
+            [
+              -7.905421733856201,
+              -1.5166352987289429,
+              10.149999618530273
+            ],
+            [
+              7.905421733856201,
+              1.406852126121521,
+              31.26799964904785
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.0,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        },
+        {
+          "level": 1,
+          "triangles": 1890,
+          "bounds": [
+            [
+              -7.905421733856201,
+              -1.5166352987289429,
+              10.149999618530273
+            ],
+            [
+              7.905421733856201,
+              1.406852126121521,
+              31.268001556396484
+            ]
+          ],
+          "bounding_box_relative_deviation": 9.031862061067309e-08,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        },
+        {
+          "level": 2,
+          "triangles": 830,
+          "bounds": [
+            [
+              -7.888113975524902,
+              -1.5103853940963745,
+              10.14968204498291
+            ],
+            [
+              7.8929219245910645,
+              1.3889949321746826,
+              31.246572494506836
+            ]
+          ],
+          "bounding_box_relative_deviation": 0.006108182232989004,
+          "material_channels": [
+            "diff",
+            "n",
+            "spec"
+          ]
+        }
+      ],
+      "locators": 12,
+      "high_shape_data_unchanged": true,
+      "locator_tree_unchanged": true
+    }
+  ],
+  "total_triangles": [
+    11308,
+    5654,
+    2484
+  ],
+  "protected_files_byte_unchanged": [
+    "art/models/aemusa_fate_escort_32/择途级_32槽.blend",
+    "art/models/aemusa_fate_escort_32/meshes.json",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32.asset",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32_bow.mesh",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32_mid.mesh",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32_stern.mesh",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32_hull_diffuse.dds",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32_hull_normal.dds",
+    "mod/gfx/models/aemusa_fate_escort_32/afe32_hull_properties.dds",
+    "art/models/aemusa_fate_escort_32/previews/hero.png",
+    "art/models/aemusa_fate_escort_32/previews/plan.png",
+    "art/models/aemusa_fate_escort_32/previews/starboard.png",
+    "art/models/aemusa_fate_escort_32/previews/ventral.png"
+  ],
+  "weapon_locators": 32,
+  "engine_locators": 2,
+  "source_blend_saved": false,
+  "runtime_lod_distance_status": "pending",
+  "media": "local_only"
+}
