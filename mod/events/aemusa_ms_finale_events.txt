@@ -1670,6 +1670,12 @@ country_event = {
 			}
 		}
 	}
+	# 从公共交接单进入既有结局奖励页，由原资格守卫控制可见性。
+	option = {
+		name = aemusa_finale.210.reward
+		trigger = { aemusa_fate_reward_available = yes }
+		hidden_effect = { country_event = { id = aemusa_fate_reward.1 } }
+	}
 	option = {
 		name = aemusa_finale.210.result
 		trigger = { aemusa_ms_finale_result_recorded = yes }
