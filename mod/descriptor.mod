@@ -6,4 +6,4 @@ tags={
     "Gameplay"
     "Species"
 }
-supported_version="4.4.*"
+supported_version="4.6.*"
