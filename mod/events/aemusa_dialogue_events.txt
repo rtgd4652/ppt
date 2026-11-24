@@ -171,7 +171,7 @@ country_event = {
         }
         hidden_effect = {
             country_event = {
-                id = aemusa_dialogue.10 # 打开既有爱缪莎职业切换事件。
+                id = aemusa_dialogue.11 # 到达时再选择职责对话或白夜馆通讯台。
                 days = 1 # 延后一日打开，避免白夜馆普通事件与领袖故事窗口在同一 UI 栈中连跳。
             }
         }
@@ -387,7 +387,7 @@ country_event = {
         }
         hidden_effect = {
             country_event = {
-                id = aemusa_dialogue.10 # 打开爱缪莎职业通讯。
+                id = aemusa_dialogue.11 # 延迟结束后复核领袖是否仍在场。
                 days = 1 # 延后一日打开领袖故事窗口，规避 UI 栈问题。
             }
         }
@@ -1020,6 +1020,7 @@ country_event = {
 # 通讯对话：由“联络爱缪莎”法令主动触发。
 country_event = {
     id = aemusa_dialogue.10 # 供法令引用的事件 ID。
+    trigger = { exists = event_target:aemusa_leader } # 旧档中已排队的直接调用也不显示失效肖像。
     title = aemusa_dialogue.10.title # 标题本地化键。
     desc = aemusa_dialogue.10.desc # 正文本地化键。
     is_triggered_only = yes # 禁止随机触发，只能由法令调用。
@@ -1080,6 +1081,23 @@ country_event = {
     option = {
         name = aemusa_dialogue.10.goodbye # 不改变职业，关闭通讯。
         default_hide_option = yes # 按 Esc 关闭窗口时默认选择本项。
+    }
+}
+
+# 普通页面与领袖故事窗口之间的延迟入口；必须在到达时而非排队时检查领袖。
+# 领袖已离场则回到不依赖肖像的通讯台，保留合法结局和旗舰召回入口。
+country_event = {
+    id = aemusa_dialogue.11
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { exists = event_target:aemusa_leader }
+            country_event = { id = aemusa_dialogue.10 }
+        }
+        else = {
+            country_event = { id = aemusa_dialogue.3 }
+        }
     }
 }
 

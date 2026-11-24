@@ -55,7 +55,7 @@ aemusa_fate_escort = {
 	}
 	possible_construction = {
 		custom_tooltip = {
-			fail_text = artifact_strategic_hull_requires_yard
+			fail_text = aemusa_fate_hull_requires_yard
 			artifact_strategic_hull_yard_ready = yes
 		}
 		owner = {
@@ -64,11 +64,11 @@ aemusa_fate_escort = {
 				aemusa_fate_hull_available = yes
 			}
 			custom_tooltip = {
-				fail_text = artifact_strategic_hull_requires_qualification
+				fail_text = aemusa_fate_hull_requires_qualification
 				artifact_strategic_hull_available = yes
 			}
 			custom_tooltip = {
-				fail_text = artifact_strategic_hull_requires_industry
+				fail_text = aemusa_fate_hull_requires_industry
 				artifact_strategic_hull_industry_ready = yes
 			}
 		}

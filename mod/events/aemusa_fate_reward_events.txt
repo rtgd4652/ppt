@@ -180,19 +180,21 @@ country_event = {
 			country_event = { id = aemusa_fate_reward.3 }
 		}
 	}
+	# 两个明确去向，不用持久国家旗标猜测哪个通讯窗口曾打开本页。
+	option = {
+		name = aemusa_fate_reward.back_to_aemusa
+		trigger = { exists = event_target:aemusa_leader }
+		hidden_effect = {
+			country_event = {
+				id = aemusa_dialogue.11
+				days = 1 # 跨窗口类型后由路由复核领袖；期间离场则退回白夜馆通讯台。
+			}
+		}
+	}
 	option = {
 		name = aemusa_fate_reward.back
 		default_hide_option = yes
-		hidden_effect = {
-			# 领袖不在场时，返回可显示本国结局和召回资格的通讯台。
-			if = {
-				limit = { exists = event_target:aemusa_leader }
-				country_event = { id = aemusa_dialogue.10 }
-			}
-			else = {
-				country_event = { id = aemusa_dialogue.3 }
-			}
-		}
+		hidden_effect = { country_event = { id = aemusa_dialogue.3 } }
 	}
 }
 
