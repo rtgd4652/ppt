@@ -149,5 +149,15 @@ carrier_event = {
 		}
 		text = artifact_segmented.offline
 	}
+	option = {
+		name = artifact_segmented.handover
+		trigger = {
+			exists = owner
+			owner = { artifact_postcrisis_handover_visible = yes }
+		}
+		hidden_effect = {
+			owner = { country_event = { id = aemusa_finale.210 } }
+		}
+	}
 	option = { name = artifact_segmented.close }
 }

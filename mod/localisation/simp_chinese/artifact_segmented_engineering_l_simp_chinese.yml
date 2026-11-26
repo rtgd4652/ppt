@@ -31,6 +31,7 @@
  artifact_segmented.paused:0 "§Y工程暂停§!\n当前阶段已完成有效工作：[Root.acs_segmented_work|0]。\n\n请恢复本国控制、结束轰炸，并恢复接收端、配给仓、集成场、营建场和研究资格。已付阶段与进度保留；停工月份不补算。\n\n若核心营建场和本国安全控制仍在，可启用已预存备件的冗余锚定站，为已付款阶段提供限期备用物流。"
  artifact_segmented.operational:0 "§G营建场已投入运行§!\n本国巨型结构同时建造名额：§G+1§!。\n\n完成态继续占用本国唯一营建名额。保持营建场有效、本国控制、无轰炸及研究资格；接收端可以调往其他工程。具体巨构仍需各自研究和建造条件。"
  artifact_segmented.offline:0 "§Y营建场暂停运行§!\n交付记录保留，暂不提供额外建造名额。请恢复本国控制、结束轰炸，并恢复营建场与研究资格。"
+ artifact_segmented.handover:0 "返回战后工程交接单"
  artifact_segmented.close:0 "关闭工程记录"
  acs_segmented_project:0 "大型营建项目"
  acs_segmented_project_desc:0 "本国唯一的大型营建项目，完成态继续占位。可通过行星决议查看进度或撤销；转让、失去拥有者或毁灭时清除，不退款。"
