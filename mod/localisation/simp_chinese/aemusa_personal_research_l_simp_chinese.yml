@@ -22,7 +22,7 @@
  tech_aemusa_possibility_engineering_interface:0 "可能性工程接口"
  tech_aemusa_possibility_engineering_interface_desc:0 "面对同一颗荒芜星球，爱缪莎能沿着造境平台已有的观测，找出不同的水循环和热量分布。工程人员可以把水集中在少数绿洲，也可以令地热为寒冷地表供能。最终建成哪一种世界，要由筹措物资、在这里生活的人决定。\n\n§H应用§!　已有传承造境工程及运行态平台时，选中平台环绕的星球，在行星决议中查看干旱和极地两套配方。"
  decision_aemusa_choose_world_former_climate:0 "选择造境气候"
- decision_aemusa_choose_world_former_climate_desc:0 "为这颗星球打开干旱与极地两套报价；查阅或关闭不扣费，确认一项才支付并立即造境。需要「$tech_aemusa_possibility_engineering_interface$」及环绕本星球的未启用运行态平台。与公共免费大陆方案共用一次机会，请在启用前选定气候。"
+ decision_aemusa_choose_world_former_climate_desc:0 "为这颗星球打开干旱与极地两套报价；查阅或关闭不扣费，确认一项才支付并立即造境。需要「$tech_aemusa_possibility_engineering_interface$」及环绕本星球的未启用运行态平台。若想免费形成大陆世界，请关闭报价，在同一星球选择「$decision_artifact_select_world_former$」。三种气候共用一次启用机会。"
  aemusa_p04.title:0 "造境平台的气候方案"
  aemusa_p04.arid_cost:0 "$@apm_p04_energy$能源和$@apm_p04_dry_crystals$稀有水晶"
  aemusa_p04.arctic_cost:0 "$@apm_p04_energy$能源和$@apm_p04_cold_gases$异星天然气"

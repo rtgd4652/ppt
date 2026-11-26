@@ -133,7 +133,7 @@
  aph.handover.platform_build:0 "§H尚无平台 · 准备选址§!：用建造船的巨构建造菜单选择「$artifact_postcrisis_world_former_0$」，再选本国受控星系内已调查、10～30规模的空置荒芜／寒冷荒芜非卫星。矿藏、异常、遗址、巨构占位和旧危机锚点会阻止选址。"
  aph.handover.platform_upgrade:0 "§H基址／升级阶段§!：先等待当前施工完成。基址完工后，在这座平台的巨构面板选择升级「$artifact_postcrisis_world_former_1$」；升级基准投入10000合金、5000能源，基础工期360天，实际以报价为准。运行态完工后再选择气候。"
  aph.handover.platform_control:0 "§H已有运行态 · 启用条件未齐§!：检查平台所在星系是否仍归本国且未被占领，以及环绕目标是否仍符合空置荒芜世界条件。恢复后再启用，不要重复建设基址。"
- aph.handover.platform_ready:0 "§H运行态就绪 · 可以启用§!：在目标星球使用大陆造境决议可指定免费启用的星球。法令「$edict_edict_artifact_activate_world_former$」也可免费生成大陆世界；有多座合格平台时随机处理一座。若计划另选气候，请先核对个人研究资格和目标星球决议；启用后不能再用本平台改换配方。"
+ aph.handover.platform_ready:0 "§H运行态就绪 · 可以启用§!：在目标星球使用「$decision_artifact_select_world_former$」可指定免费启用的星球。法令「$edict_edict_artifact_activate_world_former$」也可免费生成大陆世界；有多座合格平台时随机处理一座。若计划另选气候，请先核对个人研究资格和目标星球决议；启用后不能再用本平台改换配方。"
  aph.handover.platform_formed:0 "§H造境已完成 · 接正常殖民§!：打开平台环绕的星球，选择合适物种并安排殖民船。等船只抵达、殖民进度完成后才会形成有人口的殖民地；若已定居，继续正常开发即可。已使用平台仍保留、继续维护并占用本国平台名额。"
  leader_trait_aemusa_fate_sovereign:0 "命运主宰"
  leader_trait_aemusa_fate_sovereign_desc:0 "经玩家授权和爱缪莎自主接受后成立的独立身份。完整命运权限仅覆盖命运规律领域；人格、职业、公共责任、现实损失与开放谜团均保留。"
