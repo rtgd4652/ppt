@@ -1,0 +1,54 @@
+objectTypes = {
+  pdxmesh = {
+    name = "p03study_bow_mesh"
+    file = "gfx/models/p03_candidate/p03study_bow.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "p03study_bow"
+      index = 0
+      texture_diffuse = "p03_hull_diffuse.dds"
+      texture_normal = "p03_hull_normal.dds"
+      texture_specular = "p03_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+  pdxmesh = {
+    name = "p03study_spinal_mesh"
+    file = "gfx/models/p03_candidate/p03study_spinal.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "p03study_spinal"
+      index = 0
+      texture_diffuse = "p03_hull_diffuse.dds"
+      texture_normal = "p03_hull_normal.dds"
+      texture_specular = "p03_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+  pdxmesh = {
+    name = "p03study_middle_mesh"
+    file = "gfx/models/p03_candidate/p03study_middle.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "p03study_middle"
+      index = 0
+      texture_diffuse = "p03_hull_diffuse.dds"
+      texture_normal = "p03_hull_normal.dds"
+      texture_specular = "p03_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+  pdxmesh = {
+    name = "p03study_stern_mesh"
+    file = "gfx/models/p03_candidate/p03study_stern.mesh"
+    scale = 1.0
+    meshsettings = {
+      name = "p03study_stern"
+      index = 0
+      texture_diffuse = "p03_hull_diffuse.dds"
+      texture_normal = "p03_hull_normal.dds"
+      texture_specular = "p03_hull_properties.dds"
+      shader = "PdxMeshShip"
+    }
+  }
+}
