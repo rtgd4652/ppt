@@ -1671,6 +1671,29 @@ country_event = {
 		}
 	}
 	# 从公共交接单进入既有结局奖励页，由原资格守卫控制可见性。
+	# 直接查看本国已经登记的营建项目，沿用原进度窗口。
+	option = {
+		name = aemusa_finale.210.industry
+		trigger = {
+			any_owned_colony = {
+				carrier = {
+					artifact_civil_supply_actor = yes
+					artifact_civil_supply_segmented_project = yes
+				}
+			}
+		}
+		hidden_effect = {
+			random_owned_colony = {
+				limit = {
+					carrier = {
+						artifact_civil_supply_actor = yes
+						artifact_civil_supply_segmented_project = yes
+					}
+				}
+				carrier = { carrier_event = { id = artifact_civil_supply.10 } }
+			}
+		}
+	}
 	option = {
 		name = aemusa_finale.210.reward
 		trigger = { aemusa_fate_reward_available = yes }

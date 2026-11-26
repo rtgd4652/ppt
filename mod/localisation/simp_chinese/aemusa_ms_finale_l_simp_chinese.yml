@@ -106,6 +106,7 @@
  aemusa_finale.210.desc:0 "[Root.GetArtifactPostcrisisLedger]\n\n§H档案馆§!　[Root.GetArtifactPostcrisisArchive]\n\n§H中庭级舰装§!　[Root.GetArtifactPostcrisisFleet]\n\n§H造境平台§!　[Root.GetArtifactPostcrisisWorldFormer]"
  aemusa_finale.210.history:0 "[Root.GetArtifactPostcrisisLedger]\n\n这份战果属于本国。战后工程沿用神器使主物种的科研与建造条件。"
  aemusa_finale.210.locate:0 "定位一座承办解译的档案馆。"
+ aemusa_finale.210.industry:0 "查看本国大型营建项目进度。"
  aemusa_finale.210.reward:0 "查看命运主宰的结局奖励与研究。"
  aemusa_finale.210.result:0 "重读爱缪莎的结局。"
  aemusa_finale.210.story:0 "继续爱缪莎的终章。"
