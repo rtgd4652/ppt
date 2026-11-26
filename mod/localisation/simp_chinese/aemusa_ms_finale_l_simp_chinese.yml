@@ -122,6 +122,7 @@
  aph.handover.archive_research:0 "前置研究已完成。收到物理学候选「$tech_artifact_post_disaster_record_decoding$」时可以立项。"
  aph.handover.archive_prerequisites:0 "解译需要「$tech_artifact_relic_archive_restoration$」与「$tech_artifact_civilization_joint_recovery$」两项前置研究。"
  aph.handover.fleet_bio:0 "本国采用生物舰船。中庭级传承舰装需要常规舰体。"
+ aph.handover.fleet_industry:0 "可在舰船设计器保存中庭级传承舰装。新建订单还缺有效运营的「$building_artifact_large_engineering_yard$」。在营建场所在殖民地用「$decision_artifact_civil_segmented_status$」查看工程阶段。尚未开工时，先完成「$tech_artifact_segmented_large_engineering$」，备妥工程物资并执行「$decision_artifact_civil_segmented_start$」。"
  aph.handover.fleet_design:0 "可在舰船设计器为中庭级装配传承脊炮舰首和配套设备。有大型工程营建场支援时，可在擎天堡船厂或完工的巨型船坞下单。"
  aph.handover.fleet_wait:0 "舰船设计人员正在等待档案馆移交解译资料。"
  aph.handover.fleet_hull:0 "先完成「$tech_artifact_strategic_hull_engineering$」，建立中庭级舰体的工程基础。"

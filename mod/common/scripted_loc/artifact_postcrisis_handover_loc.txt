@@ -52,6 +52,13 @@ defined_text = {
 		localization_key = aph.handover.fleet_bio
 	}
 	text = {
+		trigger = {
+			artifact_postcrisis_fleet_available = yes
+			artifact_strategic_hull_industry_ready = no
+		}
+		localization_key = aph.handover.fleet_industry
+	}
+	text = {
 		trigger = { artifact_postcrisis_fleet_available = yes }
 		localization_key = aph.handover.fleet_design
 	}
