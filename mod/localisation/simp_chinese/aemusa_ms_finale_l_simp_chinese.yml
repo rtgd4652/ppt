@@ -125,7 +125,7 @@
  aph.handover.fleet_design:0 "可在舰船设计器为中庭级装配传承脊炮舰首和配套设备。有大型工程营建场支援时，可在擎天堡船厂或完工的巨型船坞下单。"
  aph.handover.fleet_wait:0 "舰船设计人员正在等待档案馆移交解译资料。"
  aph.handover.fleet_hull:0 "先完成「$tech_artifact_strategic_hull_engineering$」，建立中庭级舰体的工程基础。"
- aph.handover.fleet_qualification:0 "舰装研究已完成，仍需通过本国舰体承载试验取得定型记录。"
+ aph.handover.fleet_qualification:0 "舰装研究已完成。先完成「$tech_artifact_terminal_hull_support$」，再在有「$building_artifact_engineering_supply_yard$」的本国殖民地备妥一份工程物资，打开「$decision_artifact_civil_hull_start$」。试验完成后取得「$acs_hull_qualified$」。进行中可用「$decision_artifact_civil_hull_status$」查看进度。"
  aph.handover.fleet_research:0 "收到工程学候选「$tech_artifact_postcrisis_ship_engineering$」时，可以研究传承舰装。"
  aph.handover.platform_wait:0 "§H资料待解译§!：造境所需的共同胜利观测资料尚未解译。先完成交接单所列的档案馆解译，再推进造境研究。"
  aph.handover.platform_infrastructure:0 "§H工程基础未齐§!：先研究「$tech_artifact_interstellar_engineering_coordination$」，再推进「$tech_artifact_postcrisis_megastructure_engineering$」。"
