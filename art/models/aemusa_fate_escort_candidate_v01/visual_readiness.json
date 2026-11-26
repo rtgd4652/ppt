@@ -1,0 +1,334 @@
+{
+  "date": "2026-11-26",
+  "source_revision": "3e3b4f5",
+  "visual_review_status": "pending_human_review",
+  "production_sections_changed": false,
+  "source_assets_preserved": true,
+  "root_scale": "0.75",
+  "section_attachments": "part1/part2/part3 all at origin; individual mesh scale1",
+  "sections": [
+    {
+      "section": "AEMUSA_FATE_ESCORT_BOW",
+      "slot": "bow",
+      "entity": "p03study_bow_entity",
+      "mesh": "art/models/aemusa_fate_escort_candidate_v01/export/p03study_bow.mesh",
+      "levels": 1,
+      "near_triangles": 1568,
+      "weapons": {
+        "L": 2
+      },
+      "weapon_locator_count": 2,
+      "all_locator_count": 2
+    },
+    {
+      "section": "AEMUSA_FATE_ESCORT_SPINAL_BOW",
+      "slot": "bow",
+      "entity": "p03study_spinal_entity",
+      "mesh": "art/models/aemusa_fate_escort_candidate_v01/export/p03study_spinal.mesh",
+      "levels": 1,
+      "near_triangles": 936,
+      "weapons": {
+        "X": 1
+      },
+      "weapon_locator_count": 1,
+      "all_locator_count": 13
+    },
+    {
+      "section": "AEMUSA_FATE_ESCORT_MID",
+      "slot": "mid",
+      "entity": "p03study_middle_entity",
+      "mesh": "art/models/aemusa_fate_escort_candidate_v01/export/p03study_middle.mesh",
+      "levels": 1,
+      "near_triangles": 2780,
+      "weapons": {
+        "L": 3
+      },
+      "weapon_locator_count": 3,
+      "all_locator_count": 3
+    },
+    {
+      "section": "AEMUSA_FATE_ESCORT_STERN",
+      "slot": "stern",
+      "entity": "p03study_stern_entity",
+      "mesh": "art/models/aemusa_fate_escort_candidate_v01/export/p03study_stern.mesh",
+      "levels": 1,
+      "near_triangles": 1736,
+      "weapons": {
+        "L": 1
+      },
+      "weapon_locator_count": 1,
+      "all_locator_count": 3
+    },
+    {
+      "section": "AEMUSA_FATE_ESCORT_ARRAY_BOW",
+      "slot": "bow",
+      "entity": "afe32_bow_entity",
+      "mesh": "mod/gfx/models/aemusa_fate_escort_32/afe32_bow_lods.mesh",
+      "levels": 3,
+      "near_triangles": 2392,
+      "weapons": {
+        "T": 4,
+        "L": 4
+      },
+      "weapon_locator_count": 8,
+      "all_locator_count": 8
+    },
+    {
+      "section": "AEMUSA_FATE_ESCORT_ARRAY_MID",
+      "slot": "mid",
+      "entity": "afe32_mid_entity",
+      "mesh": "mod/gfx/models/aemusa_fate_escort_32/afe32_mid_lods.mesh",
+      "levels": 3,
+      "near_triangles": 5136,
+      "weapons": {
+        "L": 6,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_locator_count": 14,
+      "all_locator_count": 14
+    },
+    {
+      "section": "AEMUSA_FATE_ESCORT_ARRAY_STERN",
+      "slot": "stern",
+      "entity": "afe32_stern_entity",
+      "mesh": "mod/gfx/models/aemusa_fate_escort_32/afe32_stern_lods.mesh",
+      "levels": 3,
+      "near_triangles": 3780,
+      "weapons": {
+        "L": 2,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_locator_count": 10,
+      "all_locator_count": 12
+    }
+  ],
+  "seam_cross_sections": [
+    {
+      "legacy": "BOW",
+      "array": "BOW",
+      "pdx_z": -5.92,
+      "unique_points": 10,
+      "exact_positions_match": true
+    },
+    {
+      "legacy": "SPINAL_BOW",
+      "array": "BOW",
+      "pdx_z": -5.92,
+      "unique_points": 10,
+      "exact_positions_match": true
+    },
+    {
+      "legacy": "MID",
+      "array": "MID",
+      "pdx_z": -6.58,
+      "unique_points": 10,
+      "exact_positions_match": true
+    },
+    {
+      "legacy": "MID",
+      "array": "MID",
+      "pdx_z": 10.5,
+      "unique_points": 10,
+      "exact_positions_match": true
+    },
+    {
+      "legacy": "STERN",
+      "array": "STERN",
+      "pdx_z": 10.15,
+      "unique_points": 10,
+      "exact_positions_match": true
+    }
+  ],
+  "shared_palette": [
+    {
+      "channel": "diffuse",
+      "byte_identical": true
+    },
+    {
+      "channel": "normal",
+      "byte_identical": true
+    },
+    {
+      "channel": "properties",
+      "byte_identical": true
+    }
+  ],
+  "mixed_configurations": [
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_BOW",
+        "AEMUSA_FATE_ESCORT_MID",
+        "AEMUSA_FATE_ESCORT_STERN"
+      ],
+      "weapons": {
+        "L": 6
+      },
+      "weapon_slots": 6,
+      "near_triangles": 6084
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_BOW",
+        "AEMUSA_FATE_ESCORT_MID",
+        "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+      ],
+      "weapons": {
+        "L": 7,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_slots": 15,
+      "near_triangles": 8128
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_BOW",
+        "AEMUSA_FATE_ESCORT_ARRAY_MID",
+        "AEMUSA_FATE_ESCORT_STERN"
+      ],
+      "weapons": {
+        "L": 9,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_slots": 17,
+      "near_triangles": 8440
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_BOW",
+        "AEMUSA_FATE_ESCORT_ARRAY_MID",
+        "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+      ],
+      "weapons": {
+        "L": 10,
+        "M": 8,
+        "P": 8
+      },
+      "weapon_slots": 26,
+      "near_triangles": 10484
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_SPINAL_BOW",
+        "AEMUSA_FATE_ESCORT_MID",
+        "AEMUSA_FATE_ESCORT_STERN"
+      ],
+      "weapons": {
+        "X": 1,
+        "L": 4
+      },
+      "weapon_slots": 5,
+      "near_triangles": 5452
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_SPINAL_BOW",
+        "AEMUSA_FATE_ESCORT_MID",
+        "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+      ],
+      "weapons": {
+        "X": 1,
+        "L": 5,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_slots": 14,
+      "near_triangles": 7496
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_SPINAL_BOW",
+        "AEMUSA_FATE_ESCORT_ARRAY_MID",
+        "AEMUSA_FATE_ESCORT_STERN"
+      ],
+      "weapons": {
+        "X": 1,
+        "L": 7,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_slots": 16,
+      "near_triangles": 7808
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_SPINAL_BOW",
+        "AEMUSA_FATE_ESCORT_ARRAY_MID",
+        "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+      ],
+      "weapons": {
+        "X": 1,
+        "L": 8,
+        "M": 8,
+        "P": 8
+      },
+      "weapon_slots": 25,
+      "near_triangles": 9852
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_ARRAY_BOW",
+        "AEMUSA_FATE_ESCORT_MID",
+        "AEMUSA_FATE_ESCORT_STERN"
+      ],
+      "weapons": {
+        "T": 4,
+        "L": 8
+      },
+      "weapon_slots": 12,
+      "near_triangles": 6908
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_ARRAY_BOW",
+        "AEMUSA_FATE_ESCORT_MID",
+        "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+      ],
+      "weapons": {
+        "T": 4,
+        "L": 9,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_slots": 21,
+      "near_triangles": 8952
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_ARRAY_BOW",
+        "AEMUSA_FATE_ESCORT_ARRAY_MID",
+        "AEMUSA_FATE_ESCORT_STERN"
+      ],
+      "weapons": {
+        "T": 4,
+        "L": 11,
+        "M": 4,
+        "P": 4
+      },
+      "weapon_slots": 23,
+      "near_triangles": 9264
+    },
+    {
+      "sections": [
+        "AEMUSA_FATE_ESCORT_ARRAY_BOW",
+        "AEMUSA_FATE_ESCORT_ARRAY_MID",
+        "AEMUSA_FATE_ESCORT_ARRAY_STERN"
+      ],
+      "weapons": {
+        "T": 4,
+        "L": 12,
+        "M": 8,
+        "P": 8
+      },
+      "weapon_slots": 32,
+      "near_triangles": 11308
+    }
+  ],
+  "checks": "section references/locators/materials/seams only",
+  "runtime": "pending_mixed_visual_observation",
+  "full_turret_envelope": "not_checked",
+  "media": "local_only"
+}

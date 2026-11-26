@@ -62,3 +62,34 @@ artifact_postcrisis_world_former_can_activate = {
 	artifact_postcrisis_megastructure_available = yes
 	any_owned_megastructure = { artifact_postcrisis_world_former_ready = yes }
 }
+
+# 行星决议：公共大陆方案独立于个人研究，国家知识与平台条件沿用原法令。
+artifact_postcrisis_world_former_can_select = {
+	exists = from
+	from = {
+		artifact_postcrisis_megastructure_available = yes
+		any_owned_megastructure = {
+			artifact_postcrisis_world_former_ready = yes
+			planet = { is_same_value = root }
+		}
+	}
+}
+
+# 国家确认页：使用事件局部目标，多个星球的窗口互不覆盖；换主、解体和旧窗口均须重验。
+artifact_postcrisis_world_former_selection_current = {
+	exists = event_target:apm_selected_applicant
+	is_same_value = event_target:apm_selected_applicant
+	artifact_postcrisis_megastructure_available = yes
+	exists = event_target:apm_selected_platform
+	exists = event_target:apm_selected_planet
+	exists = event_target:apm_selected_system
+	event_target:apm_selected_platform = {
+		is_owned_by = prev
+		artifact_postcrisis_world_former_ready = yes
+		solar_system = { is_same_value = event_target:apm_selected_system }
+		planet = {
+			is_same_value = event_target:apm_selected_planet
+			solar_system = { is_same_value = event_target:apm_selected_system }
+		}
+	}
+}

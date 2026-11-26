@@ -180,6 +180,12 @@ country_event = {
 			country_event = { id = aemusa_fate_reward.3 }
 		}
 	}
+	# 研究状态页直接提供已解锁舰体的应用入口；只读说明，不授舰或替玩家下单。
+	option = {
+		name = aemusa_fate_reward.escort_guide
+		trigger = { aemusa_fate_hull_available = yes }
+		hidden_effect = { country_event = { id = aemusa_fate_reward.6 } }
+	}
 	# 两个明确去向，不用持久国家旗标猜测哪个通讯窗口曾打开本页。
 	option = {
 		name = aemusa_fate_reward.back_to_handover
@@ -289,4 +295,22 @@ country_event = {
 	is_triggered_only = yes
 	trigger = { aemusa_fate_reward_available = yes }
 	immediate = { aemusa_fate_reward_research = yes }
+}
+
+# 结局科研之后可反复查阅的配装和改装路径；复用已有资格，不增加业务状态。
+country_event = {
+	id = aemusa_fate_reward.6
+	title = aemusa_fate_reward.escort_guide_title
+	desc = aemusa_fate_reward.escort_guide_desc
+	is_triggered_only = yes
+	picture = GFX_evt_aemusa_white_night_pavilion
+	trigger = {
+		aemusa_fate_reward_available = yes
+		aemusa_fate_hull_available = yes
+	}
+	option = {
+		name = aemusa_fate_reward.back_to_rewards
+		default_hide_option = yes
+		hidden_effect = { country_event = { id = aemusa_fate_reward.1 } }
+	}
 }

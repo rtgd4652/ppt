@@ -1,0 +1,31 @@
+# 公共造境的定向入口；沿用未殖民天体决议的ROOT星球、FROM国家契约。
+# 打开确认页仅捕获本次目标，不预扣费用、不提前消费平台。
+decision_artifact_select_world_former = {
+	owned_planets_only = no
+	icon = "decision_artifact_destiny_city_project"
+	sound = "event_administrative_work"
+	potential = { artifact_postcrisis_world_former_can_select = yes }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { artifact_postcrisis_world_former_can_select = yes }
+				save_event_target_as = apm_selected_planet
+				solar_system = { save_event_target_as = apm_selected_system }
+				from = {
+					save_event_target_as = apm_selected_applicant
+					random_owned_megastructure = {
+						limit = {
+							# 决议悬停尚未捕获星球；先判存在，避免预览解引用空目标。
+							exists = event_target:apm_selected_planet
+							artifact_postcrisis_world_former_ready = yes
+							planet = { is_same_value = event_target:apm_selected_planet }
+						}
+						save_event_target_as = apm_selected_platform
+					}
+					country_event = { id = artifact_world_former.1 }
+				}
+			}
+		}
+	}
+	ai_weight = { weight = 0 }
+}

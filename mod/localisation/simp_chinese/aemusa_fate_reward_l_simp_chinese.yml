@@ -48,3 +48,8 @@
  aemusa_fate_reward.1.desc_p05_done_p06_ready:0 "$aemusa_fate_reward.1.desc$\n\n§H结局固定科研§!\n$aemusa_fate_reward.research.array_known$\n$aemusa_fate_reward.research.p05_done$\n$aemusa_fate_reward.research.p06_ready$\n\n$aemusa_fate_reward.research.array_note$\n$aemusa_fate_reward.research.note$"
  aemusa_fate_reward.1.desc_p05_done_p06_active:0 "$aemusa_fate_reward.1.desc$\n\n§H结局固定科研§!\n$aemusa_fate_reward.research.array_known$\n$aemusa_fate_reward.research.p05_done$\n$aemusa_fate_reward.research.p06_active$\n\n$aemusa_fate_reward.research.array_note$\n$aemusa_fate_reward.research.note$"
  aemusa_fate_reward.1.desc_p05_done_p06_done:0 "$aemusa_fate_reward.1.desc$\n\n§H结局固定科研§!\n$aemusa_fate_reward.research.array_known$\n$aemusa_fate_reward.research.p05_done$\n$aemusa_fate_reward.research.p06_done$\n\n$aemusa_fate_reward.research.all_done$"
+
+ aemusa_fate_reward.escort_guide:0 "查看择途级配装与改装"
+ aemusa_fate_reward.escort_guide_title:0 "择途级：从研究到舰队"
+ aemusa_fate_reward.escort_guide_desc:0 "§H保存设计§!\n在舰船设计器选择择途级，同时选用三个阵列区段才有4T／12L／8M／8P；另有8格大型防护和2格辅助。旧式区段仍可选用。\n\n§H装入研究成果§!\n完成「$tech_aemusa_fate_escort_weapons$」后，在T槽选装$AEMUSA_FATE_ESCORT_T_BEAM$；完成「$tech_aemusa_fate_escort_power$」后，在反应堆栏选装$AEMUSA_FATE_ESCORT_ARRAY_REACTOR$。检查供能余额并保存，名称可用骰子生成。\n\n§H改装旧舰§!\n同名设计更新后提交舰队升级；改用另一份设计时，先在舰队管理器的改装入口指定目标，再提交升级。研究完成不会自动给旧舰换装。\n\n§H新建与等待§!\n新建仍需$tech_artifact_strategic_hull_engineering$、$acs_hull_qualified$和运行中的$building_artifact_large_engineering_yard$，从擎天堡船厂或已完工／修复的巨型船坞下单。实际费用与工期看原生报价；订单停在等待时，先检查所需库存和可用船厂。"
+ aemusa_fate_reward.back_to_rewards:0 "返回银河的未来"

@@ -1,0 +1,44 @@
+entity = {
+  name = "p03study_bow_entity"
+  pdxmesh = "p03study_bow_mesh"
+  default_state = "idle"
+  state = { name = "idle" state_time = 5
+  }
+  state = { name = "moving" state_time = 5
+  }
+  state = { name = "death" state_time = 5 looping = no }
+}
+entity = {
+  name = "p03study_spinal_entity"
+  pdxmesh = "p03study_spinal_mesh"
+  default_state = "idle"
+  state = { name = "idle" state_time = 5
+  }
+  state = { name = "moving" state_time = 5
+  }
+  state = { name = "death" state_time = 5 looping = no }
+}
+entity = {
+  name = "p03study_middle_entity"
+  pdxmesh = "p03study_middle_mesh"
+  default_state = "idle"
+  state = { name = "idle" state_time = 5
+  }
+  state = { name = "moving" state_time = 5
+  }
+  state = { name = "death" state_time = 5 looping = no }
+}
+entity = {
+  name = "p03study_stern_entity"
+  pdxmesh = "p03study_stern_mesh"
+  default_state = "idle"
+  state = { name = "idle" state_time = 5
+    event = { time = 0 node = "engine_large_01" particle = "generic_big_2_5_exhaust_circle_idle" keep_particle = yes trigger_once = yes }
+    event = { time = 0 node = "engine_large_02" particle = "generic_big_2_5_exhaust_circle_idle" keep_particle = yes trigger_once = yes }
+  }
+  state = { name = "moving" state_time = 5
+    event = { time = 0 node = "engine_large_01" particle = "generic_big_3_exhaust_circle_moving" keep_particle = yes trigger_once = yes }
+    event = { time = 0 node = "engine_large_02" particle = "generic_big_3_exhaust_circle_moving" keep_particle = yes trigger_once = yes }
+  }
+  state = { name = "death" state_time = 5 looping = no }
+}

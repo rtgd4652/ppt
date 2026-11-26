@@ -11,6 +11,17 @@ artifact_postcrisis_world_former_record_use = {
 	}
 }
 
+# 内部巨构结算体：两种公共入口先核对资格，再共用同一份大陆地貌与一次性收据。
+artifact_postcrisis_world_former_apply_continental = {
+	artifact_postcrisis_world_former_record_use = yes
+	planet = {
+		change_pc = pc_continental
+		add_deposit = d_rushing_waterfalls
+		add_deposit = d_rich_mountain
+		add_deposit = d_fertile_lands
+	}
+}
+
 # 国家作用域。入口和实效重复核验，非法控制台直调也不能绕过知识/实体/现场条件。
 artifact_postcrisis_world_former_activate = {
 	if = {
@@ -18,14 +29,17 @@ artifact_postcrisis_world_former_activate = {
 		random_owned_megastructure = {
 			limit = { artifact_postcrisis_world_former_ready = yes }
 			# 先留下本实体的一次性收据；如兼并取得多处，每次只启用一处合格平台。
-			artifact_postcrisis_world_former_record_use = yes
-			planet = {
-				change_pc = pc_continental
-				# 普通大陆适用的原生地貌，为正常殖民提供能源/采矿/农业区划条件。
-				add_deposit = d_rushing_waterfalls
-				add_deposit = d_rich_mountain
-				add_deposit = d_fertile_lands
-			}
+			artifact_postcrisis_world_former_apply_continental = yes
+		}
+	}
+}
+
+# 国家作用域。定向入口只消费确认页的原平台，失效即停止，不另选其他合格世界。
+artifact_postcrisis_world_former_activate_selected = {
+	if = {
+		limit = { artifact_postcrisis_world_former_selection_current = yes }
+		event_target:apm_selected_platform = {
+			artifact_postcrisis_world_former_apply_continental = yes
 		}
 	}
 }

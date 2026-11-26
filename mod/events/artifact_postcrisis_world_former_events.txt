@@ -1,0 +1,33 @@
+namespace = artifact_world_former
+
+# 只展示本次决议绑定的星球；确认时再核对国家、实体与现场，失效后不随机换目标。
+country_event = {
+	id = artifact_world_former.1
+	title = apm.selected.title
+	picture = GFX_evt_ship_in_orbit
+	is_triggered_only = yes
+	trigger = { artifact_postcrisis_world_former_selection_current = yes }
+	location = event_target:apm_selected_planet
+	desc = {
+		trigger = { artifact_postcrisis_world_former_selection_current = yes }
+		text = apm.selected.proposal
+	}
+	desc = {
+		trigger = { artifact_postcrisis_world_former_selection_current = no }
+		text = apm.selected.expired
+	}
+	option = {
+		name = apm.selected.confirm
+		allow = {
+			custom_tooltip = {
+				fail_text = apm.selected.requires_current
+				artifact_postcrisis_world_former_selection_current = yes
+			}
+		}
+		hidden_effect = { artifact_postcrisis_world_former_activate_selected = yes }
+	}
+	option = {
+		name = apm.selected.close
+		default_hide_option = yes
+	}
+}
