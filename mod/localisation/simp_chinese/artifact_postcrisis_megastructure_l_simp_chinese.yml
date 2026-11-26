@@ -20,4 +20,5 @@
  apm.selected.expired:0 "原平台、目标或控制条件已发生变化，本页已停止启用。若该世界已经造境，请接正常殖民；否则回到仍符合条件的原目标星球重新打开确认页。"
  apm.selected.requires_current:0 "需要本国仍拥有这座未启用的运行态平台，公共研究与解译知识保持，原目标星球及星系控制仍符合造境条件。"
  apm.selected.confirm:0 "确认免费大陆方案，启用所选平台。"
+ apm.selected.handover:0 "暂不启用，查看战后工程交接单。"
  apm.selected.close:0 "关闭确认，暂不启用。"

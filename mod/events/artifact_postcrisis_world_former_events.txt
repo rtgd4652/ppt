@@ -27,6 +27,11 @@ country_event = {
 		hidden_effect = { artifact_postcrisis_world_former_activate_selected = yes }
 	}
 	option = {
+		name = apm.selected.handover
+		trigger = { artifact_postcrisis_handover_visible = yes }
+		hidden_effect = { country_event = { id = aemusa_finale.210 } }
+	}
+	option = {
 		name = apm.selected.close
 		default_hide_option = yes
 	}
