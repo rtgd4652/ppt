@@ -41,3 +41,9 @@ python -X utf8 -B tools/art/prepare_central_court_readability_v05.py
 ```
 
 依赖复用现有隔离Pillow目录及io_pdx_mesh。只在独立后台执行；保存本批作者源后才转换导出副本。运行仍使用v04实体/消费者名称，只更新七个网格的UV、三张v05纹理和对应GFX；没有新实体、剧情条件、数值或周期脚本。正常舰船/巨构场景、充能战斗表现和自动LOD保持各自待验状态。
+
+## 11月26日造境两阶段送审
+
+当前本机包中的基址和运行态网格，以及共享的漫反射、法线、材质属性三张 DDS，均与本目录 export 文件逐字节一致。基址对应巨构 _0，运行态对应 _1，施工中使用原有施工实体。运行态外观随着巨构升级切换。一次造境完成后，已使用的平台继续使用运行态外观。
+
+外观评审可先对照上一版几何的[基址](../central_court_surface_candidates_v03/previews/platform_foundation_refined.png)与[运行态](../central_court_surface_candidates_v03/previews/platform_operational_refined.png)，关注承载结构与作业设备是否一眼可分、星球边缘是否有足够净空。两张图采用上一版材质，当前运行资产的远景区分与实际照明留到统一验收。
