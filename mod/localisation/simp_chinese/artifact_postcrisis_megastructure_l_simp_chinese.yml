@@ -16,7 +16,7 @@
  decision_artifact_select_world_former:0 "启用此处造境平台（大陆）"
  decision_artifact_select_world_former_desc:0 "查看本星球所对应运行态平台的免费大陆方案。打开或关闭确认页不消耗平台，确认后只对本星球实施造境；需要既有公共研究与解译知识。每个平台仍只有一次气候配方机会。"
  apm.selected.title:0 "所选世界的大陆方案"
- apm.selected.proposal:0 "目标：§Y[apm_selected_system.GetName]§!星系的§Y[apm_selected_planet.GetName]§!。本页绑定这颗星球与它的原平台，不会改选其他世界。\n\n§H大陆方案：启用不额外收费§!\n确认后立即转为$pc_continental$，形成$d_rushing_waterfalls$、$d_rich_mountain$与$d_fertile_lands$。这会用掉该平台唯一的气候配方机会。若准备使用个人研究提供的干旱或极地配方，请先关闭本页，从目标星球的「$decision_aemusa_choose_world_former_climate$」选择。\n\n造境后请安排正常殖民船，等待抵达和定居；平台仍保留并继续维护。"
+ apm.selected.proposal:0 "目标：§Y[apm_selected_system.GetName]§!星系的§Y[apm_selected_planet.GetName]§!。本页绑定这颗星球与它的原平台，不会改选其他世界。\n\n§H大陆方案：启用不额外收费§!\n确认后立即转为$pc_continental$，形成$d_rushing_waterfalls$、$d_rich_mountain$与$d_fertile_lands$，这些地貌额外支持2发电、3采矿、2农业区划。若已有适合大陆气候的殖民物种，可直接选择本方案。这会用掉该平台唯一的气候配方机会。若准备使用个人研究提供的干旱或极地配方，请先关闭本页，从目标星球的「$decision_aemusa_choose_world_former_climate$」选择。\n\n造境后请安排正常殖民船，等待抵达和定居；平台仍保留并继续维护。"
  apm.selected.expired:0 "原平台、目标或控制条件已发生变化，本页已停止启用。若该世界已经造境，请接正常殖民；否则回到仍符合条件的原目标星球重新打开确认页。"
  apm.selected.requires_current:0 "需要本国仍拥有这座未启用的运行态平台，公共研究与解译知识保持，原目标星球及星系控制仍符合造境条件。"
  apm.selected.confirm:0 "确认免费大陆方案，启用所选平台。"

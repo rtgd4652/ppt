@@ -26,7 +26,7 @@
  aemusa_p04.title:0 "造境平台的气候方案"
  aemusa_p04.arid_cost:0 "$@apm_p04_energy$能源和$@apm_p04_dry_crystals$稀有水晶"
  aemusa_p04.arctic_cost:0 "$@apm_p04_energy$能源和$@apm_p04_cold_gases$异星天然气"
- aemusa_p04.proposal:0 "目标：§Y[apm_p04_system.GetName]§!星系的§Y[apm_p04_planet.GetName]§!。本页绑定这颗星球及其平台，查阅或关闭不扣费。\n\n§H$pc_arid$§!　$aemusa_p04.arid_cost$。形成$d_searing_desert$、$d_ore_rich_caverns$和$d_marvelous_oasis$，额外支持2发电、2采矿、3农业区划。\n\n§H$pc_arctic$§!　$aemusa_p04.arctic_cost$。形成$d_geothermal_vent$、$d_rich_mountain$和$d_lichen_fields$，额外支持3发电、3采矿、1农业区划。\n\n§H确认后§!：支付所选费用并立即造境，不能再用本平台换另一套配方。随后打开目标星球发起正常殖民，选择适宜物种并安排殖民船；平台继续维护。"
+ aemusa_p04.proposal:0 "目标：§Y[apm_p04_system.GetName]§!星系的§Y[apm_p04_planet.GetName]§!。本页绑定这颗星球及其平台，查阅或关闭不扣费。\n\n§H$pc_arid$§!　$aemusa_p04.arid_cost$。形成$d_searing_desert$、$d_ore_rich_caverns$和$d_marvelous_oasis$，额外支持2发电、2采矿、3农业区划。\n\n§H$pc_arctic$§!　$aemusa_p04.arctic_cost$。形成$d_geothermal_vent$、$d_rich_mountain$和$d_lichen_fields$，额外支持3发电、3采矿、1农业区划。干旱地貌偏农业，极地地貌偏发电与采矿；选择前也请核对殖民物种的宜居度。\n\n§H确认后§!：支付所选费用并立即造境，不能再用本平台换另一套配方。随后打开目标星球发起正常殖民，选择适宜物种并安排殖民船；三种气候的运行态平台基准维护均为每月25能源。"
  aemusa_p04.arid:0 "支付干旱方案费用，实施造境。"
  aemusa_p04.arctic:0 "支付极地方案费用，实施造境。"
  aemusa_p04.close:0 "暂不支付，收起方案。"
