@@ -17,3 +17,53 @@ defined_text = {
 	}
 	default = aemusa_exclusive_link_open
 }
+
+
+# 危机准备页读取现有状态，不推进任何工程。
+defined_text = {
+	name = GetAemusaPrepSurvey
+	random = no
+	text = {
+		trigger = { has_country_flag = aemusa_ms_country_anchor_baseline_recorded }
+		localization_key = aemusa_exclusive.prep.survey_ready
+	}
+	default = aemusa_exclusive.prep.survey_waiting
+}
+
+defined_text = {
+	name = GetAemusaPrepLab
+	random = no
+	text = {
+		trigger = { has_country_flag = aemusa_ms_country_exclusive_laboratory_verified }
+		localization_key = aemusa_exclusive.prep.lab_ready
+	}
+	text = {
+		trigger = { has_country_flag = aemusa_ms_country_exclusive_laboratory_pending }
+		localization_key = aemusa_exclusive.prep.lab_pending
+	}
+	default = aemusa_exclusive.prep.lab_waiting
+}
+
+defined_text = {
+	name = GetAemusaPrepResponse
+	random = no
+	text = {
+		trigger = { has_country_flag = aemusa_ms_country_exclusive_public_response_ready }
+		localization_key = aemusa_exclusive.prep.response_ready
+	}
+	text = {
+		trigger = { has_country_flag = aemusa_ms_country_exclusive_public_response_pending }
+		localization_key = aemusa_exclusive.prep.response_pending
+	}
+	default = aemusa_exclusive.prep.response_waiting
+}
+
+defined_text = {
+	name = GetAemusaPrepHub
+	random = no
+	text = {
+		trigger = { aemusa_ms_baseline_operational = yes }
+		localization_key = aemusa_exclusive.prep.hub_ready
+	}
+	default = aemusa_exclusive.prep.hub_waiting
+}
