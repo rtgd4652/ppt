@@ -12,7 +12,7 @@
  aemusa_exclusive.20.relocate:0 "撤下失效、失控或不可达的目标，返回重新定位。"
  aemusa_exclusive.20.confirm:0 "三线记录吻合。公布目标并启动90天预警。"
  aemusa_exclusive.20.title:0 "三线验证与现实准备"
- aemusa_exclusive.20.desc:0 "§H当前准备§!\n基线测量 [Root.GetAemusaPrepSurvey]　独立复核 [Root.GetAemusaPrepLab]\n公共响应 [Root.GetAemusaPrepResponse]　基线枢纽 [Root.GetAemusaPrepHub]\n\n定位后，请在§Y情报日志§!中选择§Y现场现实基线测量§!，派有科学家的科研船前往目标完成30天项目。定位不会自动完成测量；中断后可重新安排。\n\n独立复核与公共响应各需30天，费用见选项。已完成的工作保留；预警前目标失效或失去控制时，可撤下重选。\n\n同时用工程船建造并升级§Y现实基线枢纽§!。现场测量、两项准备与运行中的枢纽齐备后，即可公开90天预警。\n\n目标需位于本国拥有并控制、且§Y现实恒定旗舰§!有航路抵达的非首都星系：无人且不可殖民的天体，仅有一处普通能源或矿物矿藏，无异常、遗址或已用锚点。缺少目标时可继续调查与扩张；已有合格天体时，请检查旗舰航路与通行条件。"
+ aemusa_exclusive.20.desc:0 "§H当前准备§!\n目标现场 [Root.GetAemusaPrepTarget]\n基线测量 [Root.GetAemusaPrepSurvey]　独立复核 [Root.GetAemusaPrepLab]\n公共响应 [Root.GetAemusaPrepResponse]　基线枢纽 [Root.GetAemusaPrepHub]\n\n定位后，请在§Y情报日志§!中选择§Y现场现实基线测量§!，派有科学家的科研船前往目标完成30天项目。定位不会自动完成测量；中断后可重新安排。\n\n独立复核与公共响应各需30天，费用见选项。已完成的工作保留；预警前目标失效或失去控制时，可撤下重选。\n\n同时用工程船建造并升级§Y现实基线枢纽§!。现场测量、两项准备与运行中的枢纽齐备后，即可公开90天预警。\n\n目标需位于本国拥有并控制、且§Y现实恒定旗舰§!有航路抵达的非首都星系：无人且不可殖民的天体，仅有一处普通能源或矿物矿藏，无异常、遗址或已用锚点。缺少目标时可继续调查与扩张；已有合格天体时，请检查旗舰航路与通行条件。"
  aemusa_exclusive.25.close:0 "暂时结束通讯。"
  aemusa_exclusive.25.title:0 "预警中的资源节点"
  aemusa_exclusive.25.linked_desc:0 "目标为§Y[aemusa_ms_current_anchor_target.GetName]§!。舰队还有90天部署。此前每永久失去一处资源节点，此处的起始压力便增加1点。当前为§Y[Root.aemusa_ms_country_anchor_pressure]/12§!。\n\n这次的投影会与其他锚点发生关联。成锚后，没有旗舰维持恒定的月份，压力上升1点。关联仍在时，每月额外上升1点。达到12点，预警中标明的矿藏将永久消失。\n\n[Root.GetAemusaCoreLinkState]。可在这里安排枢纽隔离，也可以部署舰队，成锚后直接击破投影。"
@@ -84,3 +84,8 @@
  aemusa_exclusive.prep.response_pending:0 "§H进行中§!"
  aemusa_exclusive.prep.hub_ready:0 "§G运行中§!"
  aemusa_exclusive.prep.hub_waiting:0 "§Y尚未有效运营§!"
+
+ aemusa_exclusive.prep.target_waiting:0 "§Y待定位§!"
+ aemusa_exclusive.prep.target_invalid:0 "§R现场控制或矿藏条件已变§!"
+ aemusa_exclusive.prep.target_unreachable:0 "§Y旗舰暂无法抵达，请检查舰体状态和航路§!"
+ aemusa_exclusive.prep.target_ready:0 "§G已定位，现场有效，旗舰可抵达§!"

@@ -67,3 +67,27 @@ defined_text = {
 	}
 	default = aemusa_exclusive.prep.hub_waiting
 }
+
+# 目标状态按定位、现场条件和旗舰航路顺序显示首项阻塞。
+defined_text = {
+	name = GetAemusaPrepTarget
+	random = no
+	text = {
+		trigger = { aemusa_ms_anchor_located = no }
+		localization_key = aemusa_exclusive.prep.target_waiting
+	}
+	text = {
+		trigger = {
+			OR = {
+				aemusa_ms_anchor_controlled = no
+				aemusa_ms_anchor_host_intact = no
+			}
+		}
+		localization_key = aemusa_exclusive.prep.target_invalid
+	}
+	text = {
+		trigger = { aemusa_ms_anchor_reachable = no }
+		localization_key = aemusa_exclusive.prep.target_unreachable
+	}
+	default = aemusa_exclusive.prep.target_ready
+}

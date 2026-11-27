@@ -1,0 +1,57 @@
+# 国家作用域的只读人物资格说明；与首都工坊原资格条件一致，不修改参与旗或任务。
+defined_text = {
+    name = GetArtifactCollaborationAnStatus
+    random = no
+    text = {
+        trigger = { ar_an_available = no }
+        localization_key = artifact_engineering.person_absent
+    }
+    text = {
+        trigger = { ar_an_official = no }
+        localization_key = artifact_engineering.an_wrong_duty
+    }
+    text = {
+        trigger = { NOT = { check_variable = { which = ar_an_completed_count value >= 1 } } }
+        localization_key = artifact_engineering.an_missing_record
+    }
+    text = {
+        trigger = { artifact_engineering_an_qualified = no }
+        localization_key = artifact_engineering.person_busy
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_an_committed }
+        localization_key = artifact_engineering.person_committed
+    }
+    default = artifact_engineering.person_qualified
+}
+
+defined_text = {
+    name = GetArtifactCollaborationLiStatus
+    random = no
+    text = {
+        trigger = { ar_li_available = no }
+        localization_key = artifact_engineering.person_absent
+    }
+    text = {
+        trigger = {
+            NOR = {
+                ar_li_official = yes
+                ar_li_scientist = yes
+            }
+        }
+        localization_key = artifact_engineering.li_wrong_duty
+    }
+    text = {
+        trigger = { NOT = { check_variable = { which = ar_li_completed_count value >= 1 } } }
+        localization_key = artifact_engineering.li_missing_record
+    }
+    text = {
+        trigger = { artifact_engineering_li_qualified = no }
+        localization_key = artifact_engineering.person_busy
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_li_committed }
+        localization_key = artifact_engineering.person_committed
+    }
+    default = artifact_engineering.person_qualified
+}

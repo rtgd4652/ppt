@@ -22,6 +22,19 @@ country_event = {
             }
         }
     }
+    # 两页成长名册都能找到自由协作；无在途工坊时转到原准备或结果页。
+    option = {
+        name = artifact_engineering.open_collaboration
+        hidden_effect = {
+            if = {
+                limit = { artifact_engineering_collaboration_editable = yes }
+                country_event = { id = artifact_engineering.40 }
+            }
+            else = {
+                country_event = { id = artifact_engineering.10 }
+            }
+        }
+    }
     option = {
         name = artifact_growth.workshop
         hidden_effect = {
@@ -62,6 +75,19 @@ country_event = {
         hidden_effect = {
             country_event = {
                 id = artifact_growth.1
+            }
+        }
+    }
+    # 两页成长名册都能找到自由协作；无在途工坊时转到原准备或结果页。
+    option = {
+        name = artifact_engineering.open_collaboration
+        hidden_effect = {
+            if = {
+                limit = { artifact_engineering_collaboration_editable = yes }
+                country_event = { id = artifact_engineering.40 }
+            }
+            else = {
+                country_event = { id = artifact_engineering.10 }
             }
         }
     }

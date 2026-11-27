@@ -33,7 +33,7 @@
 
  artifact_engineering.collaboration:0 "调整协作安排"
  artifact_engineering.collaboration_title:0 "首都工坊：自由协作"
- artifact_engineering.collaboration_body:0 "试验对象：§Y[ae_eng_target.GetName]§!\n已完成工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n主导者保持开工时的人选。协作者可以加入或退出，不再支付一份开工费；费用、目标和已完成工作保持。加入者须完成过自己的核心工作、结束原任务与恢复期，并担任合适职业。\n\n调整只影响之后的有效月度工作，反复打开或切换不会补进度。退出的协作者释放个人任务占用；完成时仍在项目中的参与者按原规则领取经验。"
+ artifact_engineering.collaboration_body:0 "试验对象：§Y[ae_eng_target.GetName]§!\n已完成工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n\n主导者保持开工时的人选。协作者可以加入或退出，不再支付一份开工费；费用、目标和已完成工作保持。加入者须完成过自己的核心工作、结束原任务与恢复期，并担任合适职业。\n\n调整只影响之后的有效月度工作，反复打开或切换不会补进度。退出的协作者释放个人任务占用；完成时仍在项目中的参与者按原规则领取经验。"
  artifact_engineering.collaboration_an_solo:0 "当前由§H安§!独立主导。\n\n$artifact_engineering.collaboration_body$"
  artifact_engineering.collaboration_an_paired:0 "当前由§H安§!主导，§H丽§!协作。\n\n$artifact_engineering.collaboration_body$"
  artifact_engineering.collaboration_li_solo:0 "当前由§H丽§!独立主导。\n\n$artifact_engineering.collaboration_body$"
@@ -44,3 +44,13 @@
  artifact_engineering.withdraw_li:0 "丽退出协作，由安继续主导"
  artifact_engineering.require_collaboration_site:0 "原工坊须仍可作业，主导者须保持原有资格。占领、轰炸或主导者失职期间，可先撤回已有协作者，待条件恢复再邀请加入。"
  artifact_engineering.back_to_project:0 "返回工程进度"
+
+ artifact_engineering.open_collaboration:0 "查看自由协作（首都工坊）"
+ artifact_engineering.person_absent:0 "§R当前未入驻§!"
+ artifact_engineering.an_wrong_duty:0 "§Y需改任行政官§!"
+ artifact_engineering.li_wrong_duty:0 "§Y需改任行政官或科学家§!"
+ artifact_engineering.an_missing_record:0 "§Y尚无时序学习完成记录§!"
+ artifact_engineering.li_missing_record:0 "§Y尚无责任投资完成记录§!"
+ artifact_engineering.person_busy:0 "§Y个人任务、待领取记录或恢复期尚未结束§!"
+ artifact_engineering.person_committed:0 "§G已参与本次工坊§!"
+ artifact_engineering.person_qualified:0 "§G人物资格已满足§!；加入仍需现场可作业"

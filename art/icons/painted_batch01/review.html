@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>首批六张图标 · 本地对照</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101a26;color:#eaf0f5;font:16px/1.55 'Microsoft YaHei',sans-serif}
+main{max-width:1240px;margin:auto;padding:32px 24px 56px}h1{font-size:30px;margin:0 0 10px}h2{font-size:19px;margin:0}
+p{color:#b5c5d6}nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:24px 0}
+button{font:inherit;color:inherit;background:#203146;border:1px solid #4a617a;border-radius:7px;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true]{background:#3d5980;border-color:#9bbbe1}.spacer{flex:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:20px}
+article{background:#172536;border:1px solid #34475c;border-radius:12px;padding:20px}
+article header{display:flex;justify-content:space-between;gap:12px;align-items:baseline}header span{font-size:13px;color:#aabfd4;white-space:nowrap}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}figure{margin:0;text-align:center}
+.well{min-height:180px;display:flex;align-items:center;justify-content:center;background:#0d1724;border-radius:8px;overflow:auto}
+.well img{object-fit:contain;flex:none}body.light .well{background:#e4e9ee}body.zoom .well{min-height:280px}
+body.zoom .comparison{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}body.zoom .well img{transform:scale(2)}
+figcaption{color:#b8cadc;font-size:14px;margin-top:8px}article p{font-size:14px;margin:16px 0 0}
+summary{cursor:pointer;color:#d1e6ff;margin-top:18px}ul{padding-left:20px}li{margin:10px 0}small{display:block;color:#a7b6c8;overflow-wrap:anywhere;font-size:12px}
+.technical{overflow-wrap:anywhere;font-family:monospace}footer{margin-top:30px;color:#a7b6c8;font-size:14px}a{color:#bbd9ff}
+@media(max-width:430px){main{padding:22px 12px}.cards{grid-template-columns:1fr}article{padding:14px}}
+</style><main><h1>首批六张图标 · 本地对照</h1>
+<p>左侧为保留的旧占位，右侧为已接入的绘画候选。默认按128／64像素原生尺寸显示；图像来自现有本地文件，没有重绘或上传。</p>
+<nav aria-label="对照筛选"><button data-filter="全部" aria-pressed="true">全部</button><button data-filter="建筑" aria-pressed="false">建筑</button><button data-filter="科技" aria-pressed="false">科技</button><button data-filter="飞升" aria-pressed="false">飞升</button><span class="spacer"></span><button id="tone" aria-pressed="false">浅色背景</button><button id="zoom" aria-pressed="false">放大2倍</button></nav>
+<section class="cards"><article data-group="建筑">
+<header><h2>七日调度中枢</h2><span>建筑 · 128×128</span></header>
+<div class="comparison"><figure><div class="well"><img src="../../../mod/gfx/interface/icons/buildings/building_artifact_seven_day_command.png" width="128" height="128" alt="七日调度中枢旧占位图"></div><figcaption>旧占位</figcaption></figure>
+<figure><div class="well"><img src="../milestone4_v02/exports/building_seven_day_command_v02_128.png" width="128" height="128" alt="七日调度中枢当前绘画候选"></div><figcaption>当前候选</figcaption></figure></div>
+<p>绘画方向已有正向反馈，具体外观仍待确认。</p><details><summary>查看 1 个使用对象</summary><ul><li><span>七日调度中枢</span><small>building_artifact_seven_day_command · 显式引用</small></li></ul>
+<p class="technical">GFX_building_artifact_seven_day_command</p></details></article>
+<article data-group="科技">
+<header><h2>七日后勤网络</h2><span>科技 · 128×128</span></header>
+<div class="comparison"><figure><div class="well"><img src="../../../mod/gfx/interface/icons/technologies/tech_artifact_seven_day_logistics.png" width="128" height="128" alt="七日后勤网络旧占位图"></div><figcaption>旧占位</figcaption></figure>
+<figure><div class="well"><img src="../milestone4_v02/exports/tech_seven_day_logistics_v02_128.png" width="128" height="128" alt="七日后勤网络当前绘画候选"></div><figcaption>当前候选</figcaption></figure></div>
+<p>绘画方向已有正向反馈，具体外观仍待确认。</p><details><summary>查看 7 个使用对象</summary><ul><li><span>七日后勤网络</span><small>tech_artifact_seven_day_logistics · 显式引用</small></li><li><span>星际物资联运</span><small>tech_artifact_intercolony_transport · 显式引用</small></li><li><span>相位机动推进</span><small>tech_artifact_phase_maneuvering · 显式引用</small></li><li><span>远征整补体系</span><small>tech_artifact_expedition_reconstitution · 显式引用</small></li><li><span>超空间航行协调</span><small>tech_artifact_hyperspace_coordination · 显式引用</small></li><li><span>记忆档案编目</span><small>tech_artifact_memory_cataloguing · 显式引用</small></li><li><span>实验复现体系</span><small>tech_artifact_public_reproduction_protocol · 显式引用</small></li></ul>
+<p class="technical">GFX_tech_artifact_seven_day_logistics</p></details></article>
+<article data-group="飞升">
+<header><h2>神器共鸣之路</h2><span>飞升 · 64×64</span></header>
+<div class="comparison"><figure><div class="well"><img src="../../../mod/gfx/interface/icons/ascension_perks/ap_artifact_user_resonance_path.png" width="64" height="64" alt="神器共鸣之路旧占位图"></div><figcaption>旧占位</figcaption></figure>
+<figure><div class="well"><img src="../milestone4_v02/exports/ap_resonance_path_v02_64.png" width="64" height="64" alt="神器共鸣之路当前绘画候选"></div><figcaption>当前候选</figcaption></figure></div>
+<p>64像素轮廓仍需正式评审，当前保持候选。</p><details><summary>查看 1 个使用对象</summary><ul><li><span>神器共鸣之路</span><small>ap_artifact_user_resonance_path · 默认键匹配</small></li></ul>
+<p class="technical">GFX_ap_artifact_user_resonance_path</p></details></article>
+<article data-group="建筑">
+<header><h2>黑门观测站</h2><span>建筑 · 128×128</span></header>
+<div class="comparison"><figure><div class="well"><img src="../../../mod/gfx/interface/icons/buildings/building_artifact_black_gate_observatory.png" width="128" height="128" alt="黑门观测站旧占位图"></div><figcaption>旧占位</figcaption></figure>
+<figure><div class="well"><img src="../milestone4_batch02/exports/building_black_gate_observatory_v01_128.png" width="128" height="128" alt="黑门观测站当前绘画候选"></div><figcaption>当前候选</figcaption></figure></div>
+<p>黑门暗面仍有晶片／碎片感，128像素细节可继续收敛。</p><details><summary>查看 7 个使用对象</summary><ul><li><span>黑门观测站</span><small>building_artifact_black_gate_observatory · 显式引用</small></li><li><span>受控边界实验室</span><small>building_artifact_controlled_boundary_lab · 显式引用</small></li><li><span>长基线传感阵列</span><small>building_artifact_long_baseline_array · 显式引用</small></li><li><span>相位预警阵列</span><small>building_artifact_phase_warning_array · 显式引用</small></li><li><span>高维观测复核站</span><small>building_artifact_high_dimensional_review_station · 显式引用</small></li><li><span>基准观测站</span><small>building_artifact_baseline_observation_station · 显式引用</small></li><li><span>异常样本保管库</span><small>building_artifact_sample_repository · 显式引用</small></li></ul>
+<p class="technical">GFX_building_artifact_black_gate_observatory</p></details></article>
+<article data-group="科技">
+<header><h2>黑门观测体系</h2><span>科技 · 128×128</span></header>
+<div class="comparison"><figure><div class="well"><img src="../../../mod/gfx/interface/icons/technologies/tech_artifact_black_gate_observation.png" width="128" height="128" alt="黑门观测体系旧占位图"></div><figcaption>旧占位</figcaption></figure>
+<figure><div class="well"><img src="../milestone4_batch02/exports/tech_black_gate_observation_v01_128.png" width="128" height="128" alt="黑门观测体系当前绘画候选"></div><figcaption>当前候选</figcaption></figure></div>
+<p>黑门暗面仍有晶片／碎片感，128像素细节可继续收敛。</p><details><summary>查看 11 个使用对象</summary><ul><li><span>黑门观测体系</span><small>tech_artifact_black_gate_observation · 显式引用</small></li><li><span>受控边界实验</span><small>tech_artifact_controlled_boundary_experiments · 显式引用</small></li><li><span>危机信号鉴别</span><small>tech_artifact_crisis_signal_identification · 显式引用</small></li><li><span>多源异常比对</span><small>tech_artifact_multi_source_comparison · 显式引用</small></li><li><span>长基线高维测量</span><small>tech_artifact_long_baseline_measurement · 显式引用</small></li><li><span>相位扰动预警</span><small>tech_artifact_phase_disturbance_warning · 显式引用</small></li><li><span>跨殖民地观测联校</span><small>tech_artifact_cross_colony_calibration · 显式引用</small></li><li><span>高维模型复核</span><small>tech_artifact_high_dimensional_model_review · 显式引用</small></li><li><span>基准观测标定</span><small>tech_artifact_baseline_observation_calibration · 显式引用</small></li><li><span>异常样本封存</span><small>tech_artifact_sample_containment · 显式引用</small></li><li><span>相位测距阵列</span><small>tech_artifact_phase_ranging_array · 显式引用</small></li></ul>
+<p class="technical">GFX_tech_artifact_black_gate_observation</p></details></article>
+<article data-group="飞升">
+<header><h2>神器终解之路</h2><span>飞升 · 64×64</span></header>
+<div class="comparison"><figure><div class="well"><img src="../../../mod/gfx/interface/icons/ascension_perks/ap_artifact_user_apotheosis_path.png" width="64" height="64" alt="神器终解之路旧占位图"></div><figcaption>旧占位</figcaption></figure>
+<figure><div class="well"><img src="../milestone4_batch02/exports/ap_apotheosis_path_v01_64.png" width="64" height="64" alt="神器终解之路当前绘画候选"></div><figcaption>当前候选</figcaption></figure></div>
+<p>64像素轮廓仍需正式评审，当前保持候选。</p><details><summary>查看 1 个使用对象</summary><ul><li><span>神器终解之路</span><small>ap_artifact_user_apotheosis_path · 默认键匹配</small></li></ul>
+<p class="technical">GFX_ap_artifact_user_apotheosis_path</p></details></article></section>
+<footer>共有6个独立图标目标；同图被多个对象引用不计为新增绘图。显式引用和默认键匹配分别标示，源码匹配不等于实机显示通过。外观与发布审核仍待确认。<br><a href="consumer_map.json">完整消费者清单</a> · <a href="README.md">来源和接入说明</a></footer>
+</main><script>
+document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{
+document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+document.querySelectorAll('article').forEach(card=>card.hidden=button.dataset.filter!=='全部'&&card.dataset.group!==button.dataset.filter);
+}));
+for(const [id,cls] of [['tone','light'],['zoom','zoom']]){const button=document.getElementById(id);button.addEventListener('click',()=>{const active=document.body.classList.toggle(cls);button.setAttribute('aria-pressed',String(active));});}
+</script></html>

@@ -1,0 +1,396 @@
+{
+  "batch": "painted_batch01",
+  "unique_icon_targets": 6,
+  "mapped_consumer_references": 28,
+  "lookup_scope": "explicit icon fields and implicit key matches in mod/common; runtime not verified",
+  "new_images_generated": 0,
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-004",
+      "title": "七日调度中枢",
+      "target_gfx": "GFX_building_artifact_seven_day_command",
+      "source": "art/icons/milestone4_v02/exports/building_seven_day_command_v02_128.dds",
+      "source_png": "art/icons/milestone4_v02/exports/building_seven_day_command_v02_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_building_seven_day_command.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/buildings/building_artifact_seven_day_command.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending",
+      "consumers": [
+        {
+          "key": "building_artifact_seven_day_command",
+          "title": "七日调度中枢",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/aemusa_buildings.txt",
+          "line": 207
+        }
+      ],
+      "legacy_preview": "mod/gfx/interface/icons/buildings/building_artifact_seven_day_command.png",
+      "preview_matches_both_runtime_textures": true,
+      "group": "建筑"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-005",
+      "title": "七日后勤网络",
+      "target_gfx": "GFX_tech_artifact_seven_day_logistics",
+      "source": "art/icons/milestone4_v02/exports/tech_seven_day_logistics_v02_128.dds",
+      "source_png": "art/icons/milestone4_v02/exports/tech_seven_day_logistics_v02_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_tech_seven_day_logistics.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/technologies/tech_artifact_seven_day_logistics.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending",
+      "consumers": [
+        {
+          "key": "tech_artifact_seven_day_logistics",
+          "title": "七日后勤网络",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/aemusa_technology.txt",
+          "line": 116
+        },
+        {
+          "key": "tech_artifact_intercolony_transport",
+          "title": "星际物资联运",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_civil_supply_technology.txt",
+          "line": 47
+        },
+        {
+          "key": "tech_artifact_phase_maneuvering",
+          "title": "相位机动推进",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_close_combat_technology.txt",
+          "line": 74
+        },
+        {
+          "key": "tech_artifact_expedition_reconstitution",
+          "title": "远征整补体系",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_joint_operations_technology.txt",
+          "line": 21
+        },
+        {
+          "key": "tech_artifact_hyperspace_coordination",
+          "title": "超空间航行协调",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_midgame_military_technology.txt",
+          "line": 47
+        },
+        {
+          "key": "tech_artifact_memory_cataloguing",
+          "title": "记忆档案编目",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_public_foundation_technology.txt",
+          "line": 115
+        },
+        {
+          "key": "tech_artifact_public_reproduction_protocol",
+          "title": "实验复现体系",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_research_reproduction_technology.txt",
+          "line": 8
+        }
+      ],
+      "legacy_preview": "mod/gfx/interface/icons/technologies/tech_artifact_seven_day_logistics.png",
+      "preview_matches_both_runtime_textures": true,
+      "group": "科技"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-006",
+      "title": "神器共鸣之路",
+      "target_gfx": "GFX_ap_artifact_user_resonance_path",
+      "source": "art/icons/milestone4_v02/exports/ap_resonance_path_v02_64.dds",
+      "source_png": "art/icons/milestone4_v02/exports/ap_resonance_path_v02_64.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_ap_resonance_path.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/ascension_perks/ap_artifact_user_resonance_path.dds",
+      "registration": "mod/interface/aemusa_progression_icons.gfx",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending",
+      "consumers": [
+        {
+          "key": "ap_artifact_user_resonance_path",
+          "title": "神器共鸣之路",
+          "category": "ascension_perks",
+          "lookup": "implicit_key_match",
+          "file": "mod/common/ascension_perks/aemusa_ascension_perks.txt",
+          "line": 4
+        }
+      ],
+      "legacy_preview": "mod/gfx/interface/icons/ascension_perks/ap_artifact_user_resonance_path.png",
+      "preview_matches_both_runtime_textures": true,
+      "group": "飞升"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-007",
+      "title": "黑门观测站",
+      "target_gfx": "GFX_building_artifact_black_gate_observatory",
+      "source": "art/icons/milestone4_batch02/exports/building_black_gate_observatory_v01_128.dds",
+      "source_png": "art/icons/milestone4_batch02/exports/building_black_gate_observatory_v01_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_building_black_gate_observatory.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/buildings/building_artifact_black_gate_observatory.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending",
+      "consumers": [
+        {
+          "key": "building_artifact_black_gate_observatory",
+          "title": "黑门观测站",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/aemusa_buildings.txt",
+          "line": 76
+        },
+        {
+          "key": "building_artifact_controlled_boundary_lab",
+          "title": "受控边界实验室",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/artifact_boundary_engineering_buildings.txt",
+          "line": 5
+        },
+        {
+          "key": "building_artifact_long_baseline_array",
+          "title": "长基线传感阵列",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/artifact_midgame_sensing_buildings.txt",
+          "line": 5
+        },
+        {
+          "key": "building_artifact_phase_warning_array",
+          "title": "相位预警阵列",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/artifact_midgame_sensing_buildings.txt",
+          "line": 73
+        },
+        {
+          "key": "building_artifact_high_dimensional_review_station",
+          "title": "高维观测复核站",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/artifact_observation_review_buildings.txt",
+          "line": 6
+        },
+        {
+          "key": "building_artifact_baseline_observation_station",
+          "title": "基准观测站",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+          "line": 6
+        },
+        {
+          "key": "building_artifact_sample_repository",
+          "title": "异常样本保管库",
+          "category": "buildings",
+          "lookup": "explicit_icon",
+          "file": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+          "line": 223
+        }
+      ],
+      "legacy_preview": "mod/gfx/interface/icons/buildings/building_artifact_black_gate_observatory.png",
+      "preview_matches_both_runtime_textures": true,
+      "group": "建筑"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-008",
+      "title": "黑门观测体系",
+      "target_gfx": "GFX_tech_artifact_black_gate_observation",
+      "source": "art/icons/milestone4_batch02/exports/tech_black_gate_observation_v01_128.dds",
+      "source_png": "art/icons/milestone4_batch02/exports/tech_black_gate_observation_v01_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_tech_black_gate_observation.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/technologies/tech_artifact_black_gate_observation.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending",
+      "consumers": [
+        {
+          "key": "tech_artifact_black_gate_observation",
+          "title": "黑门观测体系",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/aemusa_technology.txt",
+          "line": 26
+        },
+        {
+          "key": "tech_artifact_controlled_boundary_experiments",
+          "title": "受控边界实验",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+          "line": 8
+        },
+        {
+          "key": "tech_artifact_crisis_signal_identification",
+          "title": "危机信号鉴别",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_crisis_intelligence_technology.txt",
+          "line": 5
+        },
+        {
+          "key": "tech_artifact_multi_source_comparison",
+          "title": "多源异常比对",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_midgame_observation_energy_technology.txt",
+          "line": 8
+        },
+        {
+          "key": "tech_artifact_long_baseline_measurement",
+          "title": "长基线高维测量",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+          "line": 8
+        },
+        {
+          "key": "tech_artifact_phase_disturbance_warning",
+          "title": "相位扰动预警",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+          "line": 29
+        },
+        {
+          "key": "tech_artifact_cross_colony_calibration",
+          "title": "跨殖民地观测联校",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_observation_calibration_technology.txt",
+          "line": 5
+        },
+        {
+          "key": "tech_artifact_high_dimensional_model_review",
+          "title": "高维模型复核",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_observation_review_technology.txt",
+          "line": 4
+        },
+        {
+          "key": "tech_artifact_baseline_observation_calibration",
+          "title": "基准观测标定",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_public_foundation_technology.txt",
+          "line": 8
+        },
+        {
+          "key": "tech_artifact_sample_containment",
+          "title": "异常样本封存",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_public_foundation_technology.txt",
+          "line": 72
+        },
+        {
+          "key": "tech_artifact_phase_ranging_array",
+          "title": "相位测距阵列",
+          "category": "technology",
+          "lookup": "explicit_icon",
+          "file": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+          "line": 30
+        }
+      ],
+      "legacy_preview": "mod/gfx/interface/icons/technologies/tech_artifact_black_gate_observation.png",
+      "preview_matches_both_runtime_textures": true,
+      "group": "科技"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-009",
+      "title": "神器终解之路",
+      "target_gfx": "GFX_ap_artifact_user_apotheosis_path",
+      "source": "art/icons/milestone4_batch02/exports/ap_apotheosis_path_v01_64.dds",
+      "source_png": "art/icons/milestone4_batch02/exports/ap_apotheosis_path_v01_64.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_ap_apotheosis_path.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/ascension_perks/ap_artifact_user_apotheosis_path.dds",
+      "registration": "mod/interface/aemusa_progression_icons.gfx",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending",
+      "consumers": [
+        {
+          "key": "ap_artifact_user_apotheosis_path",
+          "title": "神器终解之路",
+          "category": "ascension_perks",
+          "lookup": "implicit_key_match",
+          "file": "mod/common/ascension_perks/aemusa_ascension_perks.txt",
+          "line": 35
+        }
+      ],
+      "legacy_preview": "mod/gfx/interface/icons/ascension_perks/ap_artifact_user_apotheosis_path.png",
+      "preview_matches_both_runtime_textures": true,
+      "group": "飞升"
+    }
+  ]
+}
