@@ -1,0 +1,141 @@
+{
+  "batch": "painted_batch01",
+  "source_policy": "existing_candidates_copied_without_image_editing",
+  "media_storage": "local_only",
+  "registration_only_change": true,
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-004",
+      "title": "七日调度中枢",
+      "target_gfx": "GFX_building_artifact_seven_day_command",
+      "source": "art/icons/milestone4_v02/exports/building_seven_day_command_v02_128.dds",
+      "source_png": "art/icons/milestone4_v02/exports/building_seven_day_command_v02_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_building_seven_day_command.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/buildings/building_artifact_seven_day_command.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-005",
+      "title": "七日后勤网络",
+      "target_gfx": "GFX_tech_artifact_seven_day_logistics",
+      "source": "art/icons/milestone4_v02/exports/tech_seven_day_logistics_v02_128.dds",
+      "source_png": "art/icons/milestone4_v02/exports/tech_seven_day_logistics_v02_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_tech_seven_day_logistics.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/technologies/tech_artifact_seven_day_logistics.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-006",
+      "title": "神器共鸣之路",
+      "target_gfx": "GFX_ap_artifact_user_resonance_path",
+      "source": "art/icons/milestone4_v02/exports/ap_resonance_path_v02_64.dds",
+      "source_png": "art/icons/milestone4_v02/exports/ap_resonance_path_v02_64.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_ap_resonance_path.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/ascension_perks/ap_artifact_user_resonance_path.dds",
+      "registration": "mod/interface/aemusa_progression_icons.gfx",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-007",
+      "title": "黑门观测站",
+      "target_gfx": "GFX_building_artifact_black_gate_observatory",
+      "source": "art/icons/milestone4_batch02/exports/building_black_gate_observatory_v01_128.dds",
+      "source_png": "art/icons/milestone4_batch02/exports/building_black_gate_observatory_v01_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_building_black_gate_observatory.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/buildings/building_artifact_black_gate_observatory.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-008",
+      "title": "黑门观测体系",
+      "target_gfx": "GFX_tech_artifact_black_gate_observation",
+      "source": "art/icons/milestone4_batch02/exports/tech_black_gate_observation_v01_128.dds",
+      "source_png": "art/icons/milestone4_batch02/exports/tech_black_gate_observation_v01_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_tech_black_gate_observation.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/technologies/tech_artifact_black_gate_observation.dds",
+      "registration": "mod/interface/aemusa_generated_icons.gfx",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "asset_id": "ASSET-M4-ICON-SAMPLE-009",
+      "title": "神器终解之路",
+      "target_gfx": "GFX_ap_artifact_user_apotheosis_path",
+      "source": "art/icons/milestone4_batch02/exports/ap_apotheosis_path_v01_64.dds",
+      "source_png": "art/icons/milestone4_batch02/exports/ap_apotheosis_path_v01_64.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch01/aep01_ap_apotheosis_path.dds",
+      "preserved_legacy_texture": "mod/gfx/interface/icons/ascension_perks/ap_artifact_user_apotheosis_path.dds",
+      "registration": "mod/interface/aemusa_progression_icons.gfx",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dds_png_roundtrip_equal": true,
+      "local_copy_exact": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    }
+  ]
+}

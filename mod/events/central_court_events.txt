@@ -9,6 +9,12 @@ country_event = {
     is_triggered_only = yes
     trigger = { cc_player_country = yes }
     immediate = { cc_refresh_records = yes }
+    # 与白夜馆共用当前合法的主线入口。
+    option = {
+        name = cc.story_progress
+        trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
+        hidden_effect = { country_event = { id = aemusa_ms.2 } }
+    }
     option = {
         name = cc.install
         trigger = { cc_install_available = yes }

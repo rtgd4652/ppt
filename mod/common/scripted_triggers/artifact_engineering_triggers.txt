@@ -124,3 +124,54 @@ artifact_engineering_work_ready = {
         artifact_engineering_li_qualified = yes
     }
 }
+
+# 在途自由协作仅调整原项目的协作者；主导者、已付账本和目标不改变。
+# 失去控制或协作者转职时仍可撤回协作，失去所有权则沿原流程中止。
+artifact_engineering_collaboration_editable = {
+    artifact_engineering_player = yes
+    has_country_flag = ae_eng_active
+    has_country_flag = ae_eng_paid
+    NOR = {
+        has_country_flag = ae_eng_ready
+        has_country_flag = ae_eng_completed
+    }
+    artifact_engineering_target_valid = yes
+    OR = {
+        AND = {
+            has_country_flag = ae_eng_lead_an
+            has_country_flag = ae_eng_an_committed
+            NOT = { has_country_flag = ae_eng_lead_li }
+        }
+        AND = {
+            has_country_flag = ae_eng_lead_li
+            has_country_flag = ae_eng_li_committed
+            NOT = { has_country_flag = ae_eng_lead_an }
+        }
+    }
+}
+
+artifact_engineering_join_an_available = {
+    artifact_engineering_collaboration_editable = yes
+    has_country_flag = ae_eng_lead_li
+    NOT = { has_country_flag = ae_eng_an_committed }
+    artifact_engineering_work_ready = yes
+    artifact_engineering_an_qualified = yes
+}
+artifact_engineering_withdraw_an_available = {
+    artifact_engineering_collaboration_editable = yes
+    has_country_flag = ae_eng_lead_li
+    has_country_flag = ae_eng_an_committed
+}
+
+artifact_engineering_join_li_available = {
+    artifact_engineering_collaboration_editable = yes
+    has_country_flag = ae_eng_lead_an
+    NOT = { has_country_flag = ae_eng_li_committed }
+    artifact_engineering_work_ready = yes
+    artifact_engineering_li_qualified = yes
+}
+artifact_engineering_withdraw_li_available = {
+    artifact_engineering_collaboration_editable = yes
+    has_country_flag = ae_eng_lead_an
+    has_country_flag = ae_eng_li_committed
+}

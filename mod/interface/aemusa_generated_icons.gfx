@@ -17,7 +17,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_building_artifact_black_gate_observatory"
-		texturefile = "gfx/interface/icons/buildings/building_artifact_black_gate_observatory.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch01/aep01_building_black_gate_observatory.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
@@ -87,7 +87,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_building_artifact_seven_day_command"
-		texturefile = "gfx/interface/icons/buildings/building_artifact_seven_day_command.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch01/aep01_building_seven_day_command.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
@@ -292,7 +292,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_tech_artifact_black_gate_observation"
-		texturefile = "gfx/interface/icons/technologies/tech_artifact_black_gate_observation.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch01/aep01_tech_black_gate_observation.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
@@ -367,7 +367,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_tech_artifact_seven_day_logistics"
-		texturefile = "gfx/interface/icons/technologies/tech_artifact_seven_day_logistics.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch01/aep01_tech_seven_day_logistics.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {

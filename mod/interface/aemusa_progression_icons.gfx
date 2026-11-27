@@ -31,12 +31,12 @@ spriteTypes = {
 	# 飞升图标分为神器使物种线与爱缪莎个人线。
 	spriteType = {
 		name = "GFX_ap_artifact_user_resonance_path"
-		texturefile = "gfx/interface/icons/ascension_perks/ap_artifact_user_resonance_path.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch01/aep01_ap_resonance_path.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
 		name = "GFX_ap_artifact_user_apotheosis_path"
-		texturefile = "gfx/interface/icons/ascension_perks/ap_artifact_user_apotheosis_path.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch01/aep01_ap_apotheosis_path.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {

@@ -83,6 +83,11 @@ country_event = {
         hidden_effect = { artifact_engineering_start_an_li = yes country_event = { id = artifact_engineering.10 } }
     }
     option = {
+        name = artifact_engineering.collaboration
+        trigger = { artifact_engineering_collaboration_editable = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.40 } }
+    }
+    option = {
         name = artifact_engineering.choose_research
         trigger = { has_country_flag = ae_eng_ready }
         hidden_effect = { country_event = { id = artifact_engineering.20 } }
@@ -137,5 +142,106 @@ country_event = {
     desc = artifact_engineering.loss.desc
     picture = GFX_evt_aemusa_white_night_pavilion
     is_triggered_only = yes
+    option = { name = artifact_engineering.close default_hide_option = yes }
+}
+
+# 既有首都工坊的在途协作安排；不将自由工程协作写成原著固定搭档关系。
+country_event = {
+    id = artifact_engineering.40
+    title = artifact_engineering.collaboration_title
+    desc = {
+        trigger = {
+            has_country_flag = ae_eng_lead_an
+            NOT = { has_country_flag = ae_eng_li_committed }
+        }
+        text = artifact_engineering.collaboration_an_solo
+    }
+    desc = {
+        trigger = {
+            has_country_flag = ae_eng_lead_an
+            has_country_flag = ae_eng_li_committed
+        }
+        text = artifact_engineering.collaboration_an_paired
+    }
+    desc = {
+        trigger = {
+            has_country_flag = ae_eng_lead_li
+            NOT = { has_country_flag = ae_eng_an_committed }
+        }
+        text = artifact_engineering.collaboration_li_solo
+    }
+    desc = {
+        trigger = {
+            has_country_flag = ae_eng_lead_li
+            has_country_flag = ae_eng_an_committed
+        }
+        text = artifact_engineering.collaboration_li_paired
+    }
+    picture = GFX_evt_aemusa_white_night_pavilion
+    is_triggered_only = yes
+    trigger = { artifact_engineering_collaboration_editable = yes }
+    immediate = { artifact_engineering_refresh = yes }
+    option = {
+        name = artifact_engineering.join_an
+        trigger = {
+            has_country_flag = ae_eng_lead_li
+            NOT = { has_country_flag = ae_eng_an_committed }
+        }
+        allow = {
+            custom_tooltip = {
+                fail_text = artifact_engineering.require_collaboration_site
+                artifact_engineering_work_ready = yes
+            }
+            custom_tooltip = {
+                fail_text = artifact_engineering.require_an
+                artifact_engineering_an_qualified = yes
+            }
+        }
+        hidden_effect = {
+            artifact_engineering_join_an = yes
+            country_event = { id = artifact_engineering.40 }
+        }
+    }
+    option = {
+        name = artifact_engineering.withdraw_an
+        trigger = { artifact_engineering_withdraw_an_available = yes }
+        hidden_effect = {
+            artifact_engineering_withdraw_an = yes
+            country_event = { id = artifact_engineering.40 }
+        }
+    }
+    option = {
+        name = artifact_engineering.join_li
+        trigger = {
+            has_country_flag = ae_eng_lead_an
+            NOT = { has_country_flag = ae_eng_li_committed }
+        }
+        allow = {
+            custom_tooltip = {
+                fail_text = artifact_engineering.require_collaboration_site
+                artifact_engineering_work_ready = yes
+            }
+            custom_tooltip = {
+                fail_text = artifact_engineering.require_li
+                artifact_engineering_li_qualified = yes
+            }
+        }
+        hidden_effect = {
+            artifact_engineering_join_li = yes
+            country_event = { id = artifact_engineering.40 }
+        }
+    }
+    option = {
+        name = artifact_engineering.withdraw_li
+        trigger = { artifact_engineering_withdraw_li_available = yes }
+        hidden_effect = {
+            artifact_engineering_withdraw_li = yes
+            country_event = { id = artifact_engineering.40 }
+        }
+    }
+    option = {
+        name = artifact_engineering.back_to_project
+        hidden_effect = { country_event = { id = artifact_engineering.10 } }
+    }
     option = { name = artifact_engineering.close default_hide_option = yes }
 }
