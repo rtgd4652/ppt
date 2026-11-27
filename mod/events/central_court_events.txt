@@ -15,6 +15,17 @@ country_event = {
         trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
         hidden_effect = { country_event = { id = aemusa_ms.2 } }
     }
+    # 与白夜馆共用成长名册及工坊的国家资格。
+    option = {
+        name = artifact_growth.open
+        trigger = { artifact_engineering_player = yes }
+        hidden_effect = { country_event = { id = artifact_growth.1 } }
+    }
+    option = {
+        name = artifact_engineering.open
+        trigger = { artifact_engineering_player = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.10 } }
+    }
     option = {
         name = cc.install
         trigger = { cc_install_available = yes }
