@@ -1,0 +1,13 @@
+# 结局军备专属图标；母版和DDS仅留本地，具体外观与实机显示待验。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_aemusa_fate_escort_weapons"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch02/aep02_fate_escort_weapons.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_aemusa_fate_escort_power"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch02/aep02_fate_escort_power.dds"
+		alwaystransparent = yes
+	}
+}

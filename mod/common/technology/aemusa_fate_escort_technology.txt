@@ -6,7 +6,7 @@ tech_aemusa_fate_escort_weapons = {
 	category = { particles }
 	cost = 18000
 	weight = 100
-	icon = "tech_artifact_tarot_calculation"
+	icon = "tech_aemusa_fate_escort_weapons"
 	prerequisites = { "tech_aemusa_fate_hull_interface" }
 	potential = { aemusa_fate_reward_available = yes }
 }
@@ -17,7 +17,7 @@ tech_aemusa_fate_escort_power = {
 	category = { voidcraft }
 	cost = 18000
 	weight = 100
-	icon = "tech_artifact_destiny_lord"
+	icon = "tech_aemusa_fate_escort_power"
 	prerequisites = { "tech_aemusa_fate_hull_interface" }
 	potential = { aemusa_fate_reward_available = yes }
 }

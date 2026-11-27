@@ -1,0 +1,59 @@
+{
+  "batch": "painted_batch02",
+  "gameplay_unchanged": true,
+  "source_images_uploaded": false,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "asset_id": "ASSET-ICON-P05-001",
+      "title": "择途主炮适配",
+      "key": "tech_aemusa_fate_escort_weapons",
+      "source": "art/icons/painted_batch02/sources/tech_fate_escort_weapons_v01.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch02/exports/aep02_fate_escort_weapons_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch02/aep02_fate_escort_weapons.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "target_gfx": "GFX_tech_aemusa_fate_escort_weapons",
+      "previous_icon": "tech_artifact_tarot_calculation",
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review"
+    },
+    {
+      "asset_id": "ASSET-ICON-P06-001",
+      "title": "择途阵列供能",
+      "key": "tech_aemusa_fate_escort_power",
+      "source": "art/icons/painted_batch02/sources/tech_fate_escort_power_v01.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch02/exports/aep02_fate_escort_power_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch02/aep02_fate_escort_power.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "target_gfx": "GFX_tech_aemusa_fate_escort_power",
+      "previous_icon": "tech_artifact_destiny_lord",
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review"
+    }
+  ]
+}

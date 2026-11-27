@@ -1,0 +1,32 @@
+{
+  "batch": "painted_batch02",
+  "tool": "image_gen.imagegen",
+  "mode": "text_only",
+  "reference_images_uploaded": false,
+  "transparent_background": true,
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "id": "P05",
+      "key": "tech_aemusa_fate_escort_weapons",
+      "title": "择途主炮适配",
+      "asset_id": "ASSET-ICON-P05-001",
+      "tool_source": "C:/Users/Admin/.codex/generated_images/01a200d9-b8ba-7a23-858c-b8e20638f5d1/exec-83a10a31-4489-49b8-a828-7947fe74e308.png",
+      "source": "sources/tech_fate_escort_weapons_v01.png",
+      "legacy_icon": "tech_artifact_tarot_calculation",
+      "target_name": "aep02_fate_escort_weapons",
+      "prompt": "为一款私人Stellaris模组制作一张全新、原创的舰载武器科技图标母版。用途是“择途主炮适配”，象征四条真实固定主炮道；不要画整艘舰船、人物、文字、数字、边框、背景星空或界面。采用精致的小型等距绘画游戏图标：米白陶瓷装甲、冷蓝灰阴影、少量青色能量与很少的淡金接点，轮廓有宽阔折面而不是细碎线条。正面略偏三分之四视角，紧凑单体炮道装配模块，清楚恰好四个炮口，按上下两层、每层两个排成2×2；炮口向左前方，四条短炮道由一块宽厚的后部座架连成一体。四个炮口之间留明显深色负空间，在128像素缩小后也能数清。青色仅在四个内膛形成小而明亮的光，不画外射光束。所有结构完整收在正方形画面中央，四边约12%透明留白，正交投影感觉，柔和但清晰的绘画边缘，不要摄影材质、底座地面、投影地板、雾、粒子或发光背景。透明背景，主体本身不透明。此为Mod原创技术概念，不模仿任何现成游戏道具。"
+    },
+    {
+      "id": "P06",
+      "key": "tech_aemusa_fate_escort_power",
+      "title": "择途阵列供能",
+      "asset_id": "ASSET-ICON-P06-001",
+      "tool_source": "C:/Users/Admin/.codex/generated_images/01a200d9-b8ba-7a23-858c-b8e20638f5d1/exec-3822357c-ed9f-44c2-8c5e-da232cb99741.png",
+      "source": "sources/tech_fate_escort_power_v01.png",
+      "legacy_icon": "tech_artifact_destiny_lord",
+      "target_name": "aep02_fate_escort_power",
+      "prompt": "为私人Stellaris模组制作第二张全新原创的舰载部件科技图标母版，主题“择途阵列供能”。不要出现整艘舰船、炮口、人物、文字数字、标志边框、星空或任何背景。与一个米白装甲四炮道图标保持同系列视觉语言：精致等距绘画游戏图标，米白陶瓷与少量淡金连接件、厚实冷蓝灰阴影、少量青色发光；宽阔切面、简洁剪影，128像素时仍清楚。主体是一件紧凑的环形舰载供能核心，朝向观众略斜的正面三分之四视角。主环由四个宽厚象牙白壳段围成明确的大圆孔，深灰内框与环内一圈柔亮青色导能槽可见；圆孔中央悬有一枚小而明亮的青色短菱柱。下方有两个短而粗的电力输出接头，和环形主体连成一件设备，不是建筑、地基或徽章。两个小接头仅用于表达输出，不要变成双炮管。外形以圆环为绝对主体，与四个并列炮口图标明显不同。四边约12%透明留白，正方形构图，干净、柔和但清晰的手绘式材质边缘，避免写实摄影噪点、细线HUD、电路字样、地面阴影、雾、粒子和大面积光晕。透明背景，主体完全不透明。只表示本Mod新设计的工程概念，不复制现成游戏道具。"
+    }
+  ]
+}
