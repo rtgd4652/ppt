@@ -277,9 +277,73 @@ country_event = {
             country_event = { id = artifact_engineering.40 }
         }
     }
+    # 仅打开原个人通讯，不自动换职、开个人任务、退组或完成接替。
+    option = {
+        name = artifact_engineering.contact_an
+        trigger = { ar_an_available = yes }
+        hidden_effect = {
+            country_event = {
+                id = artifact_engineering.41
+                days = 1
+            }
+        }
+    }
+    # 仅打开原个人通讯，不自动换职、开个人任务、退组或完成接替。
+    option = {
+        name = artifact_engineering.contact_li
+        trigger = { ar_li_available = yes }
+        hidden_effect = {
+            country_event = {
+                id = artifact_engineering.42
+                days = 1
+            }
+        }
+    }
     option = {
         name = artifact_engineering.back_to_project
         hidden_effect = { country_event = { id = artifact_engineering.10 } }
     }
     option = { name = artifact_engineering.close default_hide_option = yes }
+}
+
+# 跨到领袖故事窗口前复核人物仍在本国；人物离场则安全返回已有工坊流程。
+country_event = {
+    id = artifact_engineering.41
+    hide_window = yes
+    is_triggered_only = yes
+    trigger = { artifact_engineering_player = yes }
+    immediate = {
+        if = {
+            limit = { ar_an_available = yes }
+            country_event = { id = artifact_restoration.100 }
+        }
+        else_if = {
+            limit = { artifact_engineering_collaboration_editable = yes }
+            country_event = { id = artifact_engineering.40 }
+        }
+        else = {
+            country_event = { id = artifact_engineering.10 }
+        }
+    }
+}
+
+# 跨到领袖故事窗口前复核人物仍在本国；人物离场则安全返回已有工坊流程。
+country_event = {
+    id = artifact_engineering.42
+    hide_window = yes
+    is_triggered_only = yes
+    trigger = { artifact_engineering_player = yes }
+    immediate = {
+        if = {
+            limit = { ar_li_available = yes }
+            country_event = { id = artifact_restoration.400 }
+        }
+        else_if = {
+            limit = { artifact_engineering_collaboration_editable = yes }
+            country_event = { id = artifact_engineering.40 }
+        }
+        else = {
+            country_event = { id = artifact_engineering.10 }
+        }
+    }
 }

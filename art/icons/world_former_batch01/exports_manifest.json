@@ -1,0 +1,79 @@
+{
+  "source": "existing_local_platform_geometry_and_materials",
+  "source_media_uploaded": false,
+  "unique_icons": 2,
+  "gfx_references": 4,
+  "native_canvas": [
+    33,
+    37
+  ],
+  "gameplay_changed": false,
+  "assets": [
+    {
+      "stage": "base",
+      "asset_id": "ASSET-ICON-WORLDFORMER-00",
+      "source": "art/icons/world_former_batch01/sources/world_former_base_v01.png",
+      "source_model_collection": "ccv03_worldformer_base",
+      "png": "art/icons/world_former_batch01/exports/apw01_base_33x37.png",
+      "target": "mod/gfx/interface/icons/aemusa_world_former/apw01_base.dds",
+      "size": [
+        33,
+        37
+      ],
+      "alpha_bounds": [
+        77,
+        128,
+        472,
+        368
+      ],
+      "fitted_size": [
+        31,
+        19
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "gfx_consumers": [
+        "GFX_artifact_postcrisis_world_former_0_build_icon",
+        "GFX_artifact_postcrisis_world_former_0_outliner_icon"
+      ],
+      "dds_roundtrip_equal": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "stage": "active",
+      "asset_id": "ASSET-ICON-WORLDFORMER-01",
+      "source": "art/icons/world_former_batch01/sources/world_former_active_v01.png",
+      "source_model_collection": "ccv03_worldformer_active",
+      "png": "art/icons/world_former_batch01/exports/apw01_active_33x37.png",
+      "target": "mod/gfx/interface/icons/aemusa_world_former/apw01_active.dds",
+      "size": [
+        33,
+        37
+      ],
+      "alpha_bounds": [
+        77,
+        87,
+        472,
+        415
+      ],
+      "fitted_size": [
+        31,
+        26
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "gfx_consumers": [
+        "GFX_artifact_postcrisis_world_former_1_build_icon",
+        "GFX_artifact_postcrisis_world_former_1_outliner_icon"
+      ],
+      "dds_roundtrip_equal": true,
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    }
+  ]
+}

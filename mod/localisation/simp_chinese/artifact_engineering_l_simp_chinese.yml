@@ -33,7 +33,7 @@
 
  artifact_engineering.collaboration:0 "调整协作安排"
  artifact_engineering.collaboration_title:0 "首都工坊：自由协作"
- artifact_engineering.collaboration_body:0 "试验对象：§Y[ae_eng_target.GetName]§!\n已完成工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n\n正常主导者保持原人选。主导者无法履职时，已参与且合格的协作者可以接替，原主导退出。协作者也可加入或退出，不再支付一份开工费；费用、目标和已完成工作保持。加入者须完成过自己的核心工作、结束原任务与恢复期，并担任合适职业。\n\n调整只影响之后的有效月度工作，反复打开或切换不会补进度。退出的协作者释放个人任务占用；完成时仍在项目中的参与者按原规则领取经验。"
+ artifact_engineering.collaboration_body:0 "试验对象：§Y[ae_eng_target.GetName]§!\n已完成工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n\n§H当前可做§!：[Root.GetArtifactCollaborationNextStep]\n\n正常主导者保持原人选。主导者无法履职时，已参与且合格的协作者可以接替，原主导退出。协作者也可加入或退出，不再支付一份开工费；费用、目标和已完成工作保持。加入者须完成过自己的核心工作、结束原任务与恢复期，并担任合适职业。\n\n调整只影响之后的有效月度工作，反复打开或切换不会补进度。退出的协作者释放个人任务占用；完成时仍在项目中的参与者按原规则领取经验。"
  artifact_engineering.collaboration_an_solo:0 "当前由§H安§!独立主导。\n\n$artifact_engineering.collaboration_body$"
  artifact_engineering.collaboration_an_paired:0 "当前由§H安§!主导，§H丽§!协作。\n\n$artifact_engineering.collaboration_body$"
  artifact_engineering.collaboration_li_solo:0 "当前由§H丽§!独立主导。\n\n$artifact_engineering.collaboration_body$"
@@ -59,3 +59,11 @@
  artifact_engineering.takeover_li:0 "由丽接替主导，安退出项目"
  artifact_engineering.require_takeover_an:0 "工坊须仍为本国所有的已付在途项目；丽当前无法履职，安已参与本项目、担任行政官，拥有时序学习完成记录且没有个人未结任务或恢复期。接替只重算之后的月度效率。"
  artifact_engineering.require_takeover_li:0 "工坊须仍为本国所有的已付在途项目；安当前无法履职，丽已参与本项目、担任行政官或科学家，拥有责任投资完成记录且没有个人未结任务、风险或恢复期。接替只重算之后的月度效率。"
+
+ artifact_engineering.contact_an:0 "联络安处理职责／任务（次日）"
+ artifact_engineering.contact_li:0 "联络丽处理职责／任务（次日）"
+ artifact_engineering.next_takeover_an:0 "可选择「$artifact_engineering.takeover_an$」处理主导失效。交接只处理人员；现场若受占领或轰炸，工程仍会暂停。"
+ artifact_engineering.next_takeover_li:0 "可选择「$artifact_engineering.takeover_li$」处理主导失效。交接只处理人员；现场若受占领或轰炸，工程仍会暂停。"
+ artifact_engineering.next_work:0 "当前人员与现场条件允许作业，等待下一次有效月检；无需逐月确认。需要调整职责时，可从下方联络对应人物。"
+ artifact_engineering.next_restore:0 "按人物状态联络安或丽，恢复职责或处理原个人任务。协作者也可先退出；新开个人任务前须解除工坊占用。占领、轰炸须先在现场处理，人员调整不会解除。"
+ artifact_engineering.next_lead_absent:0 "主导者已不在场，当前也没有合格的原协作者可以接替。可保留项目等待人员恢复，或返回工程进度止损；不会自动换到新人物或新目标。"

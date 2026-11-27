@@ -1,0 +1,48 @@
+{
+  "source_blend": "art/models/central_court_readability_v05/central_court_readability_v05.blend",
+  "runtime_input_bytes_match_v05_export": true,
+  "existing_geometry_and_materials": true,
+  "original_model_written": false,
+  "background_only": true,
+  "source_media_uploaded": false,
+  "renderer": "5.1.2",
+  "render_engine": "CYCLES",
+  "exposure": 1.0,
+  "note": "仅图标离线渲染；不以Blender材质代理证明实体游戏曝光。",
+  "assets": [
+    {
+      "stage": "base",
+      "collection": "ccv03_worldformer_base",
+      "source": "art/icons/world_former_batch01/sources/world_former_base_v01.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "camera_offset": [
+        44,
+        -50,
+        38
+      ],
+      "ortho_scale": 43.18344497680664,
+      "object_count": 1,
+      "triangles": 2444
+    },
+    {
+      "stage": "active",
+      "collection": "ccv03_worldformer_active",
+      "source": "art/icons/world_former_batch01/sources/world_former_active_v01.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "camera_offset": [
+        44,
+        -50,
+        38
+      ],
+      "ortho_scale": 43.18344497680664,
+      "object_count": 1,
+      "triangles": 5164
+    }
+  ]
+}

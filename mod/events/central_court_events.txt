@@ -11,6 +11,10 @@ country_event = {
     immediate = { cc_refresh_records = yes }
     # 与白夜馆共用当前合法的主线入口。
     option = {
+        name = cc.preparation
+        hidden_effect = { country_event = { id = central_court.54 } }
+    }
+    option = {
         name = cc.story_progress
         trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
         hidden_effect = { country_event = { id = aemusa_ms.2 } }
@@ -514,5 +518,30 @@ country_event = {
     option = {
         name = cc.close
         default_hide_option = yes
+    }
+}
+
+# 开局玩家可查看筹备路线；沿用已解锁的主线入口和原有工程页面。
+country_event = {
+    id = central_court.54
+    title = cc.preparation.title
+    desc = cc.preparation.desc
+    picture = GFX_evt_aemusa_white_night_pavilion
+    is_triggered_only = yes
+    trigger = { cc_player_country = yes }
+    option = {
+        name = cc.story_progress
+        trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
+        hidden_effect = { country_event = { id = aemusa_ms.2 } }
+    }
+    option = {
+        name = artifact_engineering.open
+        trigger = { artifact_engineering_player = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.10 } }
+    }
+    option = {
+        name = cc.back
+        default_hide_option = yes
+        hidden_effect = { country_event = { id = central_court.1 } }
     }
 }

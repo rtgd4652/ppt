@@ -1,19 +1,19 @@
-# 造境平台的临时建造/总览图标；复用已核实的原版资源，正式美术另行交付。
+# 造境两阶段本地模型衍生图标，沿用33×37尺寸；具体图标显示仍待验。
 spriteTypes = {
 	spriteType = {
 		name = "GFX_artifact_postcrisis_world_former_0_build_icon"
-		texturefile = "gfx/interface/icons/megastructures/ring_world.dds"
+		texturefile = "gfx/interface/icons/aemusa_world_former/apw01_base.dds"
 	}
 	spriteType = {
 		name = "GFX_artifact_postcrisis_world_former_1_build_icon"
-		texturefile = "gfx/interface/icons/megastructures/ring_world.dds"
+		texturefile = "gfx/interface/icons/aemusa_world_former/apw01_active.dds"
 	}
 	spriteType = {
 		name = "GFX_artifact_postcrisis_world_former_0_outliner_icon"
-		texturefile = "gfx/interface/icons/megastructures/ring_world.dds"
+		texturefile = "gfx/interface/icons/aemusa_world_former/apw01_base.dds"
 	}
 	spriteType = {
 		name = "GFX_artifact_postcrisis_world_former_1_outliner_icon"
-		texturefile = "gfx/interface/icons/megastructures/ring_world.dds"
+		texturefile = "gfx/interface/icons/aemusa_world_former/apw01_active.dds"
 	}
 }

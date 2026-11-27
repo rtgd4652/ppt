@@ -55,3 +55,31 @@ defined_text = {
     }
     default = artifact_engineering.person_qualified
 }
+
+# 提示下一步能执行的操作，不因查看建议代替本人确认或改变项目状态。
+defined_text = {
+    name = GetArtifactCollaborationNextStep
+    random = no
+    text = {
+        trigger = { artifact_engineering_takeover_an_available = yes }
+        localization_key = artifact_engineering.next_takeover_an
+    }
+    text = {
+        trigger = { artifact_engineering_takeover_li_available = yes }
+        localization_key = artifact_engineering.next_takeover_li
+    }
+    text = {
+        trigger = {
+            OR = {
+                AND = { has_country_flag = ae_eng_lead_an ar_an_available = no }
+                AND = { has_country_flag = ae_eng_lead_li ar_li_available = no }
+            }
+        }
+        localization_key = artifact_engineering.next_lead_absent
+    }
+    text = {
+        trigger = { artifact_engineering_work_ready = yes }
+        localization_key = artifact_engineering.next_work
+    }
+    default = artifact_engineering.next_restore
+}
