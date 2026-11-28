@@ -16,7 +16,11 @@ from check_mod import parse, scalar, walk
 
 def validate_output(path, data):
     # 相同输出可重建；不同的已存素材必须另立版本，不覆盖评审稿。
-    if path.exists() and path.read_bytes() != data:
+    if not path.exists():
+        return
+    # Git在Windows检出时可能转换GFX换行；文本只比较内容，图片仍逐字节核对。
+    existing = path.read_text(encoding='utf-8').encode('utf-8') if path.suffix == '.gfx' else path.read_bytes()
+    if existing != data:
         raise ValueError(f'输出已有不同版本，请另存：{path}')
 
 
