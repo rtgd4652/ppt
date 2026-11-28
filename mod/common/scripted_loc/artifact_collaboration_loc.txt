@@ -1,4 +1,97 @@
 # 国家作用域的只读人物资格说明；与首都工坊原资格条件一致，不修改参与旗或任务。
+# 工坊领取后的历史方向直接读取原三项选定旗；多旗和无旗保持明确未知，不修补账本。
+defined_text = {
+    name = GetArtifactEngineeringResearchOutcome
+    random = no
+    text = {
+        trigger = {
+            OR = {
+                AND = { has_country_flag = ae_eng_selected_manufacturing has_country_flag = ae_eng_selected_energy }
+                AND = { has_country_flag = ae_eng_selected_manufacturing has_country_flag = ae_eng_selected_trade }
+                AND = { has_country_flag = ae_eng_selected_energy has_country_flag = ae_eng_selected_trade }
+            }
+        }
+        localization_key = artifact_engineering.outcome_conflict
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_selected_manufacturing }
+        localization_key = artifact_engineering.outcome_manufacturing
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_selected_energy }
+        localization_key = artifact_engineering.outcome_energy
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_selected_trade }
+        localization_key = artifact_engineering.outcome_trade
+    }
+    default = artifact_engineering.outcome_unmarked
+}
+
+# 只有唯一已选方向的文本会调用此状态；已研究优先，候选登记绝不显示成研究完成。
+defined_text = {
+    name = GetArtifactEngineeringSelectedResearchState
+    random = no
+    text = {
+        trigger = {
+            OR = {
+                AND = {
+                    has_country_flag = ae_eng_selected_manufacturing
+                    has_technology = "tech_artifact_resonance_manufacturing"
+                }
+                AND = {
+                    has_country_flag = ae_eng_selected_energy
+                    has_technology = "tech_artifact_phase_energy"
+                }
+                AND = {
+                    has_country_flag = ae_eng_selected_trade
+                    has_technology = "tech_artifact_crossing_trade"
+                }
+            }
+        }
+        localization_key = artifact_engineering.outcome_researched
+    }
+    text = {
+        trigger = {
+            OR = {
+                AND = {
+                    has_country_flag = ae_eng_selected_manufacturing
+                    is_researching_technology = "tech_artifact_resonance_manufacturing"
+                }
+                AND = {
+                    has_country_flag = ae_eng_selected_energy
+                    is_researching_technology = "tech_artifact_phase_energy"
+                }
+                AND = {
+                    has_country_flag = ae_eng_selected_trade
+                    is_researching_technology = "tech_artifact_crossing_trade"
+                }
+            }
+        }
+        localization_key = artifact_engineering.outcome_researching
+    }
+    text = {
+        trigger = {
+            OR = {
+                AND = {
+                    has_country_flag = ae_eng_selected_manufacturing
+                    has_tech_option = "tech_artifact_resonance_manufacturing"
+                }
+                AND = {
+                    has_country_flag = ae_eng_selected_energy
+                    has_tech_option = "tech_artifact_phase_energy"
+                }
+                AND = {
+                    has_country_flag = ae_eng_selected_trade
+                    has_tech_option = "tech_artifact_crossing_trade"
+                }
+            }
+        }
+        localization_key = artifact_engineering.outcome_option
+    }
+    default = artifact_engineering.outcome_status_unknown
+}
+
 defined_text = {
     name = GetArtifactEngineeringPreparation
     random = no

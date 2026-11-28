@@ -428,19 +428,43 @@ country_event = {
 	}
 	option = {
 		name = aemusa_exclusive.20.confirm
+		# 定位后的准备阶段保留确认入口，逐项提示缺项；真正执行仍复核下方原守卫。
 		trigger = {
 			aemusa_ms_exclusive_active = yes
 			check_variable = {
 				which = aemusa_ms_country_anchor_stage
 				value = 10
 			}
-			aemusa_ms_anchor_controlled = yes
-			aemusa_ms_anchor_host_intact = yes
-			aemusa_ms_anchor_reachable = yes
-			has_country_flag = aemusa_ms_country_anchor_baseline_recorded
-			has_country_flag = aemusa_ms_country_exclusive_laboratory_verified
-			has_country_flag = aemusa_ms_country_exclusive_public_response_ready
-			aemusa_ms_baseline_operational = yes
+		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_control
+				aemusa_ms_anchor_controlled = yes
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_host
+				aemusa_ms_anchor_host_intact = yes
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_route
+				aemusa_ms_anchor_reachable = yes
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_survey
+				has_country_flag = aemusa_ms_country_anchor_baseline_recorded
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_laboratory
+				has_country_flag = aemusa_ms_country_exclusive_laboratory_verified
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_response
+				has_country_flag = aemusa_ms_country_exclusive_public_response_ready
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.20.confirm.require_hub
+				aemusa_ms_baseline_operational = yes
+			}
 		}
 		custom_tooltip = aemusa_exclusive_warning_hint
 		hidden_effect = {
