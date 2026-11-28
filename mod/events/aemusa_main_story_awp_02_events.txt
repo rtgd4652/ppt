@@ -427,6 +427,11 @@ country_event = {
 	is_triggered_only = yes
 	picture = GFX_evt_aemusa_white_night_pavilion
 	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
+	}
+	option = {
 		name = aemusa_ms.close
 	}
 }
@@ -439,6 +444,11 @@ country_event = {
 	is_triggered_only = yes
 	picture = GFX_evt_aemusa_white_night_pavilion
 	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
+	}
+	option = {
 		name = aemusa_ms.close
 	}
 }
@@ -450,6 +460,11 @@ country_event = {
 	desc = aemusa_ms.103.desc
 	is_triggered_only = yes
 	picture = GFX_evt_aemusa_white_night_pavilion
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
+	}
 	option = { name = aemusa_ms.close }
 }
 
@@ -460,6 +475,11 @@ country_event = {
 	desc = aemusa_ms.104.desc
 	is_triggered_only = yes
 	picture = GFX_evt_aemusa_white_night_pavilion
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
+	}
 	option = { name = aemusa_ms.close }
 }
 
