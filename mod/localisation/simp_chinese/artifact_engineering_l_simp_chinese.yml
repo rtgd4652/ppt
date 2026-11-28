@@ -80,8 +80,8 @@
  artifact_engineering.yanhua_qualified:0 "§G人物资格已满足§!；仅可协作丽主导的工坊"
  artifact_engineering.next_yanhua_lead_unavailable:0 "丽当前无法履职。晏华只能协作丽，不能接任主导；可联络丽恢复资格，或先选择让晏华退出，再由合格的安加入并接替。交接不会自动撤回晏华，也不会解除现场占领或轰炸。"
 
- artifact_engineering.prepare_people:0 "查看人员与开工缺项（不投入物资）"
- artifact_engineering.preparation_title:0 "首都工坊：人员与开工筹备"
+ artifact_engineering.prepare_people:0 "查看人员与工程条件（不投入物资）"
+ artifact_engineering.preparation_title:0 "首都工坊：人员与后续安排"
  artifact_engineering.preparation_body:0 "§H当前开工条件§!：[Root.GetArtifactEngineeringPreparation]\n\n§H人员状态§!\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n晏华：[Root.GetArtifactCollaborationYanhuaStatus]\n\n安或丽可以单独主导；双人时可由安／丽分任主导与协作，或丽主导、晏华协作。晏华不接任主导，每项工坊只设一个协作位。\n\n本页不扣费、不安排人物，也不替代个人任务。可联络对应人物恢复职责、完成原工作或等待恢复期；人物尚未在本国时，先返回白夜馆查看招募入口。准备好后返回工坊选择方案，点击投入按钮才开工。"
  artifact_engineering.prep_active:0 "§Y已有在途项目§!。请返回工坊查看进度或调整协作，本页不会重开项目。"
  artifact_engineering.prep_ready:0 "§Y试验已完成，尚待选择或归档研究记录§!。请返回工坊处理成果。"
@@ -129,3 +129,5 @@
  artifact_engineering.outcome_archived:0 "本次选择：§H仅归档§!。没有使用工坊登记新的研究方向，已有科技与候选保持原状。"
 
  artifact_engineering.prep_collaboration_window:0 "§Y原协作安排页尚未关闭§!。请先关闭旧页，再从工坊选择新方案；当前工单的协作和月度作业不受此限制。"
+
+ artifact_engineering.people_followup_body:0 "§H工程状态§!：[Root.GetArtifactEngineeringPreparation]\n\n§H当前人物状态§!\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n晏华：[Root.GetArtifactCollaborationYanhuaStatus]\n\n实际参与者在工坊完成时已经解除本项目占用；下方列的是各人当前状态，不代表其个人任务也已完成。可联络本人恢复职责或处理原个人工作，具体操作仍由本人页面的原条件决定。\n\n尚未使用的工坊研究选择会保留，可从这里返回成果页。若已选择或仅归档，请返回工坊查看回执；这次试验不会重开。本页不扣费、不重新分配工程，也不重复发放经验或成果。"

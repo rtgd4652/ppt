@@ -121,3 +121,62 @@ defined_text = {
 	}
 	default = cc.preparation.status_unavailable
 }
+
+# 本节点完成旗在重新定位时清零；原生has_special_project只证明本国有同类项目，不能推断地点或已开工。
+defined_text = {
+    name = GetAemusaAnchorFieldRecord
+    random = no
+    text = {
+        trigger = {
+            OR = {
+                aemusa_ms_anchor_located = no
+                NOT = { check_variable = { which = aemusa_ms_country_anchor_stage value = 30 } }
+            }
+        }
+        localization_key = aemusa_exclusive.project.no_current_node
+    }
+    text = {
+        trigger = { has_country_flag = aemusa_ms_country_anchor_field_evidence }
+        localization_key = aemusa_exclusive.project.field_recorded
+    }
+    text = {
+        trigger = { has_special_project = AEMUSA_MS_ANCHOR_FIELD }
+        localization_key = aemusa_exclusive.project.same_type_present
+    }
+    text = {
+        trigger = { NOT = { has_country_flag = aemusa_ms_country_anchor_battle_won } }
+        localization_key = aemusa_exclusive.project.field_needs_battle
+    }
+    default = aemusa_exclusive.project.record_missing
+}
+
+defined_text = {
+    name = GetAemusaAnchorEngineeringRecord
+    random = no
+    text = {
+        trigger = {
+            OR = {
+                aemusa_ms_anchor_located = no
+                NOT = { check_variable = { which = aemusa_ms_country_anchor_stage value = 30 } }
+            }
+        }
+        localization_key = aemusa_exclusive.project.no_current_node
+    }
+    text = {
+        trigger = { check_variable = { which = aemusa_ms_country_anchor_result value = 2 } }
+        localization_key = aemusa_exclusive.project.engineering_not_applicable
+    }
+    text = {
+        trigger = { check_variable = { which = aemusa_ms_country_anchor_result value = 1 } }
+        localization_key = aemusa_exclusive.project.node_liberated
+    }
+    text = {
+        trigger = { has_country_flag = aemusa_ms_country_anchor_engineering_completed }
+        localization_key = aemusa_exclusive.project.engineering_recorded
+    }
+    text = {
+        trigger = { has_special_project = AEMUSA_MS_ANCHOR_ENGINEERING }
+        localization_key = aemusa_exclusive.project.same_type_present
+    }
+    default = aemusa_exclusive.project.record_missing
+}

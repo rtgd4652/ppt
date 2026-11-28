@@ -44,15 +44,11 @@ country_event = {
     trigger = { artifact_engineering_player = yes }
     immediate = { artifact_engineering_refresh = yes }
 
-    # 开工前也能查看人员资格并进入个人通讯；不要求已有已付项目。
+    # 非在途阶段均可查看人员；完工已释放工坊占用，不应把个人后续通道一并隐藏。
     option = {
         name = artifact_engineering.prepare_people
         trigger = {
-            NOR = {
-                has_country_flag = ae_eng_active
-                has_country_flag = ae_eng_ready
-                has_country_flag = ae_eng_completed
-            }
+            NOT = { has_country_flag = ae_eng_active }
         }
         hidden_effect = { country_event = { id = artifact_engineering.50 } }
     }
@@ -156,6 +152,11 @@ country_event = {
     is_triggered_only = yes
     trigger = { is_ai = no has_country_flag = ae_eng_ready has_country_flag = ae_eng_completed }
     immediate = { artifact_engineering_rebind = yes }
+    option = {
+        name = artifact_engineering.prepare_people
+        trigger = { NOT = { has_country_flag = ae_eng_active } }
+        hidden_effect = { country_event = { id = artifact_engineering.50 } }
+    }
     option = {
         name = artifact_engineering.inspect_site
         trigger = { artifact_engineering_target_valid = yes }
@@ -463,12 +464,19 @@ country_event = {
     }
 }
 
-# 未开工筹备只读取当前公共条件和个人状态。没有refresh/支付/占用或进度效果；
-# 旧窗口遇到项目状态变化时只提示返回原流程，个人通讯复用已带跨日复核的路由。
+# 人员页在开工前与完工后复用，只读当前条件，不refresh/支付/占用或推进工程。
+# 个人通讯复用已有跨日复核；研究结果往返不消费尚未使用的选择。
 country_event = {
     id = artifact_engineering.50
     title = artifact_engineering.preparation_title
-    desc = artifact_engineering.preparation_body
+    desc = {
+        trigger = { NOT = { has_country_flag = ae_eng_completed } }
+        text = artifact_engineering.preparation_body
+    }
+    desc = {
+        trigger = { has_country_flag = ae_eng_completed }
+        text = artifact_engineering.people_followup_body
+    }
     picture = GFX_evt_aemusa_white_night_pavilion
     is_triggered_only = yes
     trigger = { artifact_engineering_player = yes }
@@ -492,6 +500,26 @@ country_event = {
         name = cc.open_court
         trigger = { cc_player_country = yes }
         hidden_effect = { country_event = { id = central_court.1 } }
+    }
+    option = {
+        name = artifact_engineering.choose_research
+        trigger = {
+            is_ai = no
+            has_country_flag = ae_eng_ready
+            has_country_flag = ae_eng_completed
+        }
+        hidden_effect = {
+            # 旧人员窗口不能重新打开已领取/归档的选择；改回原工坊查看当前回执。
+            if = {
+                limit = {
+                    is_ai = no
+                    has_country_flag = ae_eng_ready
+                    has_country_flag = ae_eng_completed
+                }
+                country_event = { id = artifact_engineering.20 }
+            }
+            else = { country_event = { id = artifact_engineering.10 } }
+        }
     }
     option = {
         name = artifact_engineering.back_to_project

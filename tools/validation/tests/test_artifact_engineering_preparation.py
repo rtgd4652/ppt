@@ -36,6 +36,19 @@ def normalized(entries):
     return [(e.key, normalized(e.value) if isinstance(e.value, list) else e.value) for e in entries]
 
 
+def navigation_only(entries):
+    for entry in entries:
+        if entry.key == 'country_event':
+            if not all(e.key in ('id', 'days') for e in entry.value):
+                return False
+        elif entry.key in ('if', 'else_if', 'else'):
+            if not navigation_only([e for e in entry.value if e.key != 'limit']):
+                return False
+        else:
+            return False
+    return True
+
+
 class EngineeringPreparationTests(unittest.TestCase):
     def test_unpaid_unqualified_player_can_open_without_reserving_people_or_money(self):
         ledger = engineering.Ledger()
@@ -50,7 +63,7 @@ class EngineeringPreparationTests(unittest.TestCase):
         self.assertFalse(any(e.key == 'immediate' for e in EVENTS['artifact_engineering.50']))
         for item in EVENTS['artifact_engineering.50']:
             if item.key == 'option':
-                self.assertTrue(all(e.key == 'country_event' for e in child(item.value, 'hidden_effect')))
+                self.assertTrue(navigation_only(child(item.value, 'hidden_effect')))
         self.assertEqual((ledger.flags, ledger.resources, ledger.variables, ledger.targets), before)
 
     def test_existing_unpaid_guards_and_project_states_produce_specific_next_steps(self):
