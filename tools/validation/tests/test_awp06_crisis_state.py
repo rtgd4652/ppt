@@ -602,6 +602,39 @@ class LinkedCoreAnchorTests(unittest.TestCase):
         self.assertEqual(battle.variables[PREFIX + "projections_defeated"], 1)
         self.assertNotIn(PREFIX + "anchor_field_evidence", battle.flags)
 
+    def test_first_node_warning_uses_same_threshold_without_link_pressure(self):
+        ledger = self.confirmed(archived=0, losses=0)
+        self.combat(ledger)
+        ledger.variables[PREFIX + "anchor_pressure"] = 6
+        ledger.effect("aemusa_ms_exclusive_monthly_update")
+        self.assertEqual(ledger.variables[PREFIX + "anchor_pressure"], 7)
+        self.assertNotIn(("aemusa_exclusive.32", 0), ledger.queue)
+        ledger.effect("aemusa_ms_exclusive_monthly_update")
+        self.assertEqual(ledger.variables[PREFIX + "anchor_pressure"], 8)
+        self.assertEqual(ledger.queue.count(("aemusa_exclusive.32", 0)), 1)
+        self.assertTrue(ledger.condition(child(EVENTS["aemusa_exclusive.32"], "trigger")))
+        self.assertNotIn(PREFIX + "anchor_linked", ledger.flags)
+        descs = [scalar(e.value, "text") for e in EVENTS["aemusa_exclusive.32"]
+                 if e.key == "desc" and ledger.condition(child(e.value, "trigger"))]
+        self.assertEqual(descs, ["aemusa_exclusive.32.unlinked_desc"])
+        restored = deepcopy(ledger)  # 仅复制账本，不声称真实引擎读档。
+        for _ in range(6):
+            restored.effect("aemusa_ms_exclusive_monthly_update")
+        self.assertEqual(restored.queue.count(("aemusa_exclusive.32", 0)), 1)
+        self.assertEqual(restored.queue.count(("aemusa_exclusive.35", 0)), 1)
+        self.assertEqual(restored.variables[PREFIX + "anchor_pressure"], 12)
+        self.assertEqual(restored.variables[PREFIX + "anchor_result"], 2)
+        self.assertEqual(restored.variables[PREFIX + "anchor_losses"], 1)
+        self.assertEqual(restored.removed_deposits, ["d_minerals_2"])
+        self.assertFalse(restored.condition(child(EVENTS["aemusa_exclusive.32"], "trigger")))
+        # 老档若已直接到达失控门槛，应走失控通知，不再追加过期的危险区间告警。
+        terminal = self.confirmed(archived=0, losses=0)
+        self.combat(terminal)
+        terminal.variables[PREFIX + "anchor_pressure"] = 11
+        terminal.effect("aemusa_ms_exclusive_monthly_update")
+        self.assertNotIn(("aemusa_exclusive.32", 0), terminal.queue)
+        self.assertEqual(terminal.queue.count(("aemusa_exclusive.35", 0)), 1)
+
     def test_pressure_warning_and_actual_loss_remain_single_through_reload(self):
         ledger = self.confirmed(archived=1, losses=1)
         self.combat(ledger)

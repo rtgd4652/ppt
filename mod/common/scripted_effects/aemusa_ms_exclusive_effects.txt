@@ -894,9 +894,9 @@ aemusa_ms_exclusive_monthly_update = {
 					}
 					change_variable = { which = aemusa_ms_country_anchor_pressure value = 1 }
 				}
+				# 首节点也有相同失控门槛；沿用同一危险区间及每节点一次通知，不改变压力结算。
 				if = {
 					limit = {
-						has_country_flag = aemusa_ms_country_anchor_linked
 						NOT = { has_country_flag = aemusa_ms_country_anchor_pressure_warning_sent }
 						check_variable = { which = aemusa_ms_country_anchor_pressure value >= 8 }
 						check_variable = { which = aemusa_ms_country_anchor_pressure value < 12 }

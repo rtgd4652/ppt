@@ -812,7 +812,14 @@ country_event = {
 country_event = {
 	id = aemusa_exclusive.32
 	title = aemusa_exclusive.32.title
-	desc = aemusa_exclusive.32.desc
+	desc = {
+		trigger = { has_country_flag = aemusa_ms_country_anchor_linked }
+		text = aemusa_exclusive.32.desc
+	}
+	desc = {
+		trigger = { NOT = { has_country_flag = aemusa_ms_country_anchor_linked } }
+		text = aemusa_exclusive.32.unlinked_desc
+	}
 	is_triggered_only = yes
 	picture = GFX_evt_aemusa_white_night_pavilion
 	location = event_target:aemusa_ms_current_anchor_target
@@ -820,7 +827,6 @@ country_event = {
 		aemusa_ms_exclusive_context = yes
 		aemusa_ms_exclusive_active = yes
 		aemusa_ms_anchor_located = yes
-		has_country_flag = aemusa_ms_country_anchor_linked
 		check_variable = { which = aemusa_ms_country_anchor_stage value = 30 }
 		check_variable = { which = aemusa_ms_country_anchor_result value = 0 }
 	}

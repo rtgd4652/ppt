@@ -265,3 +265,82 @@ defined_text = {
     }
     default = artifact_engineering.yanhua_qualified
 }
+
+# 成果待选页分别显示三方向的真实阻碍；已知/在研/候选优先于缺前置，最终可用性复用原门槛。
+defined_text = {
+    name = GetArtifactEngineeringManufacturingChoice
+    random = no
+    text = {
+        trigger = { has_technology = "tech_artifact_resonance_manufacturing" }
+        localization_key = artifact_engineering.choice_known
+    }
+    text = {
+        trigger = { is_researching_technology = "tech_artifact_resonance_manufacturing" }
+        localization_key = artifact_engineering.choice_researching
+    }
+    text = {
+        trigger = { has_tech_option = "tech_artifact_resonance_manufacturing" }
+        localization_key = artifact_engineering.choice_registered
+    }
+    text = {
+        trigger = { NOT = { has_technology = "tech_artifact_relic_fabrication" } }
+        localization_key = artifact_engineering.choice_requires_manufacturing
+    }
+    text = {
+        trigger = { artifact_engineering_manufacturing_available = yes }
+        localization_key = artifact_engineering.choice_available
+    }
+    default = artifact_engineering.choice_unavailable
+}
+
+defined_text = {
+    name = GetArtifactEngineeringEnergyChoice
+    random = no
+    text = {
+        trigger = { has_technology = "tech_artifact_phase_energy" }
+        localization_key = artifact_engineering.choice_known
+    }
+    text = {
+        trigger = { is_researching_technology = "tech_artifact_phase_energy" }
+        localization_key = artifact_engineering.choice_researching
+    }
+    text = {
+        trigger = { has_tech_option = "tech_artifact_phase_energy" }
+        localization_key = artifact_engineering.choice_registered
+    }
+    text = {
+        trigger = { NOT = { has_technology = "tech_artifact_tarot_economy" } }
+        localization_key = artifact_engineering.choice_requires_energy
+    }
+    text = {
+        trigger = { artifact_engineering_energy_available = yes }
+        localization_key = artifact_engineering.choice_available
+    }
+    default = artifact_engineering.choice_unavailable
+}
+
+defined_text = {
+    name = GetArtifactEngineeringTradeChoice
+    random = no
+    text = {
+        trigger = { has_technology = "tech_artifact_crossing_trade" }
+        localization_key = artifact_engineering.choice_known
+    }
+    text = {
+        trigger = { is_researching_technology = "tech_artifact_crossing_trade" }
+        localization_key = artifact_engineering.choice_researching
+    }
+    text = {
+        trigger = { has_tech_option = "tech_artifact_crossing_trade" }
+        localization_key = artifact_engineering.choice_registered
+    }
+    text = {
+        trigger = { NOT = { has_technology = "tech_artifact_central_court_protocols" } }
+        localization_key = artifact_engineering.choice_requires_trade
+    }
+    text = {
+        trigger = { artifact_engineering_trade_available = yes }
+        localization_key = artifact_engineering.choice_available
+    }
+    default = artifact_engineering.choice_unavailable
+}
