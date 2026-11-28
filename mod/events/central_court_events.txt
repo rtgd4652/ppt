@@ -530,6 +530,14 @@ country_event = {
     is_triggered_only = yes
     trigger = { cc_player_country = yes }
     option = {
+        name = cc.preparation.exclusive
+        trigger = {
+            aemusa_ms_exclusive_context = yes
+            NOT = { has_country_flag = aemusa_ms_crisis_exclusive_completed }
+        }
+        hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
+    }
+    option = {
         name = cc.story_progress
         trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
         hidden_effect = { country_event = { id = aemusa_ms.2 } }
