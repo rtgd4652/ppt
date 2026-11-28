@@ -29,7 +29,7 @@
       ],
       "dds_png_roundtrip_equal": true,
       "runtime_status": "pending",
-      "art_review_status": "draft_integrated_pending_human_review",
+      "art_review_status": "appearance_accepted",
       "consumers": [
         "building_artifact_standard_parts_workshop"
       ]
@@ -57,7 +57,7 @@
       ],
       "dds_png_roundtrip_equal": true,
       "runtime_status": "pending",
-      "art_review_status": "draft_integrated_pending_human_review",
+      "art_review_status": "appearance_accepted",
       "consumers": [
         "building_artifact_relic_workshop"
       ]

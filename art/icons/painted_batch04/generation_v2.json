@@ -5,7 +5,8 @@
   "tool": "built-in image_gen",
   "user_feedback": "有点接近现代了，没有星空科幻风格",
   "design_note": "将两级公共工坊修订为星际工业设施；造型为Mod视觉解释，建筑用途和玩法不变。v1因现代厂房感被用户退回，保留文件作为版本历史。",
-  "art_review_status": "draft_pending_human_review",
+  "appearance_feedback": "2026-11-28 用户回复“现在可以”，两张 v2 外观用作后续星际工业风格参照。",
+  "art_review_status": "appearance_accepted",
   "runtime_status": "pending",
   "assets": [
     {

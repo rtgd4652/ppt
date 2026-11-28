@@ -1,0 +1,44 @@
+{
+  "batch": "painted_batch05",
+  "revision": "v1",
+  "date": "2026-11-28",
+  "tool": "built-in image_gen",
+  "input_images": [],
+  "style_basis": "用户反馈“现在可以”的公共工坊 v2 星际工业画风。",
+  "output_resource": "consumer_goods",
+  "user_feedback": "建筑分别生产的是消费品，不是日用品啊，不要显示锅碗瓢盆啊",
+  "design_note": "两级建筑都以橙铜色密封几何单元代表消费品。基础级单线成形，高级双线协同加工。造型为本 Mod 设计。",
+  "source_basis": [
+    "mod/common/buildings/artifact_public_foundation_buildings.txt#building_artifact_basic_civic_factory",
+    "mod/common/pop_jobs/artifact_public_foundation_jobs.txt#artifact_basic_civic_artisan",
+    "mod/common/buildings/aemusa_buildings.txt#building_artifact_civic_goods_manufactory",
+    "mod/common/pop_jobs/aemusa_artifact_jobs.txt#artifact_civic_artisan",
+    "docs/design/artifact_civilization_research_building_route_v0.3.md (BL08)"
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "legacy_icon": "building_artifact_civic_goods_manufactory",
+      "asset_id": "ASSET-ICON-BL08-BASIC-001",
+      "key": "building_artifact_basic_civic_factory",
+      "tool_output": "exec-10039f1a-f4bc-44e1-bf9b-423005617ad1.png",
+      "title": "基础民生工场",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "prompt": "Original square transparent isometric game BUILDING icon in an interstellar human civilization. This building manufactures Stellaris's abstract economic resource CONSUMER GOODS. The only depiction of product is STANDARDIZED SEALED RECTANGULAR RESOURCE PACKS: small matte copper-orange cuboids with a simple dark diagonal seam, some stacked two-high. They represent aggregate economic output. Absolutely NO everyday objects or examples of what is inside. No pots, bowls, plates, dishes, cookware, cups, basins, furniture, kettles, jugs, handles, lids, open hollow vessels, tableware, groceries or tools as products. Every product has a closed solid rectilinear silhouette. The subject is the manufacturing architecture with a visible active shaping step and a modest quantity of orange output; not a stockpile, warehouse or a literal recreation of a game logo.\nDesign family: graphite-navy space-rated building deck, ceramic titanium hull panels, strong fog-silver beveled rims, lit cyan magnetic equipment and restrained amber at work surfaces. Near-future painterly hard-surface illustration for a grand-strategy game. Modern terrestrial factories are obsolete: no ordinary roof, windows, brick walls, warehouse doors or crane hook. One isolated complete physical installation, viewed from above at three-quarter angle. Give it three clear structural masses, sparse mechanical detail and a bold silhouette that reads at 128px, with at least 6% fully transparent margin on every edge. True alpha PNG. White upper-left rim light, navy cavities. No distant environment or star background, no people, labels, logos, text, UI border, stars or magic ornaments.\nBASIC CIVILIAN FABRICATION PLANT. Design a modest low ASYMMETRIC WEDGE of alloy pressure shells over a single straight, diagonal maglev production lane. A wall-mounted square emitter head with a short cyan band is actively sealing a copper-orange rectangular resource pack directly below it. Two matching finished packs sit at its output deck, with separate edges clearly visible so they read as small abstract unit blocks. Back-left has a chunky dark-blue feed module, high side has a single thick silver cantilever fin sheltering the emitter, front-right is an exposed recessed magnetic guideway along which the units move. Floor-mounted building, compact and clearly rooted to its deck. Off-center canopy and small output line make a silhouette easily distinguishable from twin metal-clamping pods. Keep output blocks secondary and all packaging anonymous, angular and sealed.",
+      "target_icon": "building_artifact_basic_civic_factory_painted",
+      "source": "sources/building_artifact_basic_civic_factory_v1.png"
+    },
+    {
+      "legacy_icon": "building_artifact_civic_goods_manufactory",
+      "asset_id": "ASSET-ICON-BL08-ADVANCED-001",
+      "key": "building_artifact_civic_goods_manufactory",
+      "tool_output": "exec-cb749fae-e839-4ec5-974e-c3c0eb0c302b.png",
+      "title": "神器民生工坊",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "prompt": "Original square transparent isometric game BUILDING icon in an interstellar human civilization. This building manufactures Stellaris's abstract economic resource CONSUMER GOODS. The only depiction of product is STANDARDIZED SEALED RECTANGULAR RESOURCE PACKS: small matte copper-orange cuboids with a simple dark diagonal seam, some stacked two-high. They represent aggregate economic output. Absolutely NO everyday objects or examples of what is inside. No pots, bowls, plates, dishes, cookware, cups, basins, furniture, kettles, jugs, handles, lids, open hollow vessels, tableware, groceries or tools as products. Every product has a closed solid rectilinear silhouette. The subject is the manufacturing architecture with a visible active shaping step and a modest quantity of orange output; not a stockpile, warehouse or a literal recreation of a game logo.\nDesign family: graphite-navy space-rated building deck, ceramic titanium hull panels, strong fog-silver beveled rims, lit cyan magnetic equipment and restrained amber at work surfaces. Near-future painterly hard-surface illustration for a grand-strategy game. Modern terrestrial factories are obsolete: no ordinary roof, windows, brick walls, warehouse doors or crane hook. One isolated complete physical installation, viewed from above at three-quarter angle. Give it three clear structural masses, sparse mechanical detail and a bold silhouette that reads at 128px, with at least 6% fully transparent margin on every edge. True alpha PNG. White upper-left rim light, navy cavities. No distant environment or star background, no people, labels, logos, text, UI border, stars or magic ornaments.\nADVANCED ARTIFACT CIVILIAN GOODS MANUFACTORY, an upgraded large-volume colony facility with an unmistakable TERRACED HEXAGONAL SILHOUETTE. A prominent raised faceted diamond-shaped process bridge sits on three short supports above two adjacent parallel, near-horizontal production lanes. Angular layered armor slabs and recessed radiators form the two flanking processing wings. Under the bridge a bounded flat cyan interference field joins spaced precision dies; one run of copper-orange sealed cuboids is halfway through, two stacked groups of matching small orange geometrical resource units exit the two lower front ports. Clear visible progression from processing to a standardized finished resource. The higher stepped crown and twin paths must read at small sizes. Every shell is faceted, closed and rectangular or trapezoidal; no round machinery, circular platters, bowls or display of identifiable consumer items. Engineering is sophisticated and actively producing, not merely shipping. No upright split yoke or suspended rock as in an alloy forge.",
+      "target_icon": "building_artifact_civic_goods_manufactory_painted",
+      "source": "sources/building_artifact_civic_goods_manufactory_v1.png"
+    }
+  ]
+}

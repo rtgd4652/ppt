@@ -175,7 +175,7 @@ building_artifact_community_service_center = {
 building_artifact_basic_civic_factory = {
 	can_build = yes
 	base_buildtime = 240
-	icon = "building_artifact_civic_goods_manufactory"
+	icon = "building_artifact_basic_civic_factory_painted"
 	category = manufacturing
 	building_sets = {
 		manufacturing

@@ -7,9 +7,10 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[3]
-BATCH = ROOT / 'art/icons/painted_batch04'
-TARGET = ROOT / 'mod/gfx/interface/icons/aemusa_painted_batch04'
-GFX = ROOT / 'mod/interface/artifact_workshop_building_icons.gfx'
+BATCHES = {
+    'painted_batch04': ('artifact_workshop_building_icons.gfx', ('v1', 'v2')),
+    'painted_batch05': ('artifact_civic_goods_building_icons.gfx', ('v1',)),
+}
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk
 
@@ -33,14 +34,25 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pillow-dir', type=Path)
-    parser.add_argument('--revision', choices=('v1', 'v2'), default='v2', help='默认接入星际科幻修订v2；v1只供历史重建')
+    parser.add_argument('--batch', choices=BATCHES, default='painted_batch04', help='选择要导出的两级建筑')
+    parser.add_argument('--revision', help='默认接入所选批次的最新版本')
     args = parser.parse_args()
+    registration, versions = BATCHES[args.batch]
+    revision = args.revision or versions[-1]
+    if revision not in versions:
+        parser.error(f'{args.batch} 可用版本：{", ".join(versions)}')
+    batch = ROOT / 'art/icons' / args.batch
+    target = ROOT / 'mod/gfx/interface/icons' / f'aemusa_{args.batch}'
+    gfx = ROOT / 'mod/interface' / registration
     if args.pillow_dir:
         sys.path.insert(0, str(args.pillow_dir.resolve()))
     from PIL import Image
 
-    suffix = '' if args.revision == 'v1' else '_v2'
-    generation = json.loads((BATCH / f'generation{suffix}.json').read_text(encoding='utf-8'))
+    suffix = '' if revision == 'v1' else f'_{revision}'
+    generation = json.loads((batch / f'generation{suffix}.json').read_text(encoding='utf-8'))
+    art_status = generation['art_review_status']
+    if art_status == 'draft_pending_human_review':
+        art_status = 'draft_integrated_pending_human_review'
     outputs, edits, results, sprites = [], {}, [], []
     for record in generation['assets']:
         key, icon = record['key'], record['target_icon']
@@ -48,7 +60,7 @@ def main():
         original = definition.read_text(encoding='utf-8')
         definitions = {e.key: e.value for e in parse(original)}
         assert scalar(definitions[key], 'icon') in {record['legacy_icon'], icon}, key
-        source = BATCH / record['source']
+        source = batch / record['source']
         with Image.open(source) as source_image:
             assert source_image.mode == 'RGBA' and source_image.width == source_image.height
             assert source_image.getchannel('A').getextrema() == (0, 255)
@@ -61,8 +73,8 @@ def main():
         with Image.open(BytesIO(dds_bytes.getvalue())) as readback:
             assert readback.size == (128, 128)
             assert readback.convert('RGBA').tobytes() == small.tobytes()
-        png = BATCH / 'exports' / f'{key}{suffix}_128.png'
-        dds = TARGET / f'{key}_{args.revision}.dds'
+        png = batch / 'exports' / f'{key}{suffix}_128.png'
+        dds = target / f'{key}_{revision}.dds'
         outputs.extend(((png, png_bytes.getvalue()), (dds, dds_bytes.getvalue())))
 
         # 在已经存在的目标定义内只替换首个 icon；逐对象核对字段防止误改共享引用。
@@ -85,26 +97,26 @@ def main():
             source_png=png.relative_to(ROOT).as_posix(), target=dds.relative_to(ROOT).as_posix(),
             size=[128, 128], alpha_extrema=list(small.getchannel('A').getextrema()),
             dds_png_roundtrip_equal=True, runtime_status='pending',
-            art_review_status='draft_integrated_pending_human_review'))
+            art_review_status=art_status))
 
     names = {row['target_gfx'] for row in results}
     for path in (ROOT / 'mod/interface').glob('*.gfx'):
-        if path != GFX:
+        if path != gfx:
             assert not any(e.key == 'name' and e.value in names
                            for e, _ in walk(parse(path.read_text(encoding='utf-8-sig')))), path
     # 全部预检完成后才写出，避免某一素材冲突时已改了一半接线。
-    gfx_text = ('# 公共工坊两级独立图标；母版与纹理仅留本地，外观及实机显示待验。\n'
+    gfx_text = ('# 公共工坊两级独立图标。母版与开发用纹理保存在本机。\n'
                 'spriteTypes = {\n' + '\n'.join(sprites) + '\n}\n')
-    if GFX.exists():
+    if gfx.exists():
         # 仅允许切换这两项已知版本；有外部接线变更则停止，图片仍禁止覆盖。
-        existing_sprites = [e.value for e, _ in walk(parse(GFX.read_text(encoding='utf-8')))
+        existing_sprites = [e.value for e, _ in walk(parse(gfx.read_text(encoding='utf-8')))
                             if e.key == 'spriteType']
         assert len(existing_sprites) == len(results)
         assert {scalar(s, 'name') for s in existing_sprites} == names
         for sprite in existing_sprites:
             row = next(r for r in results if r['target_gfx'] == scalar(sprite, 'name'))
-            allowed = {(TARGET / f'{row["key"]}_{version}.dds').relative_to(ROOT / 'mod').as_posix()
-                       for version in ('v1', 'v2')}
+            allowed = {(target / f'{row["key"]}_{version}.dds').relative_to(ROOT / 'mod').as_posix()
+                       for version in versions}
             assert scalar(sprite, 'texturefile') in allowed
     for path, data in outputs:
         validate_output(path, data)
@@ -112,8 +124,8 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.exists():
             path.write_bytes(data)
-    if not GFX.exists() or GFX.read_text(encoding='utf-8') != gfx_text:
-        GFX.write_text(gfx_text, encoding='utf-8')
+    if not gfx.exists() or gfx.read_text(encoding='utf-8') != gfx_text:
+        gfx.write_text(gfx_text, encoding='utf-8')
     for path, content in edits.items():
         if path.read_text(encoding='utf-8') != content:
             path.write_text(content, encoding='utf-8')
@@ -127,8 +139,8 @@ def main():
                     consumers.append(definition.key)
         assert consumers == [result['key']], consumers
         result['consumers'] = consumers
-    (BATCH / f'exports_manifest{suffix}.json').write_text(json.dumps(dict(
-        batch='painted_batch04', revision=args.revision, gameplay_unchanged=True, unrelated_icons_unchanged=True,
+    (batch / f'exports_manifest{suffix}.json').write_text(json.dumps(dict(
+        batch=args.batch, revision=revision, gameplay_unchanged=True, unrelated_icons_unchanged=True,
         format='DDS uncompressed RGBA8', runtime_status='pending', assets=results),
         ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('工坊两级：2张128像素RGBA图标；DDS回读一致；两处专属引用；玩法AST保持。')

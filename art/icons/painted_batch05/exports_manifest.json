@@ -1,0 +1,66 @@
+{
+  "batch": "painted_batch05",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "building_artifact_basic_civic_factory",
+      "title": "基础民生工场",
+      "target_gfx": "GFX_building_artifact_basic_civic_factory_painted",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "previous_icon": "building_artifact_civic_goods_manufactory",
+      "source": "art/icons/painted_batch05/sources/building_artifact_basic_civic_factory_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch05/exports/building_artifact_basic_civic_factory_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch05/building_artifact_basic_civic_factory_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_basic_civic_factory"
+      ]
+    },
+    {
+      "key": "building_artifact_civic_goods_manufactory",
+      "title": "神器民生工坊",
+      "target_gfx": "GFX_building_artifact_civic_goods_manufactory_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_civic_goods_manufactory",
+      "source": "art/icons/painted_batch05/sources/building_artifact_civic_goods_manufactory_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch05/exports/building_artifact_civic_goods_manufactory_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch05/building_artifact_civic_goods_manufactory_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_civic_goods_manufactory"
+      ]
+    }
+  ]
+}

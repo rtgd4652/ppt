@@ -22,7 +22,7 @@ v2使用内置 image_gen，分别以对应v1母版为编辑目标，重做建筑
 - 每个新GFX名无重名，反查各有且仅有一个对应建筑消费者。
 - v1首次接入时两份建筑脚本仅修改icon字段；v2保持这两处接线，只切换GFX纹理路径。玩法与其它共享消费者保持不变。
 - v2本机4.6目录静态检查通过，0错误、0警告。其它工作线改动不纳入本次图标提交。
-- 实机显示 `pending`；正式外观 `draft_integrated_pending_human_review`。遵循现有安排，游戏内显示留到统一验收。
+- 11月28日用户看过两张 v2 后回复“现在可以”。本批外观已接受，实机显示留待统一验收。
 
 当前读数见 [exports_manifest_v2.json](exports_manifest_v2.json)，[v1读数](exports_manifest.json)作为历史保留。所有母版、PNG和DDS均留在本机，受现有忽略规则保护。源码克隆需要配合本机美术包，完整候选打包继续使用 `--local-art`。
 
@@ -32,4 +32,4 @@ v2使用内置 image_gen，分别以对应v1母版为编辑目标，重做建筑
 python -B tools/build/icon_generation/export_workshop_building_icons.py --pillow-dir temp/icon-python --revision v2
 ```
 
-工具默认v2，遇到不同的同名图片输出会停止；已知v1/v2可以切换GFX引用，原图均保留。下一批可处理民生工场→神器民生工坊；先核对现有低高级定义及其它共享消费者，按用户要求延续星际科幻工业方向。v2具体外观仍待反馈，不宣称用户已批准。
+工具默认接入本批 v2。后续消费品建筑沿用该风格，见[第五批](../painted_batch05/README.md)。

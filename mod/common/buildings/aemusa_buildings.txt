@@ -402,7 +402,7 @@ building_artifact_civic_goods_manufactory = {
 	# 低级民生工场提供升级路径，但不成为原建筑的强制前置。
 	can_build = yes
 	base_buildtime = 600
-	icon = building_artifact_civic_goods_manufactory
+	icon = "building_artifact_civic_goods_manufactory_painted"
 	category = manufacturing
 	building_sets = { manufacturing }
 

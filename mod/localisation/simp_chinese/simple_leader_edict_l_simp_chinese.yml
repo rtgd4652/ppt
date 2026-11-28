@@ -451,7 +451,7 @@
  building_artifact_resonance_alloy_forge:0 "共鸣合金圣炉"
  building_artifact_resonance_alloy_forge_desc:0 "共鸣条件被稳定维持在合金加工的各道工序中，使铸造师能够持续供应舰体、装甲与大型工程所需的材料。"
  building_artifact_civic_goods_manufactory:0 "神器民生工坊"
- building_artifact_civic_goods_manufactory_desc:0 "工坊把经过试验的材料工艺用于日常生产，让工具、居住用品与城市设施获得稳定供应。"
+ building_artifact_civic_goods_manufactory_desc:0 "神器工艺师将经过试验的材料工艺用于量产，为殖民地持续供应消费品。"
  building_artifact_phase_reactor:0 "黑门相位反应堆"
  building_artifact_phase_reactor_desc:0 "相位反应堆在隔离与持续监测下运行，将工程上可控制的能量交换接入电网。维持供能也需要人员、设备和维护投入。"
  building_artifact_crossing_trade_tower:0 "交界商业塔"

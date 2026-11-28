@@ -1,4 +1,4 @@
-# 公共工坊两级独立图标；母版与纹理仅留本地，外观及实机显示待验。
+# 公共工坊两级独立图标。母版与开发用纹理保存在本机。
 spriteTypes = {
 	spriteType = {
 		name = "GFX_building_artifact_standard_parts_workshop_painted"
