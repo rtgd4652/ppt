@@ -110,3 +110,4 @@
  aemusa_exclusive.30.refresh:0 "刷新当前节点进度。"
  aemusa_exclusive.30.stabilize.require_current_window:0 "$aemusa_exclusive.require_current_window$"
  aemusa_exclusive.require_current_window:0 "此窗口没有有效的现场记录，或当前节点已经改变。请先点击「$aemusa_exclusive.30.refresh$」，核对当前目标后再执行现场操作。"
+ aemusa_exclusive.30.archive_projects_hint:0 "归档时关闭本国在此节点仍登记的测量、战后勘查和解除工程，保留已取得的记录与实际损失；其他地点和其他类型项目不受影响。"

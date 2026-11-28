@@ -125,6 +125,10 @@ defined_text = {
         localization_key = artifact_engineering.prep_stop_review
     }
     text = {
+        trigger = { has_active_event = { artifact_engineering.40 } }
+        localization_key = artifact_engineering.prep_collaboration_window
+    }
+    text = {
         trigger = { NOT = { has_technology = "tech_artifact_tarot_economy" } }
         localization_key = artifact_engineering.prep_technology
     }

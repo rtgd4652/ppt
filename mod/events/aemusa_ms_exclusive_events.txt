@@ -833,6 +833,7 @@ country_event = {
 	}
 	option = {
 		name = aemusa_exclusive.30.archive
+		custom_tooltip = aemusa_exclusive.30.archive_projects_hint
 		trigger = {
 			aemusa_ms_exclusive_active = yes
 			check_variable = {

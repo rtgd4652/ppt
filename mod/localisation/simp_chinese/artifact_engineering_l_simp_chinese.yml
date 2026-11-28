@@ -11,7 +11,7 @@
  artifact_engineering.start_an:0 "安独立负责（投入试验物资）"
  artifact_engineering.start_li_an:0 "丽主导，安协作（投入试验物资）"
  artifact_engineering.start_an_li:0 "安主导，丽协作（投入试验物资）"
- artifact_engineering.require_project:0 "需要塔罗经济演算、可作业的首都、未取得的后续研究方向，以及500能源、1000矿物、300合金、200凝聚力；本项目须空闲且不在整理期，并先关闭此前打开的止损确认页。"
+ artifact_engineering.require_project:0 "需要塔罗经济演算、可作业的首都、未取得的后续研究方向，以及500能源、1000矿物、300合金、200凝聚力；本项目须空闲且不在整理期，并先关闭此前打开的协作安排页或止损确认页。"
  artifact_engineering.require_an:0 "安须为行政官，至少完成过一次时序学习，且没有未结任务或恢复期。"
  artifact_engineering.require_li:0 "丽须为行政官或科学家，至少完成过一次责任投资，且没有未结任务、风险处置或恢复期。"
  artifact_engineering.choose_research:0 "选择后续研究方向"
@@ -127,3 +127,5 @@
  artifact_engineering.choice_unavailable:0 "§Y当前不符合登记条件§!。"
 
  artifact_engineering.outcome_archived:0 "本次选择：§H仅归档§!。没有使用工坊登记新的研究方向，已有科技与候选保持原状。"
+
+ artifact_engineering.prep_collaboration_window:0 "§Y原协作安排页尚未关闭§!。请先关闭旧页，再从工坊选择新方案；当前工单的协作和月度作业不受此限制。"

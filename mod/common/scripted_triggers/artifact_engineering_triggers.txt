@@ -118,8 +118,9 @@ artifact_engineering_idle = {
 
 artifact_engineering_start_available = {
     artifact_engineering_idle = yes
-    # 原工程可能在确认窗仍打开时已因失地中止。先关闭旧窗，防止旧确认作用于新工单。
-    NOT = { has_active_event = { artifact_engineering.70 } }
+    # 原工程中止后旧协作/止损窗口可能仍在。先关闭可写旧窗，不能让其操作后来的新工单。
+    # 只读筹备与定位窗口不在此列，当前在途项目的协作和月检也不读取本守卫。
+    NOT = { has_active_event = { artifact_engineering.40 artifact_engineering.70 } }
     artifact_engineering_capital_ready = yes
     artifact_engineering_cost_available = yes
     artifact_engineering_research_needed = yes

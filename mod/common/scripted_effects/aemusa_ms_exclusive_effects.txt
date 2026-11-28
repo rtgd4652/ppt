@@ -54,6 +54,45 @@ aemusa_ms_exclusive_initialize = {
 		log = "AEMUSA-MS|AWP-06|preparation_started"
 	}
 }
+# 国家作用域：只清理已归档且不再活动的旧现场；显式location避免撤销其他地点同类项目。
+# 本Mod这三类项目的on_fail为空，不回填成果、退款或改变既有损失。
+aemusa_ms_anchor_clear_archived_projects = {
+    if = {
+        limit = {
+            aemusa_ms_exclusive_active = yes
+            exists = event_target:aemusa_ms_current_anchor_target
+            event_target:aemusa_ms_current_anchor_target = {
+                NOT = { has_planet_flag = aemusa_ms_anchor_active }
+                OR = {
+                    has_planet_flag = aemusa_ms_anchor_liberated
+                    has_planet_flag = aemusa_ms_anchor_destroyed
+                }
+            }
+        }
+        if = {
+            limit = { has_special_project = AEMUSA_MS_ANCHOR_SURVEY }
+            abort_special_project = {
+                type = AEMUSA_MS_ANCHOR_SURVEY
+                location = event_target:aemusa_ms_current_anchor_target
+            }
+        }
+        if = {
+            limit = { has_special_project = AEMUSA_MS_ANCHOR_FIELD }
+            abort_special_project = {
+                type = AEMUSA_MS_ANCHOR_FIELD
+                location = event_target:aemusa_ms_current_anchor_target
+            }
+        }
+        if = {
+            limit = { has_special_project = AEMUSA_MS_ANCHOR_ENGINEERING }
+            abort_special_project = {
+                type = AEMUSA_MS_ANCHOR_ENGINEERING
+                location = event_target:aemusa_ms_current_anchor_target
+            }
+        }
+    }
+}
+
 # 宿主只挑选一次。重新通讯不重选、不发放重复项目、不清除历史损失。
 aemusa_ms_anchor_select = {
 	if = {
@@ -69,6 +108,8 @@ aemusa_ms_anchor_select = {
 			}
 			aemusa_ms_has_anchor_candidate = yes
 		}
+		# 兼容停在节点间的旧档，在覆盖旧目标引用前关闭其过时项目。
+		aemusa_ms_anchor_clear_archived_projects = yes
 		random_system_within_border = {
 			limit = {
 				aemusa_ms_anchor_system_controlled = yes
@@ -690,6 +731,8 @@ aemusa_ms_anchor_archive = {
 				set_planet_flag = aemusa_ms_anchor_destroyed
 			}
 		}
+		# 结果和现场归档标记已成立，遗留工程不再承担后续节点的工作。
+		aemusa_ms_anchor_clear_archived_projects = yes
 		set_variable = {
 			which = aemusa_ms_country_anchor_stage
 			value = 40
