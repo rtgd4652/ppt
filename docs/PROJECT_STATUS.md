@@ -82,7 +82,7 @@ R4a三项研究、实验升级和规则锚定已实现，7项新增、30项受�
 | 终章与三种结局 | 首版正常终章、三结局、30级补足和结果入口已有证据 | [里程碑2](../reports/aemusa_main_story_milestone_2_2026-10-07.md)；等级前置部分受控，完整1.0全线回归待做 |
 | 完整文明扩展 | R1～R3f、R4a～R4l及R5a～R5g源码已接；R3e预留已验，后续代表流程待集中验证 | [完整路线v0.3](design/artifact_civilization_research_building_route_v0.3.md)；R5g已冷启动/载档，新增功能、未验变体及自然平衡仍按代表流程核对 |
 | 人物肖像及正式外观 | 十人透明肖像已接；舰／枢纽样品与六个图标目标候选保留 | [肖像](../reports/milestone4_remaining_portraits_2026-10-08.md)、[材质样品](../reports/milestone4_surface_assets_2026-10-08.md)、[图标样品](../art/icons/milestone4_batch02/README.md)；正式资产仍在后续范围 |
-| 跨星系连续巨构 | 有独立原型，连续视觉尚未验证；当前暂停 | [资产计划](art/ASSET_PRODUCTION_PLAN.md)；未跟踪原型不改动、不纳入本次提交 |
+| 跨星系连续巨构 | 独立原型已恢复，4.6 隔离档方向样条实显，B 段折角离线回读通过；朝向和连续视觉待验 | [当前交接](../HANDOFF.md)；原型与模型留本地 |
 
 设计批准、代码完成、源码检查、代表运行与发布验收分别记录，不能互相替代。低风险内容运行待验不自动阻止继续开发。
 

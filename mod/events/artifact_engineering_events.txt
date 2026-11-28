@@ -463,6 +463,12 @@ country_event = {
         hidden_effect = { country_event = { id = artifact_engineering.43 days = 1 } }
     }
     option = {
+        # 晏华的招募和研判位于中央庭人员页。
+        name = cc.open_court
+        trigger = { cc_player_country = yes }
+        hidden_effect = { country_event = { id = central_court.1 } }
+    }
+    option = {
         name = artifact_engineering.back_to_project
         hidden_effect = { country_event = { id = artifact_engineering.10 } }
     }

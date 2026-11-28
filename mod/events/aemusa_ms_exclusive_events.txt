@@ -156,6 +156,14 @@ country_event = {
 		name = aemusa_exclusive.20.close
 	}
 	option = {
+		name = aemusa_exclusive.24.open
+		trigger = {
+			aemusa_ms_exclusive_active = yes
+			aemusa_ms_anchor_located = yes
+		}
+		hidden_effect = { country_event = { id = aemusa_exclusive.24 } }
+	}
+	option = {
 		name = cc.preparation
 		trigger = { cc_player_country = yes }
 		hidden_effect = { country_event = { id = central_court.54 } }
@@ -458,6 +466,24 @@ country_event = {
 				}
 			}
 		}
+	}
+}
+# 只显示已登记节点的原生定位入口，不执行现场行动。
+country_event = {
+	id = aemusa_exclusive.24
+	title = aemusa_exclusive.24.title
+	desc = aemusa_exclusive.24.desc
+	is_triggered_only = yes
+	picture = GFX_evt_aemusa_white_night_pavilion
+	location = event_target:aemusa_ms_current_anchor_target
+	trigger = {
+		aemusa_ms_exclusive_context = yes
+		aemusa_ms_exclusive_active = yes
+		aemusa_ms_anchor_located = yes
+	}
+	option = {
+		name = aemusa_exclusive.24.back
+		hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
 	}
 }
 country_event = {
