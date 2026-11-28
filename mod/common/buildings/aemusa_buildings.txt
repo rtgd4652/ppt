@@ -433,7 +433,7 @@ building_artifact_phase_reactor = {
 	# 继续允许原B03科技直建；不要求旧档补研或补建本包低级站。
 	can_build = yes
 	base_buildtime = 600
-	icon = building_artifact_phase_reactor
+	icon = "building_artifact_phase_reactor_painted"
 	category = resource
 	building_sets = { resource }
 

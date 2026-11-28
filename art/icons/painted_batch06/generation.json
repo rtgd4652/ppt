@@ -1,0 +1,23 @@
+{
+  "batch": "painted_batch06",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "building_artifact_phase_power_test_station",
+      "title": "相位供能试验站",
+      "definition": "mod/common/buildings/artifact_midgame_observation_energy_buildings.txt",
+      "legacy_icon": "building_artifact_phase_reactor",
+      "target_icon": "building_artifact_phase_power_test_station_painted",
+      "source": "sources/building_artifact_phase_power_test_station_v1.png"
+    },
+    {
+      "key": "building_artifact_phase_reactor",
+      "title": "黑门相位反应堆",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_phase_reactor",
+      "target_icon": "building_artifact_phase_reactor_painted",
+      "source": "sources/building_artifact_phase_reactor_v1.png"
+    }
+  ]
+}

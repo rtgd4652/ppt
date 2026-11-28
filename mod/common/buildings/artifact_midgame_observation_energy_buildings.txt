@@ -2,7 +2,7 @@
 building_artifact_phase_power_test_station = {
 	can_build = yes
 	base_buildtime = 360
-	icon = "building_artifact_phase_reactor"
+	icon = "building_artifact_phase_power_test_station_painted"
 	category = resource
 	building_sets = {
 		resource

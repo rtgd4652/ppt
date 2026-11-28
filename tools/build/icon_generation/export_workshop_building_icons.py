@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[3]
 BATCHES = {
     'painted_batch04': ('artifact_workshop_building_icons.gfx', ('v1', 'v2')),
     'painted_batch05': ('artifact_civic_goods_building_icons.gfx', ('v1',)),
+    'painted_batch06': ('artifact_phase_power_building_icons.gfx', ('v1',)),
 }
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk
