@@ -54,6 +54,31 @@ aemusa_ms_exclusive_initialize = {
 		log = "AEMUSA-MS|AWP-06|preparation_started"
 	}
 }
+# 国家作用域的按地点撤销原语；仅由已验证归档现场的两个入口调用。
+aemusa_ms_anchor_abort_project_types_at = {
+    if = {
+        limit = { has_special_project = AEMUSA_MS_ANCHOR_SURVEY }
+        abort_special_project = {
+            type = AEMUSA_MS_ANCHOR_SURVEY
+            location = $SITE$
+        }
+    }
+    if = {
+        limit = { has_special_project = AEMUSA_MS_ANCHOR_FIELD }
+        abort_special_project = {
+            type = AEMUSA_MS_ANCHOR_FIELD
+            location = $SITE$
+        }
+    }
+    if = {
+        limit = { has_special_project = AEMUSA_MS_ANCHOR_ENGINEERING }
+        abort_special_project = {
+            type = AEMUSA_MS_ANCHOR_ENGINEERING
+            location = $SITE$
+        }
+    }
+}
+
 # 国家作用域：只清理已归档且不再活动的旧现场；显式location避免撤销其他地点同类项目。
 # 本Mod这三类项目的on_fail为空，不回填成果、退款或改变既有损失。
 aemusa_ms_anchor_clear_archived_projects = {
@@ -69,26 +94,8 @@ aemusa_ms_anchor_clear_archived_projects = {
                 }
             }
         }
-        if = {
-            limit = { has_special_project = AEMUSA_MS_ANCHOR_SURVEY }
-            abort_special_project = {
-                type = AEMUSA_MS_ANCHOR_SURVEY
-                location = event_target:aemusa_ms_current_anchor_target
-            }
-        }
-        if = {
-            limit = { has_special_project = AEMUSA_MS_ANCHOR_FIELD }
-            abort_special_project = {
-                type = AEMUSA_MS_ANCHOR_FIELD
-                location = event_target:aemusa_ms_current_anchor_target
-            }
-        }
-        if = {
-            limit = { has_special_project = AEMUSA_MS_ANCHOR_ENGINEERING }
-            abort_special_project = {
-                type = AEMUSA_MS_ANCHOR_ENGINEERING
-                location = event_target:aemusa_ms_current_anchor_target
-            }
+        aemusa_ms_anchor_abort_project_types_at = {
+            SITE = event_target:aemusa_ms_current_anchor_target
         }
     }
 }
@@ -1046,4 +1053,22 @@ aemusa_ms_exclusive_resolve_observations = {
 			set_country_flag = aemusa_ms_country_exclusive_public_response_ready
 		}
 	}
+}
+
+# 仅由玩家主动恢复旧档时遍历一次；不加入月检、读档或页面可见性判定。
+aemusa_ms_anchor_cleanup_legacy_projects = {
+    if = {
+        limit = { aemusa_ms_anchor_legacy_cleanup_available = yes }
+        every_galaxy_planet = {
+            limit = { aemusa_ms_archived_anchor_cleanup_site = yes }
+            save_event_target_as = aemusa_ms_archived_cleanup_site
+            # 上方已确认调用国就是实际危机拥有国；不对星球现拥有者执行撤销。
+            event_target:aemusa_ms_crisis_route_owner = {
+                aemusa_ms_anchor_abort_project_types_at = {
+                    SITE = event_target:aemusa_ms_archived_cleanup_site
+                }
+            }
+        }
+        log = "AEMUSA-MS|AWP-06|legacy_archived_project_cleanup_checked"
+    }
 }

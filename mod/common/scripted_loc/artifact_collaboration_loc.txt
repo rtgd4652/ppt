@@ -360,3 +360,28 @@ defined_text = {
     }
     default = artifact_engineering.choice_unavailable
 }
+
+# 历史位置与当前修正分别读取；缺记录、对象消失或归属变化时不补发、不推断新首都。
+defined_text = {
+    name = GetArtifactEngineeringHistoricalSiteState
+    random = no
+    text = {
+        trigger = { artifact_engineering_historical_site_available = no }
+        localization_key = artifact_engineering.history_site_unknown
+    }
+    text = {
+        trigger = {
+            artifact_engineering_historical_site_available = yes
+            event_target:ae_eng_completed_site@root = { NOT = { is_owned_by = root } }
+        }
+        localization_key = artifact_engineering.history_site_not_owned
+    }
+    text = {
+        trigger = {
+            artifact_engineering_historical_site_available = yes
+            event_target:ae_eng_completed_site@root = { has_modifier = artifact_engineering_calibrated_workshop }
+        }
+        localization_key = artifact_engineering.history_site_modifier_present
+    }
+    default = artifact_engineering.history_site_modifier_absent
+}

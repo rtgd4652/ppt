@@ -6,7 +6,7 @@
  artifact_engineering.working:0 "试验对象：§Y[ae_eng_target.GetName]§!\n工作量：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n已投入：[Root.ae_eng_cost_energy]能源、[Root.ae_eng_cost_minerals]矿物、[Root.ae_eng_cost_alloys]合金、[Root.ae_eng_cost_unity]凝聚力。下一次有效月度工作继续积累，关闭通讯不会中止。\n\n主导成长×[Root.ae_eng_primary_factor]，协作×[Root.ae_eng_support_factor]，文明工程×[Root.ae_eng_civilization_factor]。完成后指定一个研究方向；成果只结算一次。"
  artifact_engineering.paused:0 "试验对象：§Y[ae_eng_target.GetName]§!\n工作量保留：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!。\n\n目前无法作业。请检查殖民地是否受占领或轰炸，以及参与者是否保持合适职业。安、晏华需要行政官职责，丽需要行政官或科学家职责；主导者须恢复合适职责，或在「调整协作安排」中选择合格的安／丽加入并接替。若原项目有晏华协作，须先让晏华退出，再由安接任。协作者也可从「调整协作安排」中退出；人员调整不会解除占领或轰炸。\n\n原物资、人员安排与已完成工作保留；恢复条件后继续按月作业。失去原殖民地所有权或主动止损，会保留成本记录并进入90日整理期，不自动换到新首都。"
  artifact_engineering.ready:0 "首都工坊试验已经完成，研究记录保留。请指定一个仍符合前置条件的后续方向；关闭通讯可以暂缓选择。\n\n已完成的试验不会因重复打开页面再次发放成果。"
- artifact_engineering.finished:0 "首都工坊试验已完成，原工坊的限期建设成果与人物经验已在完成时发放。\n\n[Root.GetArtifactEngineeringResearchOutcome]\n\n本页只回读原记录与当前科技状态，不重开试验、不重新登记候选，也不重复结算成果。"
+ artifact_engineering.finished:0 "首都工坊试验已完成，原工坊的限期建设成果与人物经验已在完成时发放。\n\n[Root.GetArtifactEngineeringResearchOutcome]\n\n[Root.GetArtifactEngineeringHistoricalSiteState]\n\n本页只回读原记录与当前科技状态，不重开试验、不重新登记候选，也不重复结算成果。"
  artifact_engineering.start_li:0 "丽独立负责（投入试验物资）"
  artifact_engineering.start_an:0 "安独立负责（投入试验物资）"
  artifact_engineering.start_li_an:0 "丽主导，安协作（投入试验物资）"
@@ -131,3 +131,11 @@
  artifact_engineering.prep_collaboration_window:0 "§Y原协作安排页尚未关闭§!。请先关闭旧页，再从工坊选择新方案；当前工单的协作和月度作业不受此限制。"
 
  artifact_engineering.people_followup_body:0 "§H工程状态§!：[Root.GetArtifactEngineeringPreparation]\n\n§H当前人物状态§!\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n晏华：[Root.GetArtifactCollaborationYanhuaStatus]\n\n实际参与者在工坊完成时已经解除本项目占用；下方列的是各人当前状态，不代表其个人任务也已完成。可联络本人恢复职责或处理原个人工作，具体操作仍由本人页面的原条件决定。\n\n尚未使用的工坊研究选择会保留，可从这里返回成果页。若已选择或仅归档，请返回工坊查看回执；这次试验不会重开。本页不扣费、不重新分配工程，也不重复发放经验或成果。"
+
+ artifact_engineering.inspect_history_site:0 "查看工坊成果的历史地点"
+ artifact_engineering.history_site_title:0 "首都工坊：成果所在地"
+ artifact_engineering.history_site_body:0 "使用定位按钮查看本次工坊真正完工时记录的地点。迁都不会移动这条历史记录。\n\n[Root.GetArtifactEngineeringHistoricalSiteState]\n\n这里只查看位置，不改变行星归属或控制、不刷新建设加成期限，也不重新发放人物经验或研究候选。"
+ artifact_engineering.history_site_unknown:0 "§Y没有可定位的历史地点§!：旧档可能未保存记录，或原天体已不存在。不会用当前首都代替。"
+ artifact_engineering.history_site_not_owned:0 "§Y历史地点目前不属本国§!。保留位置不代表本国仍享有当地成果。"
+ artifact_engineering.history_site_modifier_present:0 "§G原地点仍保有工坊校准修正§!。可查看其历史位置，剩余期限和当前现场状态以行星面板为准。"
+ artifact_engineering.history_site_modifier_absent:0 "§Y原地点当前未见工坊校准修正§!，可能已到期或已被移除。历史位置仍可查看，不会自动刷新或补发。"

@@ -121,3 +121,6 @@
  aemusa_exclusive.project.engineering_not_applicable:0 "§Y失控节点不再解除，补齐遗址资料后归档§!"
  aemusa_exclusive.project.node_liberated:0 "§G本节点已解放§!"
  aemusa_exclusive.project.engineering_recorded:0 "§G已取得本节点工程完成记录§!，重开未来仍按当前条件确认"
+
+ aemusa_exclusive.cleanup_archived_projects:0 "检查已归档节点的遗留项目。"
+ aemusa_exclusive.cleanup_archived_projects_hint:0 "本国存在同类项目不代表它属于旧节点。此操作只在本危机已使用、已记录解放或失败且不再活动的旧地点，检查并撤销本国仍登记的测量、勘查和解除工程。当前节点、未归档或记录不全的现场、其他项目类型和其他国家的项目均保留。检查不补写完成记录、不退款或恢复损失；没有符合条件的遗留项目时不作改动。"

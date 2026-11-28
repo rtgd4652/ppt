@@ -62,6 +62,12 @@ artifact_engineering_target_valid = {
     }
 }
 
+# 只读历史地点不是活动项目。归属变化或修正到期不会抹去历史，但对象不存在时不再定位。
+artifact_engineering_historical_site_available = {
+    has_country_flag = ae_eng_completed
+    exists = event_target:ae_eng_completed_site@root
+}
+
 # 有效实验只登记仍有必要的新选项；已知、在研和现有候选分别排除，不消耗一次选择去重复在研项目。
 artifact_engineering_manufacturing_available = {
     has_technology = "tech_artifact_relic_fabrication"

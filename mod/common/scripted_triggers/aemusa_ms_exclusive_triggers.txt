@@ -288,3 +288,34 @@ aemusa_ms_anchor_briefing_current = {
         is_same_value = event_target:aemusa_ms_current_anchor_target
     }
 }
+
+# 国家作用域：按钮只做廉价的国家记录检查；星球筛选只在玩家主动点击时执行。
+aemusa_ms_anchor_legacy_cleanup_available = {
+    aemusa_ms_exclusive_context = yes
+    aemusa_ms_exclusive_active = yes
+    exists = event_target:aemusa_ms_crisis_route_owner
+    is_same_value = event_target:aemusa_ms_crisis_route_owner
+    check_variable = { which = aemusa_ms_country_anchors_archived value > 0 }
+    OR = {
+        has_special_project = AEMUSA_MS_ANCHOR_SURVEY
+        has_special_project = AEMUSA_MS_ANCHOR_FIELD
+        has_special_project = AEMUSA_MS_ANCHOR_ENGINEERING
+    }
+}
+
+# 行星作用域：需要本危机使用及已归档证据；活动、当前与记录不全的现场一律保留。
+aemusa_ms_archived_anchor_cleanup_site = {
+    has_planet_flag = aemusa_ms_anchor_used
+    NOT = { has_planet_flag = aemusa_ms_anchor_active }
+    OR = {
+        has_planet_flag = aemusa_ms_anchor_liberated
+        has_planet_flag = aemusa_ms_anchor_destroyed
+    }
+    OR = {
+        NOT = { exists = event_target:aemusa_ms_current_anchor_target }
+        AND = {
+            exists = event_target:aemusa_ms_current_anchor_target
+            NOT = { is_same_value = event_target:aemusa_ms_current_anchor_target }
+        }
+    }
+}

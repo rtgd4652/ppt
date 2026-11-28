@@ -115,6 +115,14 @@ country_event = {
         hidden_effect = { country_event = { id = artifact_engineering.59 } }
     }
     option = {
+        name = artifact_engineering.inspect_history_site
+        trigger = {
+            artifact_engineering_historical_site_available = yes
+            NOT = { has_country_flag = ae_eng_ready }
+        }
+        hidden_effect = { country_event = { id = artifact_engineering.59 } }
+    }
+    option = {
         name = artifact_engineering.choose_research
         trigger = { has_country_flag = ae_eng_ready }
         hidden_effect = { country_event = { id = artifact_engineering.20 } }
@@ -543,6 +551,10 @@ country_event = {
             limit = { artifact_engineering_target_valid = yes }
             country_event = { id = artifact_engineering.60 }
         }
+        else_if = {
+            limit = { artifact_engineering_historical_site_available = yes }
+            country_event = { id = artifact_engineering.61 }
+        }
         else = { country_event = { id = artifact_engineering.10 } }
     }
 }
@@ -572,6 +584,25 @@ country_event = {
         }
         hidden_effect = { country_event = { id = artifact_engineering.20 } }
     }
+    option = {
+        name = artifact_engineering.back_to_project
+        hidden_effect = { country_event = { id = artifact_engineering.10 } }
+    }
+    option = { name = artifact_engineering.close default_hide_option = yes }
+}
+
+# 历史位置直接读取真正完工时的引用，不能用于重新开工或恢复成果。
+country_event = {
+    id = artifact_engineering.61
+    title = artifact_engineering.history_site_title
+    desc = artifact_engineering.history_site_body
+    picture = GFX_evt_aemusa_white_night_pavilion
+    is_triggered_only = yes
+    trigger = {
+        artifact_engineering_player = yes
+        artifact_engineering_historical_site_available = yes
+    }
+    location = event_target:ae_eng_completed_site@root
     option = {
         name = artifact_engineering.back_to_project
         hidden_effect = { country_event = { id = artifact_engineering.10 } }

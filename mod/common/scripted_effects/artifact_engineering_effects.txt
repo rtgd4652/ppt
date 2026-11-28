@@ -175,6 +175,8 @@ artifact_engineering_complete = {
         set_country_flag = ae_eng_ready
         set_variable = { which = ae_eng_progress value = ae_eng_required_work }
         event_target:ae_eng_target@root = {
+            # 仅真实完工时保全成果所在地；活动目标随后仍由原领取/归档清理。
+            save_global_event_target_as = ae_eng_completed_site@root
             add_modifier = { modifier = artifact_engineering_calibrated_workshop days = 1800 }
         }
         if = {

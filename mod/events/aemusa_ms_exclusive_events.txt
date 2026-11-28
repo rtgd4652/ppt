@@ -162,6 +162,16 @@ country_event = {
 	option = {
 		name = aemusa_exclusive.20.close
 	}
+    # 国家级旧档恢复只处理已归档地点；不把此按钮绑定到当前窗口里的旧节点。
+    option = {
+        name = aemusa_exclusive.cleanup_archived_projects
+        trigger = { aemusa_ms_anchor_legacy_cleanup_available = yes }
+        custom_tooltip = aemusa_exclusive.cleanup_archived_projects_hint
+        hidden_effect = {
+            aemusa_ms_anchor_cleanup_legacy_projects = yes
+            country_event = { id = aemusa_exclusive.1 }
+        }
+    }
 	option = {
 		name = aemusa_exclusive.30.refresh
 		hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
@@ -663,6 +673,16 @@ country_event = {
 	option = {
 		name = aemusa_exclusive.30.close
 	}
+    # 国家级旧档恢复只处理已归档地点；不把此按钮绑定到当前窗口里的旧节点。
+    option = {
+        name = aemusa_exclusive.cleanup_archived_projects
+        trigger = { aemusa_ms_anchor_legacy_cleanup_available = yes }
+        custom_tooltip = aemusa_exclusive.cleanup_archived_projects_hint
+        hidden_effect = {
+            aemusa_ms_anchor_cleanup_legacy_projects = yes
+            country_event = { id = aemusa_exclusive.1 }
+        }
+    }
 	option = {
 		name = aemusa_exclusive.30.refresh
 		hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
