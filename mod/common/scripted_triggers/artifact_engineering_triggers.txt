@@ -62,11 +62,12 @@ artifact_engineering_target_valid = {
     }
 }
 
-# 有效实验可以将下一步研究变成常驻选项，但不免费授予科技或跳过前置。
+# 有效实验只登记仍有必要的新选项；已知、在研和现有候选分别排除，不消耗一次选择去重复在研项目。
 artifact_engineering_manufacturing_available = {
     has_technology = "tech_artifact_relic_fabrication"
     NOR = {
         has_technology = "tech_artifact_resonance_manufacturing"
+        is_researching_technology = "tech_artifact_resonance_manufacturing"
         has_tech_option = "tech_artifact_resonance_manufacturing"
     }
 }
@@ -75,6 +76,7 @@ artifact_engineering_energy_available = {
     has_technology = "tech_artifact_tarot_economy"
     NOR = {
         has_technology = "tech_artifact_phase_energy"
+        is_researching_technology = "tech_artifact_phase_energy"
         has_tech_option = "tech_artifact_phase_energy"
     }
 }
@@ -83,6 +85,7 @@ artifact_engineering_trade_available = {
     has_technology = "tech_artifact_central_court_protocols"
     NOR = {
         has_technology = "tech_artifact_crossing_trade"
+        is_researching_technology = "tech_artifact_crossing_trade"
         has_tech_option = "tech_artifact_crossing_trade"
     }
 }

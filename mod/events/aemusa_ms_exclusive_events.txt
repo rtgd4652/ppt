@@ -589,8 +589,12 @@ country_event = {
 country_event = {
 	id = aemusa_exclusive.30
 	title = aemusa_exclusive.30.title
+	# 节点结果先决定反馈；关联只区分尚未结算时的压力说明，不屏蔽首节点的结果页。
 	desc = {
-		trigger = { NOT = { has_country_flag = aemusa_ms_country_anchor_linked } }
+		trigger = {
+			NOT = { has_country_flag = aemusa_ms_country_anchor_linked }
+			check_variable = { which = aemusa_ms_country_anchor_result value = 0 }
+		}
 		text = aemusa_exclusive.30.desc
 	}
 	desc = {
@@ -602,14 +606,12 @@ country_event = {
 	}
 	desc = {
 		trigger = {
-			has_country_flag = aemusa_ms_country_anchor_linked
 			check_variable = { which = aemusa_ms_country_anchor_result value = 1 }
 		}
 		text = aemusa_exclusive.30.liberated_desc
 	}
 	desc = {
 		trigger = {
-			has_country_flag = aemusa_ms_country_anchor_linked
 			check_variable = { which = aemusa_ms_country_anchor_result value = 2 }
 		}
 		text = aemusa_exclusive.30.lost_desc
