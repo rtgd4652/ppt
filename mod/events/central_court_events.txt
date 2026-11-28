@@ -14,9 +14,15 @@ country_event = {
         name = cc.preparation
         hidden_effect = { country_event = { id = central_court.54 } }
     }
+    # 主线尚未可用时保留按钮与原因；仍以同一完整守卫决定能否进入，不代替初始化或召唤。
     option = {
         name = cc.story_progress
-        trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
+        allow = {
+            custom_tooltip = {
+                fail_text = cc.story_progress.requirement
+                aemusa_ms_country_has_nearest_legal_story_entry = yes
+            }
+        }
         hidden_effect = { country_event = { id = aemusa_ms.2 } }
     }
     # 与白夜馆共用成长名册及工坊的国家资格。
@@ -537,9 +543,15 @@ country_event = {
         }
         hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
     }
+    # 主线尚未可用时保留按钮与原因；仍以同一完整守卫决定能否进入，不代替初始化或召唤。
     option = {
         name = cc.story_progress
-        trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
+        allow = {
+            custom_tooltip = {
+                fail_text = cc.story_progress.requirement
+                aemusa_ms_country_has_nearest_legal_story_entry = yes
+            }
+        }
         hidden_effect = { country_event = { id = aemusa_ms.2 } }
     }
     # 在筹备页直接查看可用人物及成长进度。

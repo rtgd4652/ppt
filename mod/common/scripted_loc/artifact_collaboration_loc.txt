@@ -1,5 +1,53 @@
 # 国家作用域的只读人物资格说明；与首都工坊原资格条件一致，不修改参与旗或任务。
 defined_text = {
+    name = GetArtifactEngineeringPreparation
+    random = no
+    # 状态变化先于开工缺项显示；旧筹备窗口不把在途或已完成项目误报为可重开。
+    text = {
+        trigger = { has_country_flag = ae_eng_active }
+        localization_key = artifact_engineering.prep_active
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_ready }
+        localization_key = artifact_engineering.prep_ready
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_completed }
+        localization_key = artifact_engineering.prep_completed
+    }
+    text = {
+        trigger = { NOT = { has_technology = "tech_artifact_tarot_economy" } }
+        localization_key = artifact_engineering.prep_technology
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_cooldown }
+        localization_key = artifact_engineering.prep_cooldown
+    }
+    text = {
+        trigger = { artifact_engineering_capital_ready = no }
+        localization_key = artifact_engineering.prep_capital
+    }
+    text = {
+        trigger = { artifact_engineering_research_needed = no }
+        localization_key = artifact_engineering.prep_research
+    }
+    text = {
+        trigger = { artifact_engineering_cost_available = no }
+        localization_key = artifact_engineering.prep_resources
+    }
+    text = {
+        trigger = {
+            NOR = {
+                artifact_engineering_an_qualified = yes
+                artifact_engineering_li_qualified = yes
+            }
+        }
+        localization_key = artifact_engineering.prep_lead
+    }
+    default = artifact_engineering.prep_can_start
+}
+
+defined_text = {
     name = GetArtifactCollaborationAnStatus
     random = no
     text = {

@@ -44,6 +44,19 @@ country_event = {
     trigger = { artifact_engineering_player = yes }
     immediate = { artifact_engineering_refresh = yes }
 
+    # 开工前也能查看人员资格并进入个人通讯；不要求已有已付项目。
+    option = {
+        name = artifact_engineering.prepare_people
+        trigger = {
+            NOR = {
+                has_country_flag = ae_eng_active
+                has_country_flag = ae_eng_ready
+                has_country_flag = ae_eng_completed
+            }
+        }
+        hidden_effect = { country_event = { id = artifact_engineering.50 } }
+    }
+
     option = {
         name = artifact_engineering.start_li
         trigger = { artifact_engineering_idle = yes }
@@ -423,4 +436,39 @@ country_event = {
         }
         else = { country_event = { id = artifact_engineering.10 } }
     }
+}
+
+# 未开工筹备只读取当前公共条件和个人状态。没有refresh/支付/占用或进度效果；
+# 旧窗口遇到项目状态变化时只提示返回原流程，个人通讯复用已带跨日复核的路由。
+country_event = {
+    id = artifact_engineering.50
+    title = artifact_engineering.preparation_title
+    desc = artifact_engineering.preparation_body
+    picture = GFX_evt_aemusa_white_night_pavilion
+    is_triggered_only = yes
+    trigger = { artifact_engineering_player = yes }
+    option = {
+        name = artifact_engineering.contact_an
+        trigger = { ar_an_available = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.41 days = 1 } }
+    }
+    option = {
+        name = artifact_engineering.contact_li
+        trigger = { ar_li_available = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.42 days = 1 } }
+    }
+    option = {
+        name = artifact_engineering.contact_yanhua
+        trigger = { cc_yanhua_available = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.43 days = 1 } }
+    }
+    option = {
+        name = artifact_engineering.back_to_project
+        hidden_effect = { country_event = { id = artifact_engineering.10 } }
+    }
+    option = {
+        name = artifact_engineering.back
+        hidden_effect = { country_event = { id = aemusa_dialogue.1 } }
+    }
+    option = { name = artifact_engineering.close default_hide_option = yes }
 }

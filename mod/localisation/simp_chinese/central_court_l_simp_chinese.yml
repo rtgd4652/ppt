@@ -28,7 +28,7 @@
  cc.preparation:0 "查看从开局到危机准备的路线。"
  cc.preparation.exclusive:0 "打开专属危机现场准备。"
  cc.preparation.title:0 "中央庭危机筹备路线"
- cc.preparation.desc:0 "§H开局§!\n用中央庭人员页和成长名册安排人物职责，再查看白夜馆中当前已开放的爱缪莎主线。工程项目可从中央庭工程查看，具体启动条件见当地行星决议。\n\n§H进入专属危机前§!\n[Root.GetAemusaCrisisEntryStatus]\n沿主线完成第十章、原版危机结算与共同应对授权。准备一支作战舰队、一艘配科学家的科研船和一艘工程船，为现场工程预留资源。\n\n§H收到专属危机接报后§!\n从主线进度进入现场准备。定位旗舰可达的目标后，完成基线测量、独立复核和公共响应，建设并升级现实基线枢纽；准备页会显示当前状态。"
+ cc.preparation.desc:0 "§H开局§!\n用中央庭人员页和成长名册安排人物职责。尚未接入爱缪莎时，可通过法令「$edict_edict_summon_stellar_administrator$」招募，费用以法令报价为准；主线按钮会显示当前能否进入及未满足的条件。工程项目可从中央庭工程查看，具体启动条件见当地行星决议。\n\n§H进入专属危机前§!\n[Root.GetAemusaCrisisEntryStatus]\n沿主线完成第十章、原版危机结算与共同应对授权。准备一支作战舰队、一艘配科学家的科研船和一艘工程船，为现场工程预留资源。\n\n§H收到专属危机接报后§!\n从主线进度进入现场准备。定位旗舰可达的目标后，完成基线测量、独立复核和公共响应，建设并升级现实基线枢纽；准备页会显示当前状态。"
  cc.story_progress:0 "查看爱缪莎主线进度。"
  cc.close:0 "暂时结束通讯。"
  cc.install:0 "接入中央庭制度与元首。"
@@ -102,3 +102,4 @@
  cc.preparation.status_response:0 "请回到主线办理共同应对授权。"
  cc.preparation.status_ready:0 "条件齐备，可从此页打开专属危机现场准备。"
  cc.preparation.status_unavailable:0 "请查看当前主线进度，确认可用的故事入口。"
+ cc.story_progress.requirement:0 "需要爱缪莎在场，并有已完成开局登记、受支持且无冲突的本国主线记录；主线已完成时还须满足终章回顾条件。若只是尚未招募，请使用法令「$edict_edict_summon_stellar_administrator$」，费用以法令报价为准。召唤不会修复缺失或冲突的主线记录。"
