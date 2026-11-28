@@ -2,7 +2,7 @@
 building_artifact_post_disaster_reconstruction_workshop = {
 	can_build = yes
 	base_buildtime = 600
-	icon = "building_artifact_relic_workshop"
+	icon = "building_artifact_post_disaster_reconstruction_workshop_painted"
 	category = manufacturing
 	building_sets = { manufacturing }
 	planet_limit = 1

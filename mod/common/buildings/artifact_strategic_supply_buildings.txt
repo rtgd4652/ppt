@@ -1,7 +1,7 @@
 # BL29承接既有仓储与联运；设施不凭空生产物资，不提供额外全国加成。
 building_artifact_engineering_supply_yard = {
 	base_buildtime = 720
-	icon = "building_artifact_relic_workshop"
+	icon = "building_artifact_engineering_supply_yard_painted"
 	category = resource
 	building_sets = { resource }
 	planet_limit = 1

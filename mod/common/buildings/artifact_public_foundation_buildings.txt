@@ -3,7 +3,7 @@
 building_artifact_baseline_observation_station = {
 	can_build = yes
 	base_buildtime = 180
-	icon = "building_artifact_black_gate_observatory"
+	icon = "building_artifact_baseline_observation_station_painted"
 	category = research
 	building_sets = {
 		research
@@ -96,7 +96,7 @@ building_artifact_standard_parts_workshop = {
 building_artifact_community_service_center = {
 	can_build = yes
 	base_buildtime = 180
-	icon = "building_artifact_sanctum"
+	icon = "building_artifact_community_service_center_painted"
 	category = government
 	building_sets = {
 		government
@@ -220,7 +220,7 @@ building_artifact_basic_civic_factory = {
 building_artifact_sample_repository = {
 	can_build = yes
 	base_buildtime = 240
-	icon = "building_artifact_black_gate_observatory"
+	icon = "building_artifact_sample_repository_painted"
 	category = research
 	building_sets = {
 		research
@@ -265,7 +265,7 @@ building_artifact_sample_repository = {
 building_artifact_memory_archive_room = {
 	can_build = yes
 	base_buildtime = 240
-	icon = "building_artifact_memory_palace"
+	icon = "building_artifact_memory_archive_room_painted"
 	category = unity
 	building_sets = {
 		unity

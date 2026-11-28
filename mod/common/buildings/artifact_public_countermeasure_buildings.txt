@@ -2,7 +2,7 @@
 building_artifact_crisis_joint_defense_center = {
 	can_build = yes
 	base_buildtime = 720
-	icon = "building_artifact_sanctum"
+	icon = "building_artifact_crisis_joint_defense_center_painted"
 	category = government
 	building_sets = { government }
 	planet_limit = 1

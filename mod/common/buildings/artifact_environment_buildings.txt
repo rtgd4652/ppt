@@ -2,7 +2,7 @@
 building_artifact_environment_buffer_station = {
 	can_build = yes
 	base_buildtime = 480
-	icon = "building_artifact_sanctum"
+	icon = "building_artifact_environment_buffer_station_painted"
 	category = government
 	building_sets = { government }
 	planet_limit = 1

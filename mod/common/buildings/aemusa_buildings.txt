@@ -4,7 +4,7 @@ building_artifact_sanctum = {
 	can_build = yes
 	upgrades = { "building_artifact_coordination_center" }
 	base_buildtime = 240
-	icon = building_artifact_sanctum
+	icon = "building_artifact_sanctum_painted"
 	category = government
 
 	building_sets = {
@@ -248,7 +248,7 @@ building_artifact_fate_calculus_institute = {
 	# 新增低阶升级入口后仍允许按原E01科技直接建造。
 	can_build = yes
 	base_buildtime = 600
-	icon = building_artifact_fate_calculus_institute
+	icon = "building_artifact_fate_calculus_institute_painted"
 	category = research
 
 	building_sets = {
@@ -335,7 +335,7 @@ building_artifact_fate_calculus_institute = {
 building_artifact_destiny_research_spire = {
 	can_build = yes
 	base_buildtime = 720
-	icon = building_artifact_destiny_research_spire
+	icon = "building_artifact_destiny_research_spire_painted"
 	category = research
 	building_sets = { research }
 
@@ -369,7 +369,7 @@ building_artifact_resonance_alloy_forge = {
 	can_build = yes
 	upgrades = { "building_artifact_precision_alloy_forge" }
 	base_buildtime = 720
-	icon = building_artifact_resonance_alloy_forge
+	icon = "building_artifact_resonance_alloy_forge_painted"
 	category = manufacturing
 	building_sets = { manufacturing }
 
@@ -534,7 +534,7 @@ building_artifact_rare_resonance_refinery = {
 	can_build = yes
 	upgrades = { "building_artifact_directed_resonance_refinery" }
 	base_buildtime = 720
-	icon = building_artifact_rare_resonance_refinery
+	icon = "building_artifact_rare_resonance_refinery_painted"
 	category = resource
 	building_sets = { resource }
 
@@ -567,7 +567,7 @@ building_artifact_memory_palace = {
 	# 加入档案室升级路径后，仍保留原科技下的直接建造资格。
 	can_build = yes
 	base_buildtime = 600
-	icon = building_artifact_memory_palace
+	icon = "building_artifact_memory_palace_painted"
 	category = unity
 	building_sets = { unity }
 
@@ -599,7 +599,7 @@ building_artifact_covenant_chamber = {
 	can_build = yes
 	upgrades = { "building_artifact_cogovernance_assembly" }
 	base_buildtime = 720
-	icon = building_artifact_covenant_chamber
+	icon = "building_artifact_covenant_chamber_painted"
 	category = government
 	building_sets = { government unity }
 
@@ -631,7 +631,7 @@ building_artifact_covenant_chamber = {
 # 旧日神器档案馆：神器使后期文物资源建筑。
 building_artifact_relic_archive = {
 	base_buildtime = 720
-	icon = "building_artifact_relic_archive"
+	icon = "building_artifact_relic_archive_painted"
 	category = research
 	building_sets = { research unity }
 

@@ -2,7 +2,7 @@
 building_artifact_controlled_boundary_lab = {
 	can_build = no
 	base_buildtime = 600
-	icon = "building_artifact_black_gate_observatory"
+	icon = "building_artifact_controlled_boundary_lab_painted"
 	category = research
 	building_sets = { research }
 	planet_limit = 1
@@ -20,7 +20,7 @@ building_artifact_controlled_boundary_lab = {
 building_artifact_rule_anchor_test_site = {
 	can_build = yes
 	base_buildtime = 600
-	icon = "building_artifact_sanctum"
+	icon = "building_artifact_rule_anchor_test_site_painted"
 	category = research
 	building_sets = { research }
 	planet_limit = 1

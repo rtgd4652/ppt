@@ -1,6 +1,6 @@
 # R2c轨道观测接口：只作用于本座正常星港，不替换舰载传感器或创建轨道巨构。
 artifact_orbital_observation_link = {
-	icon = "GFX_spaceport_module_navigators_guild"
+	icon = "GFX_artifact_orbital_observation_link_painted"
 	construction_days = 360
 	category = sm_utility_cat
 	starbase_type = starbase

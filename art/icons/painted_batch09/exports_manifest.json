@@ -1,0 +1,962 @@
+{
+  "batch": "painted_batch09",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "building_artifact_sanctum",
+      "title": "中央庭指挥中心",
+      "target_gfx": "GFX_building_artifact_sanctum_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_sanctum_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_sanctum_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_sanctum_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_sanctum"
+      ]
+    },
+    {
+      "key": "building_artifact_fate_calculus_institute",
+      "title": "命运经济演算院",
+      "target_gfx": "GFX_building_artifact_fate_calculus_institute_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_fate_calculus_institute",
+      "source": "art/icons/painted_batch09/sources/building_artifact_fate_calculus_institute_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_fate_calculus_institute_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_fate_calculus_institute_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_fate_calculus_institute"
+      ]
+    },
+    {
+      "key": "building_artifact_destiny_research_spire",
+      "title": "命运研究尖塔",
+      "target_gfx": "GFX_building_artifact_destiny_research_spire_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_destiny_research_spire",
+      "source": "art/icons/painted_batch09/sources/building_artifact_destiny_research_spire_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_destiny_research_spire_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_destiny_research_spire_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_destiny_research_spire"
+      ]
+    },
+    {
+      "key": "building_artifact_resonance_alloy_forge",
+      "title": "共鸣合金圣炉",
+      "target_gfx": "GFX_building_artifact_resonance_alloy_forge_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_resonance_alloy_forge",
+      "source": "art/icons/painted_batch09/sources/building_artifact_resonance_alloy_forge_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_resonance_alloy_forge_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_resonance_alloy_forge_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_resonance_alloy_forge"
+      ]
+    },
+    {
+      "key": "building_artifact_rare_resonance_refinery",
+      "title": "稀有共鸣精炼所",
+      "target_gfx": "GFX_building_artifact_rare_resonance_refinery_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_rare_resonance_refinery",
+      "source": "art/icons/painted_batch09/sources/building_artifact_rare_resonance_refinery_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_rare_resonance_refinery_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_rare_resonance_refinery_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_rare_resonance_refinery"
+      ]
+    },
+    {
+      "key": "building_artifact_memory_palace",
+      "title": "中央庭记忆宫",
+      "target_gfx": "GFX_building_artifact_memory_palace_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_memory_palace",
+      "source": "art/icons/painted_batch09/sources/building_artifact_memory_palace_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_memory_palace_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_memory_palace_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_memory_palace"
+      ]
+    },
+    {
+      "key": "building_artifact_covenant_chamber",
+      "title": "星海契约议事厅",
+      "target_gfx": "GFX_building_artifact_covenant_chamber_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_covenant_chamber",
+      "source": "art/icons/painted_batch09/sources/building_artifact_covenant_chamber_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_covenant_chamber_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_covenant_chamber_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_covenant_chamber"
+      ]
+    },
+    {
+      "key": "building_artifact_relic_archive",
+      "title": "旧日神器档案馆",
+      "target_gfx": "GFX_building_artifact_relic_archive_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_relic_archive",
+      "source": "art/icons/painted_batch09/sources/building_artifact_relic_archive_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_relic_archive_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_relic_archive_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_relic_archive"
+      ]
+    },
+    {
+      "key": "building_artifact_controlled_boundary_lab",
+      "title": "受控边界实验室",
+      "target_gfx": "GFX_building_artifact_controlled_boundary_lab_painted",
+      "definition": "mod/common/buildings/artifact_boundary_engineering_buildings.txt",
+      "previous_icon": "building_artifact_black_gate_observatory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_controlled_boundary_lab_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_controlled_boundary_lab_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_controlled_boundary_lab_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_controlled_boundary_lab"
+      ]
+    },
+    {
+      "key": "building_artifact_rule_anchor_test_site",
+      "title": "规则锚定试验场",
+      "target_gfx": "GFX_building_artifact_rule_anchor_test_site_painted",
+      "definition": "mod/common/buildings/artifact_boundary_engineering_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_rule_anchor_test_site_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_rule_anchor_test_site_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_rule_anchor_test_site_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_rule_anchor_test_site"
+      ]
+    },
+    {
+      "key": "building_artifact_city_calculation_room",
+      "title": "城市经济演算室",
+      "target_gfx": "GFX_building_artifact_city_calculation_room_painted",
+      "definition": "mod/common/buildings/artifact_city_planning_buildings.txt",
+      "previous_icon": "building_artifact_fate_calculus_institute",
+      "source": "art/icons/painted_batch09/sources/building_artifact_city_calculation_room_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_city_calculation_room_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_city_calculation_room_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_city_calculation_room"
+      ]
+    },
+    {
+      "key": "building_artifact_post_disaster_reconstruction_workshop",
+      "title": "灾后重建工场",
+      "target_gfx": "GFX_building_artifact_post_disaster_reconstruction_workshop_painted",
+      "definition": "mod/common/buildings/artifact_civil_reconstruction_buildings.txt",
+      "previous_icon": "building_artifact_relic_workshop",
+      "source": "art/icons/painted_batch09/sources/building_artifact_post_disaster_reconstruction_workshop_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_post_disaster_reconstruction_workshop_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_post_disaster_reconstruction_workshop_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_post_disaster_reconstruction_workshop"
+      ]
+    },
+    {
+      "key": "building_artifact_precision_alloy_forge",
+      "title": "共鸣精密合金炉",
+      "target_gfx": "GFX_building_artifact_precision_alloy_forge_painted",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "previous_icon": "building_artifact_resonance_alloy_forge",
+      "source": "art/icons/painted_batch09/sources/building_artifact_precision_alloy_forge_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_precision_alloy_forge_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_precision_alloy_forge_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_precision_alloy_forge"
+      ]
+    },
+    {
+      "key": "building_artifact_directed_resonance_refinery",
+      "title": "定向共鸣精炼中心",
+      "target_gfx": "GFX_building_artifact_directed_resonance_refinery_painted",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "previous_icon": "building_artifact_rare_resonance_refinery",
+      "source": "art/icons/painted_batch09/sources/building_artifact_directed_resonance_refinery_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_directed_resonance_refinery_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_directed_resonance_refinery_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_directed_resonance_refinery"
+      ]
+    },
+    {
+      "key": "building_artifact_coordination_center",
+      "title": "中央庭统筹中心",
+      "target_gfx": "GFX_building_artifact_coordination_center_painted",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_coordination_center_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_coordination_center_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_coordination_center_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_coordination_center"
+      ]
+    },
+    {
+      "key": "building_artifact_cogovernance_assembly",
+      "title": "文明共治议事院",
+      "target_gfx": "GFX_building_artifact_cogovernance_assembly_painted",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "previous_icon": "building_artifact_covenant_chamber",
+      "source": "art/icons/painted_batch09/sources/building_artifact_cogovernance_assembly_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_cogovernance_assembly_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_cogovernance_assembly_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_cogovernance_assembly"
+      ]
+    },
+    {
+      "key": "building_artifact_distribution_depot",
+      "title": "分布式配给仓",
+      "target_gfx": "GFX_building_artifact_distribution_depot_painted",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "previous_icon": "building_artifact_civic_goods_manufactory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_distribution_depot_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_distribution_depot_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_distribution_depot_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_distribution_depot"
+      ]
+    },
+    {
+      "key": "building_artifact_intercolony_terminal",
+      "title": "联运换装站",
+      "target_gfx": "GFX_building_artifact_intercolony_terminal_painted",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "previous_icon": "building_artifact_covenant_chamber",
+      "source": "art/icons/painted_batch09/sources/building_artifact_intercolony_terminal_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_intercolony_terminal_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_intercolony_terminal_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_intercolony_terminal"
+      ]
+    },
+    {
+      "key": "building_artifact_redundant_rule_anchor_station",
+      "title": "冗余规则锚定站",
+      "target_gfx": "GFX_building_artifact_redundant_rule_anchor_station_painted",
+      "definition": "mod/common/buildings/artifact_engineering_redundancy_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_redundant_rule_anchor_station_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_redundant_rule_anchor_station_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_redundant_rule_anchor_station_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_redundant_rule_anchor_station"
+      ]
+    },
+    {
+      "key": "building_artifact_environment_buffer_station",
+      "title": "环境缓冲站",
+      "target_gfx": "GFX_building_artifact_environment_buffer_station_painted",
+      "definition": "mod/common/buildings/artifact_environment_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_environment_buffer_station_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_environment_buffer_station_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_environment_buffer_station_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_environment_buffer_station"
+      ]
+    },
+    {
+      "key": "building_artifact_byproduct_recycling_plant",
+      "title": "循环回收处理厂",
+      "target_gfx": "GFX_building_artifact_byproduct_recycling_plant_painted",
+      "definition": "mod/common/buildings/artifact_midgame_resource_buildings.txt",
+      "previous_icon": "building_artifact_relic_workshop",
+      "source": "art/icons/painted_batch09/sources/building_artifact_byproduct_recycling_plant_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_byproduct_recycling_plant_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_byproduct_recycling_plant_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_byproduct_recycling_plant"
+      ]
+    },
+    {
+      "key": "building_artifact_long_baseline_array",
+      "title": "长基线传感阵列",
+      "target_gfx": "GFX_building_artifact_long_baseline_array_painted",
+      "definition": "mod/common/buildings/artifact_midgame_sensing_buildings.txt",
+      "previous_icon": "building_artifact_black_gate_observatory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_long_baseline_array_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_long_baseline_array_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_long_baseline_array_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_long_baseline_array"
+      ]
+    },
+    {
+      "key": "building_artifact_phase_warning_array",
+      "title": "相位预警阵列",
+      "target_gfx": "GFX_building_artifact_phase_warning_array_painted",
+      "definition": "mod/common/buildings/artifact_midgame_sensing_buildings.txt",
+      "previous_icon": "building_artifact_black_gate_observatory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_phase_warning_array_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_phase_warning_array_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_phase_warning_array_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_phase_warning_array"
+      ]
+    },
+    {
+      "key": "building_artifact_high_dimensional_review_station",
+      "title": "高维观测复核站",
+      "target_gfx": "GFX_building_artifact_high_dimensional_review_station_painted",
+      "definition": "mod/common/buildings/artifact_observation_review_buildings.txt",
+      "previous_icon": "building_artifact_black_gate_observatory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_high_dimensional_review_station_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_high_dimensional_review_station_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_high_dimensional_review_station_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_high_dimensional_review_station"
+      ]
+    },
+    {
+      "key": "building_artifact_civilization_heritage_archive",
+      "title": "文明传承档案馆",
+      "target_gfx": "GFX_building_artifact_civilization_heritage_archive_painted",
+      "definition": "mod/common/buildings/artifact_postcrisis_archive_buildings.txt",
+      "previous_icon": "building_artifact_relic_archive",
+      "source": "art/icons/painted_batch09/sources/building_artifact_civilization_heritage_archive_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_civilization_heritage_archive_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_civilization_heritage_archive_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_civilization_heritage_archive"
+      ]
+    },
+    {
+      "key": "building_artifact_crisis_joint_defense_center",
+      "title": "危机联合防务中心",
+      "target_gfx": "GFX_building_artifact_crisis_joint_defense_center_painted",
+      "definition": "mod/common/buildings/artifact_public_countermeasure_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_crisis_joint_defense_center_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_crisis_joint_defense_center_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_crisis_joint_defense_center_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_crisis_joint_defense_center"
+      ]
+    },
+    {
+      "key": "building_artifact_baseline_observation_station",
+      "title": "基准观测站",
+      "target_gfx": "GFX_building_artifact_baseline_observation_station_painted",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "previous_icon": "building_artifact_black_gate_observatory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_baseline_observation_station_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_baseline_observation_station_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_baseline_observation_station_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_baseline_observation_station"
+      ]
+    },
+    {
+      "key": "building_artifact_community_service_center",
+      "title": "社区公共服务中心",
+      "target_gfx": "GFX_building_artifact_community_service_center_painted",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "previous_icon": "building_artifact_sanctum",
+      "source": "art/icons/painted_batch09/sources/building_artifact_community_service_center_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_community_service_center_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_community_service_center_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_community_service_center"
+      ]
+    },
+    {
+      "key": "building_artifact_sample_repository",
+      "title": "异常样本保管库",
+      "target_gfx": "GFX_building_artifact_sample_repository_painted",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "previous_icon": "building_artifact_black_gate_observatory",
+      "source": "art/icons/painted_batch09/sources/building_artifact_sample_repository_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_sample_repository_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_sample_repository_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_sample_repository"
+      ]
+    },
+    {
+      "key": "building_artifact_memory_archive_room",
+      "title": "记忆档案室",
+      "target_gfx": "GFX_building_artifact_memory_archive_room_painted",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "previous_icon": "building_artifact_memory_palace",
+      "source": "art/icons/painted_batch09/sources/building_artifact_memory_archive_room_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_memory_archive_room_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_memory_archive_room_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_memory_archive_room"
+      ]
+    },
+    {
+      "key": "building_artifact_public_research_campus",
+      "title": "公共研究园区",
+      "target_gfx": "GFX_building_artifact_public_research_campus_painted",
+      "definition": "mod/common/buildings/artifact_public_research_buildings.txt",
+      "previous_icon": "building_artifact_destiny_research_spire",
+      "source": "art/icons/painted_batch09/sources/building_artifact_public_research_campus_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_public_research_campus_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_public_research_campus_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_public_research_campus"
+      ]
+    },
+    {
+      "key": "building_artifact_large_engineering_yard",
+      "title": "大型工程营建场",
+      "target_gfx": "GFX_building_artifact_large_engineering_yard_painted",
+      "definition": "mod/common/buildings/artifact_segmented_engineering_buildings.txt",
+      "previous_icon": "building_artifact_relic_workshop",
+      "source": "art/icons/painted_batch09/sources/building_artifact_large_engineering_yard_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_large_engineering_yard_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_large_engineering_yard_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_large_engineering_yard"
+      ]
+    },
+    {
+      "key": "building_artifact_engineering_supply_yard",
+      "title": "工程物资集成场",
+      "target_gfx": "GFX_building_artifact_engineering_supply_yard_painted",
+      "definition": "mod/common/buildings/artifact_strategic_supply_buildings.txt",
+      "previous_icon": "building_artifact_relic_workshop",
+      "source": "art/icons/painted_batch09/sources/building_artifact_engineering_supply_yard_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_engineering_supply_yard_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_engineering_supply_yard_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_engineering_supply_yard"
+      ]
+    },
+    {
+      "key": "artifact_orbital_observation_link",
+      "title": "轨道观测接口",
+      "target_gfx": "GFX_artifact_orbital_observation_link_painted",
+      "definition": "mod/common/starbase_buildings/artifact_orbital_observation_buildings.txt",
+      "previous_icon": "GFX_spaceport_module_navigators_guild",
+      "source": "art/icons/painted_batch09/sources/artifact_orbital_observation_link_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch09/exports/artifact_orbital_observation_link_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/artifact_orbital_observation_link_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "artifact_orbital_observation_link"
+      ]
+    }
+  ]
+}

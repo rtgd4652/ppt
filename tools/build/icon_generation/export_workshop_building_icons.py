@@ -13,6 +13,7 @@ BATCHES = {
     'painted_batch06': ('artifact_phase_power_building_icons.gfx', ('v1',)),
     'painted_batch07': ('artifact_trade_building_icons.gfx', ('v1',)),
     'painted_batch08': ('artifact_mineral_building_icons.gfx', ('v1',)),
+    'painted_batch09': ('artifact_remaining_building_icons.gfx', ('v1',)),
 }
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk
@@ -49,7 +50,7 @@ def main():
     gfx = ROOT / 'mod/interface' / registration
     if args.pillow_dir:
         sys.path.insert(0, str(args.pillow_dir.resolve()))
-    from PIL import Image
+    from PIL import Image, ImageOps
 
     suffix = '' if revision == 'v1' else f'_{revision}'
     generation = json.loads((batch / f'generation{suffix}.json').read_text(encoding='utf-8'))
@@ -60,16 +61,18 @@ def main():
     for record in generation['assets']:
         key, icon = record['key'], record['target_icon']
         definition = ROOT / record['definition']
-        original = definition.read_text(encoding='utf-8')
+        original = edits.get(definition)
+        if original is None:
+            original = definition.read_text(encoding='utf-8')
         definitions = {e.key: e.value for e in parse(original)}
         assert scalar(definitions[key], 'icon') in {record['legacy_icon'], icon}, key
         source = batch / record['source']
         with Image.open(source) as source_image:
-            assert source_image.mode == 'RGBA' and source_image.width == source_image.height
-            assert source_image.getchannel('A').getextrema() == (0, 255)
+            assert source_image.mode == 'RGBA'
+            assert source_image.getchannel('A').getextrema()[0] == 0
             source_size = list(source_image.size)
             # 保留母版完整构图与透明度，仅缩放和格式转换。
-            small = source_image.resize((128, 128), Image.Resampling.LANCZOS)
+            small = ImageOps.pad(source_image, (128, 128), Image.Resampling.LANCZOS, (0, 0, 0, 0))
         png_bytes, dds_bytes = BytesIO(), BytesIO()
         small.save(png_bytes, format='PNG')
         small.save(dds_bytes, format='DDS')
@@ -92,9 +95,10 @@ def main():
                 icon if object_key == key else scalar(definitions[object_key], 'icon'))
         edits[definition] = current
         texture = dds.relative_to(ROOT / 'mod').as_posix()
-        sprites.extend(('\tspriteType = {', f'\t\tname = "GFX_{icon}"',
+        sprite_name = icon if icon.startswith('GFX_') else 'GFX_' + icon
+        sprites.extend(('\tspriteType = {', f'\t\tname = "{sprite_name}"',
                         f'\t\ttexturefile = "{texture}"', '\t\talwaystransparent = yes', '\t}'))
-        results.append(dict(key=key, title=record['title'], target_gfx='GFX_' + icon,
+        results.append(dict(key=key, title=record['title'], target_gfx=sprite_name,
             definition=record['definition'], previous_icon=record['legacy_icon'],
             source=source.relative_to(ROOT).as_posix(), source_size=source_size,
             source_png=png.relative_to(ROOT).as_posix(), target=dds.relative_to(ROOT).as_posix(),
@@ -134,11 +138,11 @@ def main():
             path.write_text(content, encoding='utf-8')
 
     # 从实际接线反查唯一消费者，旧回收／重建工坊继续使用原图。
-    for result in results:
+    for record, result in zip(generation['assets'], results, strict=True):
         consumers = []
-        for path in (ROOT / 'mod/common/buildings').glob('*.txt'):
+        for path in (ROOT / result['definition']).parent.glob('*.txt'):
             for definition in parse(path.read_text(encoding='utf-8-sig')):
-                if isinstance(definition.value, list) and scalar(definition.value, 'icon') == result['target_gfx'][4:]:
+                if isinstance(definition.value, list) and scalar(definition.value, 'icon') == record['target_icon']:
                     consumers.append(definition.key)
         assert consumers == [result['key']], consumers
         result['consumers'] = consumers

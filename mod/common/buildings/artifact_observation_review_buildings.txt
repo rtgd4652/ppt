@@ -3,7 +3,7 @@
 building_artifact_high_dimensional_review_station = {
 	can_build = no
 	base_buildtime = 600
-	icon = "building_artifact_black_gate_observatory"
+	icon = "building_artifact_high_dimensional_review_station_painted"
 	category = research
 	building_sets = { research }
 	planet_limit = 1

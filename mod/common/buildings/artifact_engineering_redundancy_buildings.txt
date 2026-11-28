@@ -2,7 +2,7 @@
 building_artifact_redundant_rule_anchor_station = {
 	can_build = no
 	base_buildtime = 720
-	icon = "building_artifact_sanctum"
+	icon = "building_artifact_redundant_rule_anchor_station_painted"
 	category = research
 	building_sets = { research }
 	planet_limit = 1

@@ -2,7 +2,7 @@
 building_artifact_city_calculation_room = {
 	can_build = yes
 	base_buildtime = 360
-	icon = "building_artifact_fate_calculus_institute"
+	icon = "building_artifact_city_calculation_room_painted"
 	category = research
 	building_sets = { research }
 	planet_limit = 1

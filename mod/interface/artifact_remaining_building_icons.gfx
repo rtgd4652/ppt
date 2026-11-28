@@ -1,0 +1,173 @@
+# 公共工坊两级独立图标。母版与开发用纹理保存在本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_building_artifact_sanctum_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_sanctum_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_fate_calculus_institute_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_fate_calculus_institute_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_destiny_research_spire_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_destiny_research_spire_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_resonance_alloy_forge_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_resonance_alloy_forge_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_rare_resonance_refinery_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_rare_resonance_refinery_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_memory_palace_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_memory_palace_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_covenant_chamber_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_covenant_chamber_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_relic_archive_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_relic_archive_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_controlled_boundary_lab_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_controlled_boundary_lab_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_rule_anchor_test_site_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_rule_anchor_test_site_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_city_calculation_room_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_city_calculation_room_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_post_disaster_reconstruction_workshop_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_post_disaster_reconstruction_workshop_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_precision_alloy_forge_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_precision_alloy_forge_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_directed_resonance_refinery_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_directed_resonance_refinery_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_coordination_center_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_coordination_center_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_cogovernance_assembly_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_cogovernance_assembly_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_distribution_depot_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_distribution_depot_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_intercolony_terminal_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_intercolony_terminal_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_redundant_rule_anchor_station_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_redundant_rule_anchor_station_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_environment_buffer_station_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_environment_buffer_station_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_byproduct_recycling_plant_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_byproduct_recycling_plant_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_long_baseline_array_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_long_baseline_array_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_phase_warning_array_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_phase_warning_array_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_high_dimensional_review_station_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_high_dimensional_review_station_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_civilization_heritage_archive_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_civilization_heritage_archive_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_crisis_joint_defense_center_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_crisis_joint_defense_center_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_baseline_observation_station_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_baseline_observation_station_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_community_service_center_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_community_service_center_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_sample_repository_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_sample_repository_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_memory_archive_room_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_memory_archive_room_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_public_research_campus_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_public_research_campus_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_large_engineering_yard_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_large_engineering_yard_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_engineering_supply_yard_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_engineering_supply_yard_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_artifact_orbital_observation_link_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/artifact_orbital_observation_link_v1.dds"
+		alwaystransparent = yes
+	}
+}

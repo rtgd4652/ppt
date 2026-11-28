@@ -1,0 +1,347 @@
+{
+  "batch": "painted_batch09",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "building_artifact_sanctum",
+      "title": "中央庭指挥中心",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_sanctum_painted",
+      "source": "sources/building_artifact_sanctum_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict angular administrative headquarters with stepped civic piazza and radial coordination console.",
+      "tool_output": "exec-a5086c13-7106-4090-8a67-1952d8f9296e.png"
+    },
+    {
+      "key": "building_artifact_fate_calculus_institute",
+      "title": "命运经济演算院",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_fate_calculus_institute",
+      "target_icon": "building_artifact_fate_calculus_institute_painted",
+      "source": "sources/building_artifact_fate_calculus_institute_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict broad computational institute with a luminous horizontal city grid and stacked economic modeling blocks.",
+      "tool_output": "exec-bdbf2a32-5e6e-403f-b0e3-d5221cbc49ef.png"
+    },
+    {
+      "key": "building_artifact_destiny_research_spire",
+      "title": "命运研究尖塔",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_destiny_research_spire",
+      "target_icon": "building_artifact_destiny_research_spire_painted",
+      "source": "sources/building_artifact_destiny_research_spire_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict needlelike research tower with stacked isolated laboratory decks and sample lifts.",
+      "tool_output": "exec-c02057d5-398e-4071-a726-d8fc3a1d0336.png"
+    },
+    {
+      "key": "building_artifact_resonance_alloy_forge",
+      "title": "共鸣合金圣炉",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_resonance_alloy_forge",
+      "target_icon": "building_artifact_resonance_alloy_forge_painted",
+      "source": "sources/building_artifact_resonance_alloy_forge_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict low enclosed furnace paired with open channel pouring amber molten metal into ingot molds.",
+      "tool_output": "exec-c3573be4-a07a-4d7c-b5ba-cafe45990aed.png"
+    },
+    {
+      "key": "building_artifact_rare_resonance_refinery",
+      "title": "稀有共鸣精炼所",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_rare_resonance_refinery",
+      "target_icon": "building_artifact_rare_resonance_refinery_painted",
+      "source": "sources/building_artifact_rare_resonance_refinery_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict three parallel chemically isolated processing chambers with different colored narrow pipes.",
+      "tool_output": "exec-9f508394-f74e-428a-bb1a-248ad02d40af.png"
+    },
+    {
+      "key": "building_artifact_memory_palace",
+      "title": "中央庭记忆宫",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_memory_palace",
+      "target_icon": "building_artifact_memory_palace_painted",
+      "source": "sources/building_artifact_memory_palace_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict long civic memory palace with terraced reading galleries and luminous archive stacks.",
+      "tool_output": "exec-38a000a3-5d36-42ce-b41e-4c472acaf252.png"
+    },
+    {
+      "key": "building_artifact_covenant_chamber",
+      "title": "星海契约议事厅",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_covenant_chamber",
+      "target_icon": "building_artifact_covenant_chamber_painted",
+      "source": "sources/building_artifact_covenant_chamber_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict low polygonal council hall surrounding an open round meeting floor.",
+      "tool_output": "exec-88e17070-15ac-4bfa-ade7-4e7963913e0d.png"
+    },
+    {
+      "key": "building_artifact_relic_archive",
+      "title": "旧日神器档案馆",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_relic_archive",
+      "target_icon": "building_artifact_relic_archive_painted",
+      "source": "sources/building_artifact_relic_archive_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict recessed archaeological repository with armored vault door and artifact cases.",
+      "tool_output": "exec-723dc003-3b7f-49de-9eaa-c69c6f1a3b5b.png"
+    },
+    {
+      "key": "building_artifact_controlled_boundary_lab",
+      "title": "受控边界实验室",
+      "definition": "mod/common/buildings/artifact_boundary_engineering_buildings.txt",
+      "legacy_icon": "building_artifact_black_gate_observatory",
+      "target_icon": "building_artifact_controlled_boundary_lab_painted",
+      "source": "sources/building_artifact_controlled_boundary_lab_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict angular sealed experimental chamber with an inner cyan field and isolated instrumentation windows.",
+      "tool_output": "exec-b9381df1-5a6c-432f-babc-b219b056e8b5.png"
+    },
+    {
+      "key": "building_artifact_rule_anchor_test_site",
+      "title": "规则锚定试验场",
+      "definition": "mod/common/buildings/artifact_boundary_engineering_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_rule_anchor_test_site_painted",
+      "source": "sources/building_artifact_rule_anchor_test_site_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict open experimental pad with three stubby anchoring pylons around a small anchored field.",
+      "tool_output": "exec-e6144933-56c9-4008-8682-fc43c93a8178.png"
+    },
+    {
+      "key": "building_artifact_city_calculation_room",
+      "title": "城市经济演算室",
+      "definition": "mod/common/buildings/artifact_city_planning_buildings.txt",
+      "legacy_icon": "building_artifact_fate_calculus_institute",
+      "target_icon": "building_artifact_city_calculation_room_painted",
+      "source": "sources/building_artifact_city_calculation_room_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict compact urban planning lab with a prominent raised street-grid model.",
+      "tool_output": "exec-369a602d-a682-45ea-82cc-0b5712e57207.png"
+    },
+    {
+      "key": "building_artifact_post_disaster_reconstruction_workshop",
+      "title": "灾后重建工场",
+      "definition": "mod/common/buildings/artifact_civil_reconstruction_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_post_disaster_reconstruction_workshop_painted",
+      "source": "sources/building_artifact_post_disaster_reconstruction_workshop_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict reconstruction workshop with articulated builder gantry assembling a fractured wall section.",
+      "tool_output": "exec-02afbda9-e9a4-4cb6-8b52-e936fe127379.png"
+    },
+    {
+      "key": "building_artifact_precision_alloy_forge",
+      "title": "共鸣精密合金炉",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "legacy_icon": "building_artifact_resonance_alloy_forge",
+      "target_icon": "building_artifact_precision_alloy_forge_painted",
+      "source": "sources/building_artifact_precision_alloy_forge_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict high precision alloy works with two automated molding lines ejecting precision metal ingots.",
+      "tool_output": "exec-e3da3624-2a2b-425a-9e06-6aeaba305be2.png"
+    },
+    {
+      "key": "building_artifact_directed_resonance_refinery",
+      "title": "定向共鸣精炼中心",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "legacy_icon": "building_artifact_rare_resonance_refinery",
+      "target_icon": "building_artifact_directed_resonance_refinery_painted",
+      "source": "sources/building_artifact_directed_resonance_refinery_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict large directional refinery with a selector manifold feeding one prominent precision processing chamber.",
+      "tool_output": "exec-006e1fba-caaa-4df9-8d9b-dc476acfe165.png"
+    },
+    {
+      "key": "building_artifact_coordination_center",
+      "title": "中央庭统筹中心",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_coordination_center_painted",
+      "source": "sources/building_artifact_coordination_center_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict tiered civic coordination hub linking three branch stations with illuminated causeway traces.",
+      "tool_output": "exec-f6ceccb3-cb79-4eb5-950e-d9f105d9dd01.png"
+    },
+    {
+      "key": "building_artifact_cogovernance_assembly",
+      "title": "文明共治议事院",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "legacy_icon": "building_artifact_covenant_chamber",
+      "target_icon": "building_artifact_cogovernance_assembly_painted",
+      "source": "sources/building_artifact_cogovernance_assembly_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict broad civic assembly complex with two staggered wings surrounding a semicircle of delegate stations.",
+      "tool_output": "exec-a636ffc2-44f8-417c-926b-b1aa59b26e18.png"
+    },
+    {
+      "key": "building_artifact_distribution_depot",
+      "title": "分布式配给仓",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "legacy_icon": "building_artifact_civic_goods_manufactory",
+      "target_icon": "building_artifact_distribution_depot_painted",
+      "source": "sources/building_artifact_distribution_depot_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict low distributed supply warehouse with three orderly bays and sealed resource containers.",
+      "tool_output": "exec-a3b1289c-ec2e-4d61-aad2-744a0aa00e55.png"
+    },
+    {
+      "key": "building_artifact_intercolony_terminal",
+      "title": "联运换装站",
+      "definition": "mod/common/buildings/artifact_civil_supply_buildings.txt",
+      "legacy_icon": "building_artifact_covenant_chamber",
+      "target_icon": "building_artifact_intercolony_terminal_painted",
+      "source": "sources/building_artifact_intercolony_terminal_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict wide intercolony transfer terminal with parallel maglev lanes and a crossover transfer gantry.",
+      "tool_output": "exec-6d06a338-54a6-4602-a4b6-de77a8890d8c.png"
+    },
+    {
+      "key": "building_artifact_redundant_rule_anchor_station",
+      "title": "冗余规则锚定站",
+      "definition": "mod/common/buildings/artifact_engineering_redundancy_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_redundant_rule_anchor_station_painted",
+      "source": "sources/building_artifact_redundant_rule_anchor_station_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict two offset armored anchor pylons and a visible independent backup feed linked to a field platform.",
+      "tool_output": "exec-29b4e024-751f-4153-92e2-ee4d26086bab.png"
+    },
+    {
+      "key": "building_artifact_environment_buffer_station",
+      "title": "环境缓冲站",
+      "definition": "mod/common/buildings/artifact_environment_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_environment_buffer_station_painted",
+      "source": "sources/building_artifact_environment_buffer_station_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict large windbreak shell protecting a small enclosed habitat zone from a faint exterior dust stream.",
+      "tool_output": "exec-e93d3fca-54d3-4910-b929-fad80cbc4204.png"
+    },
+    {
+      "key": "building_artifact_byproduct_recycling_plant",
+      "title": "循环回收处理厂",
+      "definition": "mod/common/buildings/artifact_midgame_resource_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_byproduct_recycling_plant_painted",
+      "source": "sources/building_artifact_byproduct_recycling_plant_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict closed loop recycling plant with circular material conveyor and separate recovery chutes.",
+      "tool_output": "exec-f80008af-7909-456a-81d3-a7bdf14fb947.png"
+    },
+    {
+      "key": "building_artifact_long_baseline_array",
+      "title": "长基线传感阵列",
+      "definition": "mod/common/buildings/artifact_midgame_sensing_buildings.txt",
+      "legacy_icon": "building_artifact_black_gate_observatory",
+      "target_icon": "building_artifact_long_baseline_array_painted",
+      "source": "sources/building_artifact_long_baseline_array_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict distributed long baseline sensor array with three dish antennas connected by a single long support beam.",
+      "tool_output": "exec-1120d890-b7f7-4be2-9ccb-9b5d53c80b96.png"
+    },
+    {
+      "key": "building_artifact_phase_warning_array",
+      "title": "相位预警阵列",
+      "definition": "mod/common/buildings/artifact_midgame_sensing_buildings.txt",
+      "legacy_icon": "building_artifact_black_gate_observatory",
+      "target_icon": "building_artifact_phase_warning_array_painted",
+      "source": "sources/building_artifact_phase_warning_array_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict phase warning installation with two forked antennae and a prominent amber segmented warning indicator.",
+      "tool_output": "exec-fc5ed4a7-3aee-4063-9cbb-e8e78d29d2cd.png"
+    },
+    {
+      "key": "building_artifact_high_dimensional_review_station",
+      "title": "高维观测复核站",
+      "definition": "mod/common/buildings/artifact_observation_review_buildings.txt",
+      "legacy_icon": "building_artifact_black_gate_observatory",
+      "target_icon": "building_artifact_high_dimensional_review_station_painted",
+      "source": "sources/building_artifact_high_dimensional_review_station_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict high dimensional review station with layered optical interferometer and offset sensor planes.",
+      "tool_output": "exec-7788deb7-8333-4a5c-8ab0-e7753e275634.png"
+    },
+    {
+      "key": "building_artifact_civilization_heritage_archive",
+      "title": "文明传承档案馆",
+      "definition": "mod/common/buildings/artifact_postcrisis_archive_buildings.txt",
+      "legacy_icon": "building_artifact_relic_archive",
+      "target_icon": "building_artifact_civilization_heritage_archive_painted",
+      "source": "sources/building_artifact_civilization_heritage_archive_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict public heritage archive with prominent central vault and bright stepped public record galleries.",
+      "tool_output": "exec-ae677490-16e5-4eef-9d1f-d96fd7b534aa.png"
+    },
+    {
+      "key": "building_artifact_crisis_joint_defense_center",
+      "title": "危机联合防务中心",
+      "definition": "mod/common/buildings/artifact_public_countermeasure_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_crisis_joint_defense_center_painted",
+      "source": "sources/building_artifact_crisis_joint_defense_center_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict civic crisis defense command center with a shield canopy over coordinated readiness consoles.",
+      "tool_output": "exec-73f9459b-17e7-4764-a0be-4f1d84c94aeb.png"
+    },
+    {
+      "key": "building_artifact_baseline_observation_station",
+      "title": "基准观测站",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "legacy_icon": "building_artifact_black_gate_observatory",
+      "target_icon": "building_artifact_baseline_observation_station_painted",
+      "source": "sources/building_artifact_baseline_observation_station_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict simple baseline observation station with a single tripod telescope looking upward.",
+      "tool_output": "exec-051a2b06-0985-4df1-b50c-8102a9bfa390.png"
+    },
+    {
+      "key": "building_artifact_community_service_center",
+      "title": "社区公共服务中心",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "legacy_icon": "building_artifact_sanctum",
+      "target_icon": "building_artifact_community_service_center_painted",
+      "source": "sources/building_artifact_community_service_center_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict community public service center with an open civic forecourt and three connected service pods.",
+      "tool_output": "exec-2c7fff7b-e35d-4be3-a950-66ec74c5595d.png"
+    },
+    {
+      "key": "building_artifact_sample_repository",
+      "title": "异常样本保管库",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "legacy_icon": "building_artifact_black_gate_observatory",
+      "target_icon": "building_artifact_sample_repository_painted",
+      "source": "sources/building_artifact_sample_repository_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict compact sample repository with two clearly separated sealed sample cylinders behind recessed glass.",
+      "tool_output": "exec-8cd7860a-f5d4-4a91-9d69-338ea47b8fc4.png"
+    },
+    {
+      "key": "building_artifact_memory_archive_room",
+      "title": "记忆档案室",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "legacy_icon": "building_artifact_memory_palace",
+      "target_icon": "building_artifact_memory_archive_room_painted",
+      "source": "sources/building_artifact_memory_archive_room_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict small public records room with upright registry drawers and amber indexing light.",
+      "tool_output": "exec-f047158f-f4f3-4ebd-9190-7acc7a6eb2f8.png"
+    },
+    {
+      "key": "building_artifact_public_research_campus",
+      "title": "公共研究园区",
+      "definition": "mod/common/buildings/artifact_public_research_buildings.txt",
+      "legacy_icon": "building_artifact_destiny_research_spire",
+      "target_icon": "building_artifact_public_research_campus_painted",
+      "source": "sources/building_artifact_public_research_campus_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict public research campus with three low laboratory buildings connected by short covered bridges.",
+      "tool_output": "exec-d78d5b32-d416-4966-8e6e-e6e018b0369e.png"
+    },
+    {
+      "key": "building_artifact_large_engineering_yard",
+      "title": "大型工程营建场",
+      "definition": "mod/common/buildings/artifact_segmented_engineering_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_large_engineering_yard_painted",
+      "source": "sources/building_artifact_large_engineering_yard_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict broad segmented construction yard with overhead gantries positioning a partially assembled large framework.",
+      "tool_output": "exec-217253d7-fb1b-4f32-8619-f0301ca0e4af.png"
+    },
+    {
+      "key": "building_artifact_engineering_supply_yard",
+      "title": "工程物资集成场",
+      "definition": "mod/common/buildings/artifact_strategic_supply_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_engineering_supply_yard_painted",
+      "source": "sources/building_artifact_engineering_supply_yard_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict engineering supply integration yard with three container stacks feeding a central industrial loading frame.",
+      "tool_output": "exec-194379ac-97a2-4ae5-844a-06b6d34f02b2.png"
+    },
+    {
+      "key": "artifact_orbital_observation_link",
+      "title": "轨道观测接口",
+      "definition": "mod/common/starbase_buildings/artifact_orbital_observation_buildings.txt",
+      "legacy_icon": "GFX_spaceport_module_navigators_guild",
+      "target_icon": "GFX_artifact_orbital_observation_link_painted",
+      "source": "sources/artifact_orbital_observation_link_v1.png",
+      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict compact orbital starbase observation attachment with paired directional sensor dishes and an orbital mounting interface.",
+      "tool_output": "exec-cc2b085c-b030-45b1-b926-4952d728521f.png"
+    }
+  ]
+}

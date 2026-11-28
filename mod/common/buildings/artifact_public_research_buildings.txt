@@ -2,7 +2,7 @@
 building_artifact_public_research_campus = {
 	can_build = yes
 	base_buildtime = 480
-	icon = "building_artifact_destiny_research_spire"
+	icon = "building_artifact_public_research_campus_painted"
 	category = research
 	building_sets = { research }
 	planet_limit = 1

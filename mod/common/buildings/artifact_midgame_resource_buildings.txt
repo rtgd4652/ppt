@@ -50,7 +50,7 @@ building_artifact_vein_mapping_station = {
 building_artifact_byproduct_recycling_plant = {
 	can_build = yes
 	base_buildtime = 360
-	icon = "building_artifact_relic_workshop"
+	icon = "building_artifact_byproduct_recycling_plant_painted"
 	category = resource
 	building_sets = {
 		resource

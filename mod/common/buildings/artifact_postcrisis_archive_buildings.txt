@@ -2,7 +2,7 @@
 building_artifact_civilization_heritage_archive = {
 	can_build = no
 	base_buildtime = 360
-	icon = "building_artifact_relic_archive"
+	icon = "building_artifact_civilization_heritage_archive_painted"
 	category = research
 	building_sets = { research unity }
 	planet_limit = 1
