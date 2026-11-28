@@ -13,6 +13,12 @@ country_event = {
 			has_country_flag = aemusa_ms_country_fe_war_recovery_reviewed
 		}
 	}
+	# 等待或查阅预案时可返回筹备路线；本按钮不确认恢复回访，也不锁定天灾路线。
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
+	}
 	option = {
 		name = aemusa_ms.1000.rest
 		default_hide_option = yes
@@ -35,6 +41,12 @@ country_event = {
 	picture = GFX_evt_aemusa_white_night_pavilion
 	trigger = {
 		aemusa_ms_country_can_choose_crisis_route = yes
+	}
+	# 等待或查阅预案时可返回筹备路线；本按钮不确认恢复回访，也不锁定天灾路线。
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
 	}
 	option = {
 		name = aemusa_ms.1010.wait
@@ -139,6 +151,12 @@ country_event = {
 	trigger = {
 		aemusa_ms_country_can_enter_crisis_preparation = yes
 		has_country_flag = aemusa_ms_country_history_vanilla_crisis_locked
+	}
+	# 等待或查阅预案时可返回筹备路线；本按钮不确认恢复回访，也不锁定天灾路线。
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
 	}
 	option = {
 		name = aemusa_ms.1015.close

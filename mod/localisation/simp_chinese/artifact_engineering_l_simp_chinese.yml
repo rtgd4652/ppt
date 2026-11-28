@@ -93,3 +93,7 @@
  artifact_engineering.prep_resources:0 "§Y尚未备齐开工物资§!：500能源、1000矿物、300合金、200凝聚力。本页只查看，不预扣费用。"
  artifact_engineering.prep_lead:0 "§Y当前没有合格主导§!。安或丽至少一位须满足下方人物条件；晏华合格也不能代替主导。"
  artifact_engineering.prep_can_start:0 "§G公共条件与至少一位主导已具备§!。返回工坊可选择对应的单人方案；若要双人协作，另一位还须满足其个人条件。"
+
+ artifact_engineering.inspect_site:0 "查看原工坊位置"
+ artifact_engineering.site_title:0 "首都工坊：原现场位置"
+ artifact_engineering.site_body:0 "使用本窗口的定位按钮，可以查看开工时登记的原工坊。即使首都已经迁移，试验对象也不会自动改变。\n\n累计工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!。本页不推进工程、不重选目标，也不支付或发放成果。\n\n原现场若被占领或遭到轨道轰炸，需要先在该地点处理；调整协作者不会解除现场问题。人员职责或个人任务问题可返回「调整协作安排」处理。若试验已经完成，可回到后续研究选择。"

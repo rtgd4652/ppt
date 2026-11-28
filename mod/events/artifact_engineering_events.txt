@@ -114,6 +114,11 @@ country_event = {
         hidden_effect = { country_event = { id = artifact_engineering.40 } }
     }
     option = {
+        name = artifact_engineering.inspect_site
+        trigger = { artifact_engineering_target_valid = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.59 } }
+    }
+    option = {
         name = artifact_engineering.choose_research
         trigger = { has_country_flag = ae_eng_ready }
         hidden_effect = { country_event = { id = artifact_engineering.20 } }
@@ -139,6 +144,11 @@ country_event = {
     is_triggered_only = yes
     trigger = { is_ai = no has_country_flag = ae_eng_ready has_country_flag = ae_eng_completed }
     immediate = { artifact_engineering_rebind = yes }
+    option = {
+        name = artifact_engineering.inspect_site
+        trigger = { artifact_engineering_target_valid = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.59 } }
+    }
     option = {
         name = artifact_engineering.research_manufacturing
         trigger = { has_country_flag = ae_eng_ready artifact_engineering_manufacturing_available = yes }
@@ -371,6 +381,11 @@ country_event = {
         hidden_effect = { country_event = { id = artifact_engineering.43 days = 1 } }
     }
     option = {
+        name = artifact_engineering.inspect_site
+        trigger = { artifact_engineering_target_valid = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.59 } }
+    }
+    option = {
         name = artifact_engineering.back_to_project
         hidden_effect = { country_event = { id = artifact_engineering.10 } }
     }
@@ -475,6 +490,53 @@ country_event = {
     option = {
         name = artifact_engineering.back
         hidden_effect = { country_event = { id = aemusa_dialogue.1 } }
+    }
+    option = { name = artifact_engineering.close default_hide_option = yes }
+}
+
+# 临点击复核旧项目目标；不重算工程、不保存新位置状态，失效沿原工坊页处理。
+country_event = {
+    id = artifact_engineering.59
+    hide_window = yes
+    is_triggered_only = yes
+    trigger = { artifact_engineering_player = yes }
+    immediate = {
+        if = {
+            limit = { artifact_engineering_target_valid = yes }
+            country_event = { id = artifact_engineering.60 }
+        }
+        else = { country_event = { id = artifact_engineering.10 } }
+    }
+}
+
+# 直接读取开工时保存的全局目标，迁都不会改变位置。原版4.6的shroud.6020同样使用@root位置。
+country_event = {
+    id = artifact_engineering.60
+    title = artifact_engineering.site_title
+    desc = artifact_engineering.site_body
+    picture = GFX_evt_aemusa_white_night_pavilion
+    is_triggered_only = yes
+    trigger = {
+        artifact_engineering_player = yes
+        artifact_engineering_target_valid = yes
+    }
+    location = event_target:ae_eng_target@root
+    option = {
+        name = artifact_engineering.collaboration
+        trigger = { artifact_engineering_collaboration_editable = yes }
+        hidden_effect = { country_event = { id = artifact_engineering.40 } }
+    }
+    option = {
+        name = artifact_engineering.choose_research
+        trigger = {
+            has_country_flag = ae_eng_ready
+            has_country_flag = ae_eng_completed
+        }
+        hidden_effect = { country_event = { id = artifact_engineering.20 } }
+    }
+    option = {
+        name = artifact_engineering.back_to_project
+        hidden_effect = { country_event = { id = artifact_engineering.10 } }
     }
     option = { name = artifact_engineering.close default_hide_option = yes }
 }
