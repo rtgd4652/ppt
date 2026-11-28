@@ -1,0 +1,13 @@
+# 个人工坊研究专属图标，纹理只留本地。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_aemusa_possibility_branch_modeling"
+		texturefile = "gfx/interface/icons/aemusa_personal_workshop/tech_aemusa_possibility_branch_modeling.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_aemusa_selected_plan_reconfiguration"
+		texturefile = "gfx/interface/icons/aemusa_personal_workshop/tech_aemusa_selected_plan_reconfiguration.dds"
+		alwaystransparent = yes
+	}
+}

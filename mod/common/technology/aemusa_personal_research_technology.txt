@@ -5,7 +5,7 @@ tech_aemusa_possibility_branch_modeling = {
 	category = { computing }
 	cost = 18000
 	weight = 100
-	icon = "tech_artifact_tarot_calculation"
+	icon = "tech_aemusa_possibility_branch_modeling"
 	potential = { aemusa_personal_research_eligible = yes }
 }
 
@@ -16,7 +16,7 @@ tech_aemusa_selected_plan_reconfiguration = {
 	category = { statecraft }
 	cost = 18000
 	weight = 100
-	icon = "tech_artifact_tarot_economy"
+	icon = "tech_aemusa_selected_plan_reconfiguration"
 	prerequisites = { "tech_aemusa_possibility_branch_modeling" }
 	potential = { aemusa_personal_research_eligible = yes }
 }
