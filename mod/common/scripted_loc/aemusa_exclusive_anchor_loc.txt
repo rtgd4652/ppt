@@ -91,3 +91,33 @@ defined_text = {
 	}
 	default = aemusa_exclusive.prep.target_ready
 }
+
+defined_text = {
+	name = GetAemusaCrisisEntryStatus
+	random = no
+	text = {
+		trigger = { has_country_flag = aemusa_ms_crisis_exclusive_completed }
+		localization_key = cc.preparation.status_finished
+	}
+	text = {
+		trigger = { has_country_flag = aemusa_ms_crisis_exclusive_irreversible_failure }
+		localization_key = cc.preparation.status_failed
+	}
+	text = {
+		trigger = { NOT = { has_country_flag = aemusa_ms_country_chapter_10_completed } }
+		localization_key = cc.preparation.status_chapter
+	}
+	text = {
+		trigger = { NOT = { has_country_flag = aemusa_ms_country_history_vanilla_crisis_settled } }
+		localization_key = cc.preparation.status_vanilla
+	}
+	text = {
+		trigger = { NOT = { has_country_flag = aemusa_ms_country_investigation_joint_response_authorized } }
+		localization_key = cc.preparation.status_response
+	}
+	text = {
+		trigger = { aemusa_ms_exclusive_context = yes }
+		localization_key = cc.preparation.status_ready
+	}
+	default = cc.preparation.status_unavailable
+}
