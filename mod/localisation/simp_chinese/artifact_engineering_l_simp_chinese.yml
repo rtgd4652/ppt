@@ -102,7 +102,7 @@
  artifact_engineering.outcome_energy:0 "本次选择：§H$tech_artifact_phase_energy$§!。\n当前状态：[Root.GetArtifactEngineeringSelectedResearchState]"
  artifact_engineering.outcome_trade:0 "本次选择：§H$tech_artifact_crossing_trade$§!。\n当前状态：[Root.GetArtifactEngineeringSelectedResearchState]"
  artifact_engineering.outcome_unmarked:0 "§Y本次没有可辨认的研究方向记录§!：可能是仅归档，或早期存档没有保存方向。本页不据此补发候选。"
- artifact_engineering.outcome_conflict:0 "§Y记录中出现多个研究方向标记，无法确定单一选择§!。请以科技界面的实际项目为准；本页不会改写历史记录。"
+ artifact_engineering.outcome_conflict:0 "§Y记录中出现互斥的研究选择／归档标记，无法确定单一结果§!。请以科技界面的实际项目为准；本页不会改写历史记录。"
  artifact_engineering.outcome_researched:0 "§G已经研究完成§!。"
  artifact_engineering.outcome_researching:0 "§Y正在研究§!，请在科技界面查看进度。"
  artifact_engineering.outcome_option:0 "§Y已登记常驻候选，当前未在研究§!。请在科技界面选择后正常投入科研。"
@@ -125,3 +125,5 @@
  artifact_engineering.choice_requires_trade:0 "§Y前置未齐§!：$tech_artifact_central_court_protocols$。"
  artifact_engineering.choice_available:0 "§G可登记为本次候选§!。"
  artifact_engineering.choice_unavailable:0 "§Y当前不符合登记条件§!。"
+
+ artifact_engineering.outcome_archived:0 "本次选择：§H仅归档§!。没有使用工坊登记新的研究方向，已有科技与候选保持原状。"

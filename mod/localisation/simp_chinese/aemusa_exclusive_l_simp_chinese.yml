@@ -106,3 +106,6 @@
  aemusa_exclusive.30.stabilize.require_site:0 "需要尚未殖民且保有原矿藏的节点，或本节点已经正式记录为失控。正式失控的遗址仍可恒定，以继续勘查、解析和归档。"
  aemusa_exclusive.30.stabilize.require_flagship:0 "请将本国可正常行动的现实恒定旗舰部署到当前节点星系。需要实际驻场；旗舰仅有航路可达，或正在瘫痪恢复时，尚不满足现场恒定条件。"
  aemusa_exclusive.32.unlinked_desc:0 "§Y[aemusa_ms_current_anchor_target.GetName]§!的压力已到 §Y[Root.aemusa_ms_country_anchor_pressure]/12§!。达到12点时节点将失控；若原矿藏与未殖民现场仍符合预警记录，将永久移除该矿藏。\n\n此节点没有额外关联压力；没有有效恒定的月度核对仍会增加1点基础压力。请把可用的现实恒定旗舰部署到目标星系并启动恒定，同时保持本国对该星系的控制。\n\n清除投影后仍须勘查、解析和归档。恒定按实际驻场与控制条件生效，关闭本窗口不会重置压力。"
+
+ aemusa_exclusive.30.refresh:0 "刷新当前节点进度。"
+ aemusa_exclusive.30.stabilize.require_current_window:0 "此窗口没有有效的现场记录，或当前节点已经改变。请先点击「$aemusa_exclusive.30.refresh$」，核对当前目标后再支付恒定费用。"

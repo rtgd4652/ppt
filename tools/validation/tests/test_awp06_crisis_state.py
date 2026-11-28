@@ -602,6 +602,43 @@ class LinkedCoreAnchorTests(unittest.TestCase):
         self.assertEqual(battle.variables[PREFIX + "projections_defeated"], 1)
         self.assertNotIn(PREFIX + "anchor_field_evidence", battle.flags)
 
+    def test_stabilization_window_rejects_other_node_and_legacy_missing_snapshot(self):
+        for archived in (0, 1):
+            for result in (0, 2):
+                with self.subTest(archived=archived, result=result):
+                    ledger = self.confirmed(archived=archived, losses=0)
+                    self.combat(ledger)
+                    ledger.variables[PREFIX + "anchor_result"] = result
+                    if result == 2:
+                        ledger.deposits.clear()
+                    self.assertTrue(ledger.open("aemusa_exclusive.30"))
+                    self.assertEqual(ledger.briefing_host, ledger.host_number)
+                    old_option = ledger.option("aemusa_exclusive.30", "stabilize")
+                    ledger.host_number += 1
+                    self.assertFalse(ledger.condition(child(old_option, "allow")))
+                    before = ledger.snapshot()
+                    ledger.execute(child(old_option, "hidden_effect"))  # 旧窗口即使提交也不能替新节点付款。
+                    self.assertEqual(ledger.snapshot(), before)
+                    ledger.targets.discard(BRIEFING)
+                    before = ledger.snapshot()
+                    ledger.execute(child(old_option, "hidden_effect"))
+                    self.assertEqual(ledger.snapshot(), before)
+                    self.assertTrue(ledger.open("aemusa_exclusive.30"))
+                    self.assertEqual(ledger.briefing_host, ledger.host_number)
+                    self.assertTrue(ledger.condition(child(old_option, "allow")))
+                    resources, pressure = dict(ledger.resources), ledger.variables[PREFIX + "anchor_pressure"]
+                    ledger.choose("aemusa_exclusive.30", "stabilize")
+                    self.assertEqual(ledger.resources["energy"], resources["energy"] - 200)
+                    self.assertEqual(ledger.resources["minerals"], resources["minerals"] - 100)
+                    self.assertEqual(ledger.timers[PREFIX + "anchor_stabilization_window"], 180)
+                    self.assertEqual(ledger.variables[PREFIX + "anchor_pressure"], pressure)
+                    self.assertEqual(ledger.variables[PREFIX + "anchor_result"], result)
+        # 原节点选择禁止重新使用已有宿主，所以物理目标身份足以区分各次合法节点。
+        used_guard = next(e for e in TRIGGERS["aemusa_ms_anchor_host_eligible"]
+                          if e.key == "NOT" and any(v.key == "has_planet_flag" and v.value == "aemusa_ms_anchor_used" for v in e.value))
+        ledger.planet_flags.add("aemusa_ms_anchor_used")
+        self.assertFalse(ledger.in_scope(HOST, ledger.condition, [used_guard]))
+
     def test_first_node_warning_uses_same_threshold_without_link_pressure(self):
         ledger = self.confirmed(archived=0, losses=0)
         self.combat(ledger)

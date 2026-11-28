@@ -621,8 +621,21 @@ country_event = {
 	trigger = {
 		aemusa_ms_exclusive_context = yes
 	}
+	immediate = {
+		# 每次打开本页都从当前持久节点重建窗口目标，首节点和旧档不依赖前一个页面的局部绑定。
+		if = {
+			limit = { aemusa_ms_anchor_located = yes }
+			event_target:aemusa_ms_current_anchor_target = {
+				save_event_target_as = aemusa_ms_linked_briefing_target
+			}
+		}
+	}
 	option = {
 		name = aemusa_exclusive.30.close
+	}
+	option = {
+		name = aemusa_exclusive.30.refresh
+		hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
 	}
 	option = {
 		name = aemusa_exclusive.30.isolate
@@ -641,6 +654,14 @@ country_event = {
 			NOT = { check_variable = { which = aemusa_ms_country_anchor_result value = 1 } }
 		}
 		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.30.stabilize.require_current_window
+				exists = event_target:aemusa_ms_current_anchor_target
+				exists = event_target:aemusa_ms_linked_briefing_target
+				event_target:aemusa_ms_linked_briefing_target = {
+					is_same_value = event_target:aemusa_ms_current_anchor_target
+				}
+			}
 			custom_tooltip = {
 				fail_text = aemusa_exclusive.30.stabilize.require_control
 				aemusa_ms_anchor_controlled = yes
@@ -664,6 +685,11 @@ country_event = {
 				limit = {
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_anchor_can_stabilize = yes
+					exists = event_target:aemusa_ms_current_anchor_target
+					exists = event_target:aemusa_ms_linked_briefing_target
+					event_target:aemusa_ms_linked_briefing_target = {
+						is_same_value = event_target:aemusa_ms_current_anchor_target
+					}
 				}
 				aemusa_ms_anchor_stabilize = yes
 				country_event = {

@@ -245,6 +245,8 @@ artifact_engineering_claim_trade = {
 artifact_engineering_archive = {
     if = {
         limit = { has_country_flag = ae_eng_ready has_country_flag = ae_eng_completed }
+        # 仅真实归档时留下最终选择回执；旧档无旗不推断、不回填。
+        set_country_flag = ae_eng_archived_only
         artifact_engineering_clear_task = yes
         log = "ENGINEERING|research_records_archived"
     }

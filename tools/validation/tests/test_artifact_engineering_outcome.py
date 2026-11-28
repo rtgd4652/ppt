@@ -47,6 +47,10 @@ class EngineeringOutcomeTests(unittest.TestCase):
                 x.finish()
                 x.effect('artifact_engineering_claim_' + choice)
                 self.assertIn('ae_eng_selected_' + choice, x.flags)
+                before_archive = snapshot(x)
+                x.effect('artifact_engineering_archive')  # 旧归档窗口不能覆盖实际领取。
+                self.assertEqual(snapshot(x), before_archive)
+                self.assertNotIn('ae_eng_archived_only', x.flags)
                 self.assertNotIn(tech, x.techs)
                 self.assertEqual(displayed('GetArtifactEngineeringResearchOutcome', x),
                                  'artifact_engineering.outcome_' + choice)
@@ -68,23 +72,47 @@ class EngineeringOutcomeTests(unittest.TestCase):
                                  'artifact_engineering.outcome_status_unknown')
                 self.assertEqual(snapshot(x), before)
 
-    def test_archived_or_legacy_unmarked_records_are_not_assigned_a_direction(self):
+    def test_new_archive_has_final_receipt_without_new_rewards_or_research(self):
+        x = Ledger()
+        x.effect('artifact_engineering_start_an')
+        before_early_archive = snapshot(x)
+        x.effect('artifact_engineering_archive')
+        self.assertEqual(snapshot(x), before_early_archive)
+        self.assertNotIn('ae_eng_archived_only', x.flags)
+        x.finish()
+        resources, leaders, options = deepcopy(x.resources), deepcopy(x.leaders), list(x.options)
+        x.effect('artifact_engineering_archive')
+        self.assertIn('ae_eng_archived_only', x.flags)
+        self.assertFalse(any('ae_eng_selected_' + choice in x.flags for choice in CHOICES))
+        self.assertEqual((x.resources, x.leaders, x.options), (resources, leaders, options))
+        before = snapshot(x)
+        self.assertEqual(displayed('GetArtifactEngineeringResearchOutcome', x),
+                         'artifact_engineering.outcome_archived')
+        x.effect('artifact_engineering_archive')
+        for choice in CHOICES:
+            x.effect('artifact_engineering_claim_' + choice)
+        self.assertEqual(snapshot(x), before)
+
+    def test_legacy_unmarked_archive_is_not_backfilled_or_assigned_a_direction(self):
         x = Ledger()
         x.effect('artifact_engineering_start_an')
         x.finish()
-        x.effect('artifact_engineering_archive')
+        x.effect('artifact_engineering_clear_task')  # 旧版仅归档只清理工单，没有最终方向旗。
         before = snapshot(x)
         self.assertEqual(displayed('GetArtifactEngineeringResearchOutcome', x),
                          'artifact_engineering.outcome_unmarked')
+        x.effect('artifact_engineering_archive')
+        self.assertNotIn('ae_eng_archived_only', x.flags)
         self.assertEqual(snapshot(x), before)
 
-    def test_conflicting_two_or_three_receipts_never_guess_or_repair(self):
-        for size in (2, 3):
-            for choices in combinations(CHOICES, size):
+    def test_conflicting_direction_or_archive_receipts_never_guess_or_repair(self):
+        for size in (2, 3, 4):
+            for choices in combinations((*CHOICES, 'archive'), size):
                 with self.subTest(choices=choices):
                     x = Ledger()
-                    x.flags.update('ae_eng_selected_' + choice for choice in choices)
-                    x.techs.add(CHOICES[choices[0]])
+                    x.flags.update('ae_eng_archived_only' if choice == 'archive' else
+                                   'ae_eng_selected_' + choice for choice in choices)
+                    x.techs.add(CHOICES[next(choice for choice in choices if choice != 'archive')])
                     before = snapshot(x)
                     self.assertEqual(displayed('GetArtifactEngineeringResearchOutcome', x),
                                      'artifact_engineering.outcome_conflict')

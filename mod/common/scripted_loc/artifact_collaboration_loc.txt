@@ -1,5 +1,5 @@
 # 国家作用域的只读人物资格说明；与首都工坊原资格条件一致，不修改参与旗或任务。
-# 工坊领取后的历史方向直接读取原三项选定旗；多旗和无旗保持明确未知，不修补账本。
+# 工坊历史直接读取三项方向旗与真实归档回执；冲突和旧档无旗保持明确未知，不修补账本。
 defined_text = {
     name = GetArtifactEngineeringResearchOutcome
     random = no
@@ -9,9 +9,21 @@ defined_text = {
                 AND = { has_country_flag = ae_eng_selected_manufacturing has_country_flag = ae_eng_selected_energy }
                 AND = { has_country_flag = ae_eng_selected_manufacturing has_country_flag = ae_eng_selected_trade }
                 AND = { has_country_flag = ae_eng_selected_energy has_country_flag = ae_eng_selected_trade }
+                AND = {
+                    has_country_flag = ae_eng_archived_only
+                    OR = {
+                        has_country_flag = ae_eng_selected_manufacturing
+                        has_country_flag = ae_eng_selected_energy
+                        has_country_flag = ae_eng_selected_trade
+                    }
+                }
             }
         }
         localization_key = artifact_engineering.outcome_conflict
+    }
+    text = {
+        trigger = { has_country_flag = ae_eng_archived_only }
+        localization_key = artifact_engineering.outcome_archived
     }
     text = {
         trigger = { has_country_flag = ae_eng_selected_manufacturing }
