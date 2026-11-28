@@ -1,0 +1,36 @@
+{
+  "batch": "painted_batch04",
+  "revision": "v2",
+  "date": "2026-11-28",
+  "tool": "built-in image_gen",
+  "user_feedback": "有点接近现代了，没有星空科幻风格",
+  "design_note": "将两级公共工坊修订为星际工业设施；造型为Mod视觉解释，建筑用途和玩法不变。v1因现代厂房感被用户退回，保留文件作为版本历史。",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "asset_id": "AP-UI-08-standard-parts",
+      "key": "building_artifact_standard_parts_workshop",
+      "title": "标准件工坊",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_standard_parts_workshop_painted",
+      "source": "sources/building_artifact_standard_parts_workshop_v2.png",
+      "tool_output_path": "C:/Users/Admin/.codex/generated_images/01a2208c-3ae4-7023-bbee-10c413cd59ce/exec-a86cbe2a-32ae-4659-9411-91bc6fb7cf21.png",
+      "edit_target": "C:/Users/Admin/Desktop/ppt/simple_leader_edict/art/icons/painted_batch04/sources/building_artifact_standard_parts_workshop_v1.png",
+      "prompt": "Use case: style-transfer with major architectural redesign. Edit the supplied game building icon into a convincingly far-future INTERSTELLAR CIVILIZATION production facility. The user rejected its present-day factory look and explicitly wants space science fiction. Keep its manufacturing role, three-quarter isometric camera, one isolated building complex, crisp painterly game-icon rendering, square framing, genuinely transparent background, and shared pale-silver/dark-blue material family. Replace the actual architecture and technology. Build the form from layered brushed-alloy pressure modules, chamfered armor shells, dark navy structural recesses, integrated heat-exchanger fins, luminous cyan field interfaces and a little amber process energy. Broad bold futuristic masses with engineered assembly gaps and visible non-contact processing must convey star-age technology even in grayscale. Strong silhouette and simple dominant focal shape readable at 128x128. Entire object inside frame with clear margins. No pitched tile roofs, sawtooth factory roof, brickwork, domestic windows, glass greenhouse roof, wooden pallets, hook crane, pendant shop lights or contemporary yellow safety stripes. No military gun turrets, character figures, text, labels, watermark, border, magic runes, tarot cards or decorative crystals. Do not add a starfield backdrop; the space-science-fiction quality must be IN the facility itself. Preserve real alpha around it. SPECIFIC DESIGN: a compact low horizontal standard-components fabricator for a spacefaring colony. Use TWO chunky offset sealed manufacturing pods bridged over one open central linear fabrication channel on a chamfered polygonal deck. Large pale modular shells, recessed dark maintenance seams, one substantial exposed radiator on the rear. A large recognizable unfinished metal module levitates just above a clearly mounted magnetic pallet BETWEEN paired cyan industrial emitter rails, with two small integrated fabrication arms. One finished replacement component waits at a recessed loading socket. Machinery is integrated into the structure, and the levitation has physical emitter endpoints. Silhouette should read as a futuristic fabrication installation, not a modern industrial shed decorated with LEDs. Keep low-tech WITHIN an interstellar civilization, fewer modules and smaller field volume than an advanced artifact foundry. Form occupies about 85% of canvas."
+    },
+    {
+      "asset_id": "AP-UI-08-relic-workshop",
+      "key": "building_artifact_relic_workshop",
+      "title": "中央庭神器工坊",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_relic_workshop_painted",
+      "source": "sources/building_artifact_relic_workshop_v2.png",
+      "tool_output_path": "C:/Users/Admin/.codex/generated_images/01a2208c-3ae4-7023-bbee-10c413cd59ce/exec-cf83a8ce-160f-417d-9d85-7ac4e5fa7de8.png",
+      "edit_target": "C:/Users/Admin/Desktop/ppt/simple_leader_edict/art/icons/painted_batch04/sources/building_artifact_relic_workshop_v1.png",
+      "prompt": "Use case: style-transfer with major architectural redesign. Edit the supplied game building icon into a convincingly far-future INTERSTELLAR CIVILIZATION production facility. The user rejected its present-day factory look and explicitly wants space science fiction. Keep its manufacturing role, three-quarter isometric camera, one isolated building complex, crisp painterly game-icon rendering, square framing, genuinely transparent background, and shared pale-silver/dark-blue material family. Replace the actual architecture and technology. Build the form from layered brushed-alloy pressure modules, chamfered armor shells, dark navy structural recesses, integrated heat-exchanger fins, luminous cyan field interfaces and a little amber process energy. Broad bold futuristic masses with engineered assembly gaps and visible non-contact processing must convey star-age technology even in grayscale. Strong silhouette and simple dominant focal shape readable at 128x128. Entire object inside frame with clear margins. No pitched tile roofs, sawtooth factory roof, brickwork, domestic windows, glass greenhouse roof, wooden pallets, hook crane, pendant shop lights or contemporary yellow safety stripes. No military gun turrets, character figures, text, labels, watermark, border, magic runes, tarot cards or decorative crystals. Do not add a starfield backdrop; the space-science-fiction quality must be IN the facility itself. Preserve real alpha around it. SPECIFIC DESIGN: an advanced artifact-material foundry, unmistakably a level above a standard-components fabricator. Retain only a broad U-shaped functional layout, transform the wings to two sweeping chamfered sealed alloy process pods. A tall rear engineering spine supports TWO separate large inward-facing stepped field-control arms around a deep open vertical processing cavity. This is an open split yoke, NOT a closed circular ring or glass roof. A solid dark angular material billet floats between the emitter faces, with a narrow white-cyan planar processing field and restrained amber core glow. Expose the physical power feeds and broad dark radiator panels in the rear structure; include a single finished module at a recessed output dock. Use negative space between the high arms as the key advanced silhouette, compact broad side pods make the footprint grounded. Suggest controlled extraordinary materials through separated apparatus and contained energized working gap. The main impression is an interstellar science-fiction manufacturing building with sophisticated non-contact engineering, not an ornate palace, today's factory or a power station orb. Limit bright effects to the central work volume so silhouette remains legible. Form occupies about 85% of canvas."
+    }
+  ]
+}

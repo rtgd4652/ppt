@@ -2,12 +2,12 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_building_artifact_standard_parts_workshop_painted"
-		texturefile = "gfx/interface/icons/aemusa_painted_batch04/building_artifact_standard_parts_workshop_v1.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch04/building_artifact_standard_parts_workshop_v2.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
 		name = "GFX_building_artifact_relic_workshop_painted"
-		texturefile = "gfx/interface/icons/aemusa_painted_batch04/building_artifact_relic_workshop_v1.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch04/building_artifact_relic_workshop_v2.dds"
 		alwaystransparent = yes
 	}
 }
