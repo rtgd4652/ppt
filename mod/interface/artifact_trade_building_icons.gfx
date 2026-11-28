@@ -1,0 +1,8 @@
+# 公共工坊两级独立图标。母版与开发用纹理保存在本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_building_artifact_crossing_trade_tower_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch07/building_artifact_crossing_trade_tower_v1.dds"
+		alwaystransparent = yes
+	}
+}

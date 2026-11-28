@@ -1,0 +1,16 @@
+{
+  "batch": "painted_batch07",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "building_artifact_crossing_trade_tower",
+      "title": "交界商业塔",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_crossing_trade_tower",
+      "target_icon": "building_artifact_crossing_trade_tower_painted",
+      "source": "sources/building_artifact_crossing_trade_tower_v1.png",
+      "prompt": "Square 1:1 isolated transparent RGBA grand strategy building icon. One original interstellar trade tower above a clearly visible civic exchange concourse on a compact hexagonal foundation, anchored planet-side. Three broad stepped silver and deep navy tower sections, a distinctive wide cantilevered exchange deck crossing through the middle, two open illuminated market entrances below with warm amber light and tiny muted copper sealed commercial cargo blocks, cyan navigation strips used sparingly. Show movement and exchange by paired ramps into the concourse. Sleek future alloy architecture, bold silhouette, three-quarter isometric painted realistic game icon, readable at 128px. Entire centered subject with clear transparent margin. No scenery, letters, logos, coins, tableware, weapons, halos or dark backdrop. True alpha."
+    }
+  ]
+}

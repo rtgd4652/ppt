@@ -1,7 +1,8 @@
 {
   "batch": "painted_batch06",
   "tool": "built-in image_gen",
-  "art_review_status": "draft_pending_human_review",
+  "appearance_feedback": "2026-11-28 用户回复“批准，继续”，批准本批两张图标外观。",
+  "art_review_status": "appearance_accepted",
   "assets": [
     {
       "key": "building_artifact_phase_power_test_station",

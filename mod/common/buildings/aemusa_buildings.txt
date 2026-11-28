@@ -463,7 +463,7 @@ building_artifact_phase_reactor = {
 # 交界商业塔：神器使后期贸易建筑，整合商业街与星际市场。
 building_artifact_crossing_trade_tower = {
 	base_buildtime = 600
-	icon = building_artifact_crossing_trade_tower
+	icon = "building_artifact_crossing_trade_tower_painted"
 	category = trade
 	building_sets = { trade }
 

@@ -11,6 +11,7 @@ BATCHES = {
     'painted_batch04': ('artifact_workshop_building_icons.gfx', ('v1', 'v2')),
     'painted_batch05': ('artifact_civic_goods_building_icons.gfx', ('v1',)),
     'painted_batch06': ('artifact_phase_power_building_icons.gfx', ('v1',)),
+    'painted_batch07': ('artifact_trade_building_icons.gfx', ('v1',)),
 }
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk
@@ -144,7 +145,7 @@ def main():
         batch=args.batch, revision=revision, gameplay_unchanged=True, unrelated_icons_unchanged=True,
         format='DDS uncompressed RGBA8', runtime_status='pending', assets=results),
         ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print('工坊两级：2张128像素RGBA图标；DDS回读一致；两处专属引用；玩法AST保持。')
+    print(f'{args.batch}：{len(results)}张128像素RGBA图标，DDS回读与建筑引用核对通过。')
 
 
 if __name__ == '__main__':

@@ -7,3 +7,5 @@
 | ![试验站](exports/building_artifact_phase_power_test_station_128.png) | ![反应堆](exports/building_artifact_phase_reactor_128.png) |
 
 两项均以独立 GFX 接入。128×128 透明 PNG 和 DDS 回读一致，本机静态检查通过。累计接入 20 个独立图标目标，本批实机显示待统一验收。
+
+2026-11-28 用户已批准本批两张图标外观。

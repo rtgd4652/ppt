@@ -1,0 +1,38 @@
+{
+  "batch": "painted_batch07",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "building_artifact_crossing_trade_tower",
+      "title": "交界商业塔",
+      "target_gfx": "GFX_building_artifact_crossing_trade_tower_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_crossing_trade_tower",
+      "source": "art/icons/painted_batch07/sources/building_artifact_crossing_trade_tower_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch07/exports/building_artifact_crossing_trade_tower_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch07/building_artifact_crossing_trade_tower_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_crossing_trade_tower"
+      ]
+    }
+  ]
+}
