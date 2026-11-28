@@ -225,6 +225,7 @@ class Awp06CrisisStateTests(unittest.TestCase):
             "anchor_baseline_recorded", "exclusive_laboratory_verified",
             "exclusive_public_response_ready"))
         ledger.external_conditions["aemusa_ms_anchor_reachable"] = False
+        ledger.open("aemusa_exclusive.20")
         before = ledger.snapshot()
         ledger.effect("aemusa_ms_anchor_confirm")
         self.assertEqual(ledger.snapshot(), before)
@@ -280,11 +281,13 @@ class Awp06CrisisStateTests(unittest.TestCase):
             "exclusive_laboratory_verified", "exclusive_public_response_pending",
             "loss_has_permanent_losses", "anchor_baseline_recorded",
         ))
+        ledger.flags.add(PREFIX + "exclusive_public_response_timer")
         ledger.timers[PREFIX + "exclusive_public_response_timer"] = 12
         ledger.planet_flags.add("aemusa_ms_anchor_used")
         ledger.projects.add("AEMUSA_MS_ANCHOR_SURVEY")
 
         # 有效目标不能靠旧选项重选；公开预警后的失效目标也不能重置计时。
+        ledger.open("aemusa_exclusive.20")
         before = ledger.snapshot()
         ledger.choose("aemusa_exclusive.20", "relocate")
         self.assertEqual(ledger.snapshot(), before)
@@ -436,6 +439,7 @@ class LinkedCoreAnchorTests(unittest.TestCase):
         ledger.flags.update(PREFIX + name for name in (
             "anchor_baseline_recorded", "exclusive_laboratory_verified", "exclusive_public_response_ready",
         ))
+        ledger.open("aemusa_exclusive.20")
         ledger.choose("aemusa_exclusive.20", "confirm")
         ledger.execute(child(EVENTS["aemusa_exclusive.1"], "immediate"))
         return ledger
@@ -453,7 +457,7 @@ class LinkedCoreAnchorTests(unittest.TestCase):
                 ledger = self.confirmed(archived, losses)
                 self.assertEqual(PREFIX + "anchor_linked" in ledger.flags, archived > 0)
                 self.assertEqual(ledger.variables[PREFIX + "anchor_pressure"], losses)
-                self.assertEqual(BRIEFING in ledger.targets, archived > 0)
+                self.assertIn(BRIEFING, ledger.targets)  # 窗口目标现覆盖首节点；关联资格仍由前一条断言核对。
                 self.assertEqual(ledger.timers[PREFIX + "anchor_warning_active"], 90)
                 ledger.elapse(20)
                 again = deepcopy(ledger)
@@ -502,6 +506,7 @@ class LinkedCoreAnchorTests(unittest.TestCase):
         ledger.variables.update({PREFIX + "anchor_pressure": 9, PREFIX + "anchor_stage": 0,
                                  PREFIX + "anchors_archived": 2, PREFIX + "anchor_isolation_ticks": 2})
         # 提供星系搜索已找到下一个真实宿主的结果，执行选中后与预警确认的源码。
+        old_briefing_host = ledger.briefing_host
         ledger.host_number += 1
         ledger.effect("aemusa_ms_anchor_select")
         self.assertEqual(ledger.variables[PREFIX + "anchor_stage"], 10)
@@ -509,9 +514,11 @@ class LinkedCoreAnchorTests(unittest.TestCase):
             self.assertNotIn(PREFIX + flag, ledger.flags)
         self.assertEqual(ledger.variables[PREFIX + "anchor_pressure"], 0)
         ledger.flags.add(PREFIX + "anchor_baseline_recorded")
+        ledger.open("aemusa_exclusive.20")
         ledger.choose("aemusa_exclusive.20", "confirm")
         self.assertEqual(ledger.variables[PREFIX + "anchor_pressure"], 1)
         self.assertEqual(ledger.variables[PREFIX + "anchor_isolation_ticks"], 0)
+        ledger.briefing_host = old_briefing_host  # 重新切回旧隔离窗口保存的上下文。
         before = ledger.snapshot()
         ledger.choose("aemusa_exclusive.25", "isolate")
         self.assertEqual(ledger.snapshot(), before)
@@ -601,6 +608,88 @@ class LinkedCoreAnchorTests(unittest.TestCase):
         self.assertEqual(battle.variables[PREFIX + "anchor_pressure"], 1)
         self.assertEqual(battle.variables[PREFIX + "projections_defeated"], 1)
         self.assertNotIn(PREFIX + "anchor_field_evidence", battle.flags)
+
+    @staticmethod
+    def target_action_ready(page, action, result=0):
+        ledger = ExclusiveLedger() if page == 20 else active_anchor()
+        if page == 20:
+            ledger.effect("aemusa_ms_exclusive_initialize")
+        ledger.variables.update({PREFIX + "anchor_stage": 10 if page == 20 else 30,
+                                 PREFIX + "anchor_result": result,
+                                 PREFIX + "anchor_pressure": 3,
+                                 PREFIX + "anchor_analysis_ticks": 3})
+        ledger.flags.update(PREFIX + k for k in (
+            "anchor_baseline_recorded", "exclusive_laboratory_verified", "exclusive_public_response_ready",
+            "anchor_battle_won", "anchor_field_evidence", "anchor_stabilization_recorded",
+            "anchor_stabilization_window", "anchor_engineering_completed"))
+        if action == "survey": ledger.flags.discard(PREFIX + "anchor_baseline_recorded")
+        elif action == "field": ledger.flags.discard(PREFIX + "anchor_field_evidence")
+        elif action == "engineer": ledger.flags.discard(PREFIX + "anchor_engineering_completed")
+        elif action == "relocate": ledger.external_conditions["aemusa_ms_anchor_reachable"] = False
+        if result == 2:
+            ledger.deposits.clear()
+            ledger.variables[PREFIX + "anchor_losses"] = 1
+        ledger.open(f"aemusa_exclusive.{page}")
+        return ledger
+
+    def test_remaining_target_actions_reject_other_node_and_reopen_recovers(self):
+        cases = [(20, "relocate", 0), (20, "survey", 0), (20, "confirm", 0),
+                 (30, "field", 0), (30, "engineer", 0), (30, "liberate", 0),
+                 (30, "archive", 1), (30, "archive", 2)]
+        for page, action, result in cases:
+            with self.subTest(page=page, action=action, result=result):
+                ledger = self.target_action_ready(page, action, result)
+                event = f"aemusa_exclusive.{page}"
+                option = ledger.option(event, action)
+                self.assertTrue(ledger.condition(child(option, "trigger")))
+                self.assertTrue(ledger.condition(child(option, "allow")))
+                ledger.host_number += 1
+                for missing in (False, True):
+                    if missing: ledger.targets.discard(BRIEFING)
+                    self.assertFalse(ledger.condition(child(option, "allow")))
+                    before = ledger.snapshot()
+                    ledger.execute(child(option, "hidden_effect"))
+                    self.assertEqual(ledger.snapshot(), before)
+                ledger.open(event)
+                self.assertTrue(ledger.condition(child(option, "allow")))
+                self.assertEqual(ledger.briefing_host, ledger.host_number)
+                if action in ("survey", "field", "engineer"):
+                    # 原生项目创建不在此夹具模拟；其主体与原代码的结构比较由本轮只读核对覆盖。
+                    continue
+                ledger.choose(event, action)
+                if action == "relocate":
+                    self.assertEqual(ledger.variables[PREFIX + "anchor_stage"], 0)
+                elif action == "confirm":
+                    self.assertEqual(ledger.variables[PREFIX + "anchor_stage"], 20)
+                    self.assertEqual(ledger.timers[PREFIX + "anchor_warning_active"], 90)
+                elif action == "liberate":
+                    self.assertEqual(ledger.variables[PREFIX + "anchor_result"], 1)
+                    self.assertEqual(ledger.variables[PREFIX + "anchors_liberated"], 1)
+                else:
+                    self.assertEqual(ledger.variables[PREFIX + "anchor_stage"], 40)
+                    self.assertEqual(ledger.variables[PREFIX + "anchors_archived"], 1)
+                    if result == 2:
+                        self.assertEqual(ledger.variables[PREFIX + "anchor_losses"], 1)
+
+    def test_initial_locate_and_country_preparation_do_not_need_window_target(self):
+        ledger = ExclusiveLedger()
+        ledger.effect("aemusa_ms_exclusive_initialize")
+        ledger.targets.discard(HOST)
+        ledger.targets.discard(BRIEFING)
+        ledger.open("aemusa_exclusive.20")
+        for action in ("locate", "laboratory", "response"):
+            option = ledger.option("aemusa_exclusive.20", action)
+            self.assertTrue(ledger.condition(child(option, "trigger")), action)
+            self.assertTrue(ledger.condition(child(option, "allow")), action)
+        # 同目标旧窗口仍须满足原阶段条件，绑定一致不等于允许跳步。
+        for page, action, result in ((20, "confirm", 0), (30, "liberate", 0), (30, "archive", 1)):
+            ledger = self.target_action_ready(page, action, result)
+            option = ledger.option(f"aemusa_exclusive.{page}", action)
+            ledger.variables[PREFIX + "anchor_stage"] = 20 if page == 20 else 40
+            self.assertFalse(ledger.condition(child(option, "trigger")))
+            before = ledger.snapshot()
+            ledger.execute(child(option, "hidden_effect"))
+            self.assertEqual(ledger.snapshot(), before)
 
     def test_stabilization_window_rejects_other_node_and_legacy_missing_snapshot(self):
         for archived in (0, 1):

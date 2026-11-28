@@ -4,7 +4,7 @@
  artifact_engineering.locked:0 "中央庭希望把个人积累的工作经验转成可以反复使用的工程方法。\n\n先研究§Y塔罗经济演算§!，再由丽或安承担首都工坊试验。共有神器科技沿文明研究路线开放。"
  artifact_engineering.prepare:0 "地点为启动时的首都殖民地，整个试验保持同一个对象。丽或安可单独负责；可选丽／安双人分工，或丽主导、晏华协作。每项工程最多一名协作者。\n\n每位参与者须完成过一次自己的核心工作，并结束原任务与恢复期。安担任行政官；丽担任行政官或科学家。晏华担任行政官，须有已实际应用的研判记录，并结束个人研判与冷却。参与工程期间暂不新开其个人核心任务，转职仍可操作，但不合适的职业会暂停工程。\n\n一次投入：§Y500能源、1000矿物、300合金、200凝聚力§!。所需工作量：§Y120§!；按有效月度工作积累。基础效率20，主导者1～10／11～20／21～30级分别×1／1.25／1.5；协作者分别×1.1／1.2／1.3；已研究共鸣制造体系再×1.25。\n\n完成后选一个后续研究方向作为常驻科技选项，仍需正常研究；原工坊获得五年建设效率+10%，参与者各结算一次200基础经验，实际增长受原生经验结算影响。此首批试验完成一次，不循环领取。若三个方向均已研究、正在研究或已有科研候选，无需再新建试验。\n\n先前中止次数：[Root.ae_eng_failed_count]；最近中止前工作量：[Root.ae_eng_last_progress]。"
  artifact_engineering.working:0 "试验对象：§Y[ae_eng_target.GetName]§!\n工作量：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n已投入：[Root.ae_eng_cost_energy]能源、[Root.ae_eng_cost_minerals]矿物、[Root.ae_eng_cost_alloys]合金、[Root.ae_eng_cost_unity]凝聚力。下一次有效月度工作继续积累，关闭通讯不会中止。\n\n主导成长×[Root.ae_eng_primary_factor]，协作×[Root.ae_eng_support_factor]，文明工程×[Root.ae_eng_civilization_factor]。完成后指定一个研究方向；成果只结算一次。"
- artifact_engineering.paused:0 "试验对象：§Y[ae_eng_target.GetName]§!\n工作量保留：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!。\n\n目前无法作业。请检查殖民地是否受占领或轰炸，以及参与者是否保持合适职业。安、晏华需要行政官职责，丽需要行政官或科学家职责；主导者须恢复合适职责，或在安／丽双人方案中由已参与且合格的另一人接替。协作者也可从「调整协作安排」中退出；人员调整不会解除占领或轰炸。\n\n原物资、人员安排与已完成工作保留；恢复条件后继续按月作业。失去原殖民地所有权或主动止损，会保留成本记录并进入90日整理期，不自动换到新首都。"
+ artifact_engineering.paused:0 "试验对象：§Y[ae_eng_target.GetName]§!\n工作量保留：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!。\n\n目前无法作业。请检查殖民地是否受占领或轰炸，以及参与者是否保持合适职业。安、晏华需要行政官职责，丽需要行政官或科学家职责；主导者须恢复合适职责，或在「调整协作安排」中选择合格的安／丽加入并接替。若原项目有晏华协作，须先让晏华退出，再由安接任。协作者也可从「调整协作安排」中退出；人员调整不会解除占领或轰炸。\n\n原物资、人员安排与已完成工作保留；恢复条件后继续按月作业。失去原殖民地所有权或主动止损，会保留成本记录并进入90日整理期，不自动换到新首都。"
  artifact_engineering.ready:0 "首都工坊试验已经完成，研究记录保留。请指定一个仍符合前置条件的后续方向；关闭通讯可以暂缓选择。\n\n已完成的试验不会因重复打开页面再次发放成果。"
  artifact_engineering.finished:0 "首都工坊试验已完成，原工坊的限期建设成果与人物经验已在完成时发放。\n\n[Root.GetArtifactEngineeringResearchOutcome]\n\n本页只回读原记录与当前科技状态，不重开试验、不重新登记候选，也不重复结算成果。"
  artifact_engineering.start_li:0 "丽独立负责（投入试验物资）"
@@ -33,7 +33,7 @@
 
  artifact_engineering.collaboration:0 "调整协作安排"
  artifact_engineering.collaboration_title:0 "首都工坊：自由协作"
- artifact_engineering.collaboration_body:0 "试验对象：§Y[ae_eng_target.GetName]§!\n已完成工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n晏华：[Root.GetArtifactCollaborationYanhuaStatus]\n\n§H当前可做§!：[Root.GetArtifactCollaborationNextStep]\n\n正常主导者保持原人选。主导者无法履职时，安／丽之间可由已参与且合格的一方接替，原主导退出。晏华仅协作丽主导的工坊，不接任主导。协作者也可加入或退出；安与晏华共用一个协作位，更换人选须先让原协作者退出。不再支付一份开工费；费用、目标和已完成工作保持。加入者须完成过自己的核心工作、结束原任务与恢复期，并担任合适职业。\n\n调整只影响之后的有效月度工作，反复打开或切换不会补进度。退出的协作者释放个人任务占用；完成时仍在项目中的参与者按原规则领取经验。"
+ artifact_engineering.collaboration_body:0 "试验对象：§Y[ae_eng_target.GetName]§!\n已完成工作：§Y[Root.ae_eng_progress]/[Root.ae_eng_required_work]§!；当前有效月度效率：§Y[Root.ae_eng_monthly_work]§!。\n\n安：[Root.GetArtifactCollaborationAnStatus]\n丽：[Root.GetArtifactCollaborationLiStatus]\n晏华：[Root.GetArtifactCollaborationYanhuaStatus]\n\n§H当前可做§!：[Root.GetArtifactCollaborationNextStep]\n\n正常主导者保持原人选。主导者无法履职时，安／丽之间可由合格的另一方接替；未参与者会加入并接任，原主导退出。交接由玩家主动选择，不另付开工费。晏华仅协作丽主导的工坊，不接任主导；交给安之前须先让晏华退出。协作者也可加入或退出；安与晏华共用一个协作位，更换人选须先让原协作者退出。不再支付一份开工费；费用、目标和已完成工作保持。加入者须完成过自己的核心工作、结束原任务与恢复期，并担任合适职业。\n\n调整只影响之后的有效月度工作，反复打开或切换不会补进度。退出的协作者释放个人任务占用；完成时仍在项目中的参与者按原规则领取经验。"
  artifact_engineering.collaboration_an_solo:0 "当前由§H安§!独立主导。\n\n$artifact_engineering.collaboration_body$"
  artifact_engineering.collaboration_an_paired:0 "当前由§H安§!主导，§H丽§!协作。\n\n$artifact_engineering.collaboration_body$"
  artifact_engineering.collaboration_li_solo:0 "当前由§H丽§!独立主导。\n\n$artifact_engineering.collaboration_body$"
@@ -55,10 +55,10 @@
  artifact_engineering.person_committed:0 "§G已参与本次工坊§!"
  artifact_engineering.person_qualified:0 "§G人物资格已满足§!；加入仍需现场可作业"
 
- artifact_engineering.takeover_an:0 "由安接替主导，丽退出项目"
- artifact_engineering.takeover_li:0 "由丽接替主导，安退出项目"
- artifact_engineering.require_takeover_an:0 "工坊须仍为本国所有的已付在途项目；丽当前无法履职，安已参与本项目、担任行政官，拥有时序学习完成记录且没有个人未结任务或恢复期。接替只重算之后的月度效率。"
- artifact_engineering.require_takeover_li:0 "工坊须仍为本国所有的已付在途项目；安当前无法履职，丽已参与本项目、担任行政官或科学家，拥有责任投资完成记录且没有个人未结任务、风险或恢复期。接替只重算之后的月度效率。"
+ artifact_engineering.takeover_an:0 "选择安接替主导，丽退出项目"
+ artifact_engineering.takeover_li:0 "选择丽接替主导，安退出项目"
+ artifact_engineering.require_takeover_an:0 "工坊须仍为本国所有的已付在途项目；丽当前无法履职，安须在本国、担任行政官，拥有时序学习完成记录且没有未结个人任务或恢复期。不要求安事先参与；若晏华仍在协作位，请先让晏华退出。接替不重新付款，不补工时。"
+ artifact_engineering.require_takeover_li:0 "工坊须仍为本国所有的已付在途项目；安当前无法履职，丽须在本国、担任行政官或科学家，拥有责任投资完成记录且没有未结个人任务、风险或恢复期。不要求丽事先参与；交接只登记丽并释放安的工坊占位，不改变其他个人任务，不重新付款、不补工时。"
 
  artifact_engineering.contact_an:0 "联络安处理职责／任务（次日）"
  artifact_engineering.contact_li:0 "联络丽处理职责／任务（次日）"
@@ -66,7 +66,7 @@
  artifact_engineering.next_takeover_li:0 "可选择「$artifact_engineering.takeover_li$」处理主导失效。交接只处理人员；现场若受占领或轰炸，工程仍会暂停。"
  artifact_engineering.next_work:0 "当前人员与现场条件允许作业，等待下一次有效月检；无需逐月确认。需要调整职责时，可从下方联络对应人物。"
  artifact_engineering.next_restore:0 "按人物状态联络对应人物，恢复职责或处理原个人任务。协作者也可先退出；新开个人任务前须解除工坊占用。占领、轰炸须先在现场处理，人员调整不会解除。"
- artifact_engineering.next_lead_absent:0 "主导者已不在场，当前也没有合格的原协作者可以接替。可保留项目等待人员恢复，或返回工程进度止损；不会自动换到新人物或新目标。"
+ artifact_engineering.next_lead_absent:0 "主导者已不在场，当前也没有合格的接替人选。可保留项目等待人员恢复，或返回工程进度止损；不会自动换到新人物或新目标。"
 
  artifact_engineering.start_li_yanhua:0 "丽主导，晏华协作（投入试验物资）"
  artifact_engineering.collaboration_li_yanhua:0 "当前由§H丽§!主导，§H晏华§!协作。\n\n$artifact_engineering.collaboration_body$"
@@ -78,7 +78,7 @@
  artifact_engineering.yanhua_missing_record:0 "§Y尚无已应用的态势研判记录§!"
  artifact_engineering.yanhua_busy:0 "§Y个人研判、待选结论或冷却尚未结束§!"
  artifact_engineering.yanhua_qualified:0 "§G人物资格已满足§!；仅可协作丽主导的工坊"
- artifact_engineering.next_yanhua_lead_unavailable:0 "丽当前无法履职。晏华在本方案中只提供协作，不能接任主导；可联络丽恢复资格，或返回工程进度止损。"
+ artifact_engineering.next_yanhua_lead_unavailable:0 "丽当前无法履职。晏华只能协作丽，不能接任主导；可联络丽恢复资格，或先选择让晏华退出，再由合格的安加入并接替。交接不会自动撤回晏华，也不会解除现场占领或轰炸。"
 
  artifact_engineering.prepare_people:0 "查看人员与开工缺项（不投入物资）"
  artifact_engineering.preparation_title:0 "首都工坊：人员与开工筹备"

@@ -279,3 +279,12 @@ aemusa_ms_exclusive_can_reopen_future = {
 		has_country_flag = aemusa_ms_country_exclusive_future_reopened
 	}
 }
+
+# 国家通讯窗口的局部现场记录必须仍指向当前持久节点；不增加国家状态或改变原行动资格。
+aemusa_ms_anchor_briefing_current = {
+    exists = event_target:aemusa_ms_current_anchor_target
+    exists = event_target:aemusa_ms_linked_briefing_target
+    event_target:aemusa_ms_linked_briefing_target = {
+        is_same_value = event_target:aemusa_ms_current_anchor_target
+    }
+}

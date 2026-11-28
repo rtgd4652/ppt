@@ -151,9 +151,20 @@ country_event = {
 	}
 	immediate = {
 		aemusa_ms_exclusive_resolve_observations = yes
+		# 只绑定已经定位的当前节点；普通国家级准备和首次选址没有窗口目标前置。
+		if = {
+			limit = { aemusa_ms_anchor_located = yes }
+			event_target:aemusa_ms_current_anchor_target = {
+				save_event_target_as = aemusa_ms_linked_briefing_target
+			}
+		}
 	}
 	option = {
 		name = aemusa_exclusive.20.close
+	}
+	option = {
+		name = aemusa_exclusive.30.refresh
+		hidden_effect = { country_event = { id = aemusa_exclusive.1 } }
 	}
 	option = {
 		name = aemusa_exclusive.24.open
@@ -342,9 +353,16 @@ country_event = {
 			}
 		}
 		custom_tooltip = aemusa_exclusive_relocate_hint
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+		}
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_exclusive_active = yes
 					check_variable = {
@@ -396,9 +414,16 @@ country_event = {
 				has_special_project = AEMUSA_MS_ANCHOR_SURVEY
 			}
 		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+		}
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_exclusive_active = yes
 					check_variable = {
@@ -438,6 +463,10 @@ country_event = {
 		}
 		allow = {
 			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+			custom_tooltip = {
 				fail_text = aemusa_exclusive.20.confirm.require_control
 				aemusa_ms_anchor_controlled = yes
 			}
@@ -470,6 +499,7 @@ country_event = {
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_exclusive_active = yes
 					check_variable = {
@@ -656,11 +686,7 @@ country_event = {
 		allow = {
 			custom_tooltip = {
 				fail_text = aemusa_exclusive.30.stabilize.require_current_window
-				exists = event_target:aemusa_ms_current_anchor_target
-				exists = event_target:aemusa_ms_linked_briefing_target
-				event_target:aemusa_ms_linked_briefing_target = {
-					is_same_value = event_target:aemusa_ms_current_anchor_target
-				}
+				aemusa_ms_anchor_briefing_current = yes
 			}
 			custom_tooltip = {
 				fail_text = aemusa_exclusive.30.stabilize.require_control
@@ -685,11 +711,7 @@ country_event = {
 				limit = {
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_anchor_can_stabilize = yes
-					exists = event_target:aemusa_ms_current_anchor_target
-					exists = event_target:aemusa_ms_linked_briefing_target
-					event_target:aemusa_ms_linked_briefing_target = {
-						is_same_value = event_target:aemusa_ms_current_anchor_target
-					}
+					aemusa_ms_anchor_briefing_current = yes
 				}
 				aemusa_ms_anchor_stabilize = yes
 				country_event = {
@@ -715,9 +737,16 @@ country_event = {
 				has_special_project = AEMUSA_MS_ANCHOR_FIELD
 			}
 		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+		}
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_exclusive_active = yes
 					check_variable = {
@@ -751,9 +780,16 @@ country_event = {
 		trigger = {
 			aemusa_ms_anchor_can_engineer = yes
 		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+		}
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_anchor_can_engineer = yes
 				}
@@ -775,9 +811,16 @@ country_event = {
 		trigger = {
 			aemusa_ms_anchor_can_liberate = yes
 		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+		}
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_anchor_can_liberate = yes
 				}
@@ -807,9 +850,16 @@ country_event = {
 				value >= 3
 			}
 		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.require_current_window
+				aemusa_ms_anchor_briefing_current = yes
+			}
+		}
 		hidden_effect = {
 			if = {
 				limit = {
+					aemusa_ms_anchor_briefing_current = yes
 					aemusa_ms_exclusive_context = yes
 					aemusa_ms_exclusive_active = yes
 					check_variable = {

@@ -212,11 +212,12 @@ artifact_engineering_withdraw_li_available = {
     has_country_flag = ae_eng_li_committed
 }
 
-# 仅恢复已失效的主导职责：由原协作者接替，不允许正常主导之间反复换档。
+# 仅恢复失效主导：合格人选可由玩家明确加入并接替，正常主导之间仍不能反复换档。
+# 晏华的协作位必须先主动退出，不在主导交接中自动删除其他人员占用。
 artifact_engineering_takeover_an_available = {
     artifact_engineering_collaboration_editable = yes
     has_country_flag = ae_eng_lead_li
-    has_country_flag = ae_eng_an_committed
+    NOT = { has_country_flag = ae_eng_yanhua_committed }
     artifact_engineering_li_qualified = no
     artifact_engineering_an_qualified = yes
 }
@@ -224,7 +225,7 @@ artifact_engineering_takeover_an_available = {
 artifact_engineering_takeover_li_available = {
     artifact_engineering_collaboration_editable = yes
     has_country_flag = ae_eng_lead_an
-    has_country_flag = ae_eng_li_committed
+    NOT = { has_country_flag = ae_eng_yanhua_committed }
     artifact_engineering_an_qualified = no
     artifact_engineering_li_qualified = yes
 }

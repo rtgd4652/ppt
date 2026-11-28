@@ -289,13 +289,14 @@ artifact_engineering_withdraw_li = {
     }
 }
 
-# 合格的原协作者接手，原主导退出。保留现有项目、投入、进度及本月结算锁。
+# 玩家选择合格人选接手；未参加者同时加入，原主导退出。保留原投入、工时及本月锁。
 artifact_engineering_takeover_an = {
     if = {
         limit = { artifact_engineering_takeover_an_available = yes }
         remove_country_flag = ae_eng_lead_li
         remove_country_flag = ae_eng_li_committed
         set_country_flag = ae_eng_lead_an
+        set_country_flag = ae_eng_an_committed
         artifact_engineering_refresh = yes
         log = "ENGINEERING|collaboration_takeover_an"
     }
@@ -307,6 +308,7 @@ artifact_engineering_takeover_li = {
         remove_country_flag = ae_eng_lead_an
         remove_country_flag = ae_eng_an_committed
         set_country_flag = ae_eng_lead_li
+        set_country_flag = ae_eng_li_committed
         artifact_engineering_refresh = yes
         log = "ENGINEERING|collaboration_takeover_li"
     }
