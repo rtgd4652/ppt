@@ -2,12 +2,12 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_tech_aemusa_possibility_branch_modeling"
-		texturefile = "gfx/interface/icons/aemusa_personal_workshop/tech_aemusa_possibility_branch_modeling.dds"
+		texturefile = "gfx/interface/icons/aemusa_personal_workshop/tech_aemusa_possibility_branch_modeling_civic.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
 		name = "GFX_tech_aemusa_selected_plan_reconfiguration"
-		texturefile = "gfx/interface/icons/aemusa_personal_workshop/tech_aemusa_selected_plan_reconfiguration.dds"
+		texturefile = "gfx/interface/icons/aemusa_personal_workshop/tech_aemusa_selected_plan_reconfiguration_civic.dds"
 		alwaystransparent = yes
 	}
 }
