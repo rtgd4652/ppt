@@ -110,6 +110,12 @@ country_event = {
 	option = {
 		name = aemusa_exclusive.10.close
 	}
+	# 返回筹备路线，保留开工选择。
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
+	}
 	option = {
 		name = aemusa_exclusive.10.begin
 		trigger = {
@@ -148,6 +154,11 @@ country_event = {
 	}
 	option = {
 		name = aemusa_exclusive.20.close
+	}
+	option = {
+		name = cc.preparation
+		trigger = { cc_player_country = yes }
+		hidden_effect = { country_event = { id = central_court.54 } }
 	}
 	option = {
 		name = aemusa_exclusive.20.locate

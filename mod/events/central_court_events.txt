@@ -542,6 +542,12 @@ country_event = {
         trigger = { aemusa_ms_country_has_nearest_legal_story_entry = yes }
         hidden_effect = { country_event = { id = aemusa_ms.2 } }
     }
+    # 在筹备页直接查看可用人物及成长进度。
+    option = {
+        name = artifact_growth.open
+        trigger = { artifact_engineering_player = yes }
+        hidden_effect = { country_event = { id = artifact_growth.1 } }
+    }
     option = {
         name = artifact_engineering.open
         trigger = { artifact_engineering_player = yes }
