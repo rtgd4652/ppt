@@ -38,6 +38,7 @@ class Ledger:
         self.techs = {'tech_artifact_tarot_economy', 'tech_artifact_central_court_protocols',
                       'tech_artifact_relic_fabrication'}
         self.options, self.events = [], []
+        self.active_events = set()  # 原生窗口在场状态由相关入口夹具提供。
         self.capital = {'owned': True, 'controlled': True, 'colony': True,
                         'bombarded': False, 'flags': set(), 'modifiers': []}
         self.targets = {}
@@ -71,6 +72,8 @@ class Ledger:
             return v == 'ARTIFACT_USER'
         if k == 'has_country_flag':
             return v in self.flags
+        if k == 'has_active_event':
+            return any(e.value in self.active_events for e in v)
         if k in ('has_technology', 'has_tech_option'):
             return v in (self.techs if k == 'has_technology' else self.options)
         if k == 'has_resource':

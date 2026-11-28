@@ -631,8 +631,31 @@ country_event = {
 	}
 	option = {
 		name = aemusa_exclusive.30.stabilize
+		# 成锚且尚未解放时保留入口；正式失控节点也可继续恒定、解析与失败归档。
 		trigger = {
-			aemusa_ms_anchor_can_stabilize = yes
+			aemusa_ms_exclusive_context = yes
+			aemusa_ms_exclusive_active = yes
+			check_variable = { which = aemusa_ms_country_anchor_stage value = 30 }
+			NOT = { check_variable = { which = aemusa_ms_country_anchor_result value = 1 } }
+		}
+		allow = {
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.30.stabilize.require_control
+				aemusa_ms_anchor_controlled = yes
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.30.stabilize.require_site
+				OR = {
+					aemusa_ms_anchor_host_intact = yes
+					check_variable = { which = aemusa_ms_country_anchor_result value = 2 }
+				}
+			}
+			custom_tooltip = {
+				fail_text = aemusa_exclusive.30.stabilize.require_flagship
+				aemusa_ms_flagship_at_current_anchor = yes
+			}
+			has_resource = { type = energy amount >= 200 }
+			has_resource = { type = minerals amount >= 100 }
 		}
 		hidden_effect = {
 			if = {
