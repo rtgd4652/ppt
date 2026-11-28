@@ -1,0 +1,65 @@
+{
+  "batch": "painted_batch04",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "building_artifact_standard_parts_workshop",
+      "title": "标准件工坊",
+      "target_gfx": "GFX_building_artifact_standard_parts_workshop_painted",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "previous_icon": "building_artifact_relic_workshop",
+      "source": "art/icons/painted_batch04/sources/building_artifact_standard_parts_workshop_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch04/exports/building_artifact_standard_parts_workshop_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch04/building_artifact_standard_parts_workshop_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_standard_parts_workshop"
+      ]
+    },
+    {
+      "key": "building_artifact_relic_workshop",
+      "title": "中央庭神器工坊",
+      "target_gfx": "GFX_building_artifact_relic_workshop_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_relic_workshop",
+      "source": "art/icons/painted_batch04/sources/building_artifact_relic_workshop_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch04/exports/building_artifact_relic_workshop_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch04/building_artifact_relic_workshop_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_relic_workshop"
+      ]
+    }
+  ]
+}

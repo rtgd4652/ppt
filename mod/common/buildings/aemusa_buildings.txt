@@ -154,7 +154,7 @@ building_artifact_relic_workshop = {
 	# 保留旧档和新档取得原科技后的直接建造资格。
 	can_build = yes
 	base_buildtime = 360
-	icon = building_artifact_relic_workshop
+	icon = "building_artifact_relic_workshop_painted"
 	category = manufacturing
 
 	building_sets = {

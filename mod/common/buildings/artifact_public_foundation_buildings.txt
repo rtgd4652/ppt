@@ -51,7 +51,7 @@ building_artifact_baseline_observation_station = {
 building_artifact_standard_parts_workshop = {
 	can_build = yes
 	base_buildtime = 180
-	icon = "building_artifact_relic_workshop"
+	icon = "building_artifact_standard_parts_workshop_painted"
 	category = manufacturing
 	building_sets = {
 		manufacturing

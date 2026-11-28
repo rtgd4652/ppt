@@ -1,0 +1,38 @@
+{
+  "batch": "painted_batch04",
+  "date": "2026-11-28",
+  "tool": "built-in image_gen",
+  "input_images": [],
+  "source_basis": [
+    "mod/localisation/simp_chinese/artifact_public_foundation_l_simp_chinese.yml:10-11",
+    "mod/localisation/simp_chinese/simple_leader_edict_l_simp_chinese.yml:431-432",
+    "docs/art/ART_STYLE_ANTI_PATTERNS.md"
+  ],
+  "design_note": "依据现有建筑用途作Mod原创视觉解释；不新增原作事实。标准件工坊与中央庭神器工坊为真实升级关系。",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "asset_id": "AP-UI-08-standard-parts",
+      "key": "building_artifact_standard_parts_workshop",
+      "title": "标准件工坊",
+      "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_standard_parts_workshop_painted",
+      "source": "sources/building_artifact_standard_parts_workshop_v1.png",
+      "tool_output_path": "C:/Users/Admin/.codex/generated_images/01a2208c-3ae4-7023-bbee-10c413cd59ce/exec-bac65fec-3fd2-438d-8903-79dc7021a1d8.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE production game building icon for a Chinese Stellaris mod, hand-painted anime city architectural miniature, square composition, genuinely transparent background. This is an original design, not a copy of a game building. Visual language of the existing project: a humane rebuilt modern city, pale grey masonry and ceramic panels, muted slate-blue roofs, steel structural framing, clear architectural volumes, a little warm window light and restrained cyan instrumentation. Three-quarter isometric view. One compact building complex filling 82-88% of a square canvas with safe clear margin all round. Designed to remain legible at 128x128 pixels: 3-5 broad primary masses, crisp outer silhouette, simplified small details, high clarity on a dark game UI. No text, labels, numbers, logos, watermark, icon border, circular badge, background scenery or characters. No palace, religious temple, crown, tarot cards, purple crystals, magical rings, floating debris or giant beam. Preserve true alpha around the object. Subject: an early-stage PUBLIC STANDARD PARTS WORKSHOP, a practical small low-rise civic industrial building. A single wide rectangular main workshop with TWO large stepped sawtooth blue-grey roof planes and a short pale side office forms a clear low asymmetric silhouette. Broad open front fabrication bay reveals a simple steel workbench/press and THREE large pale interchangeable manufactured blocks on an organized loading apron. Small exterior gantry anchored to the building, one modest amber work light, a few small cyan status panes. Physical metal and stone, believable columns and joinery. Prioritize a small urban workshop rather than a space fortress, warehouse farm or generic gear symbol. The machinery and standard blocks convey its manufacturing function. Clean painted shading and subtle textured brushwork, restrained contrast, no elaborate miniature clutter."
+    },
+    {
+      "asset_id": "AP-UI-08-relic-workshop",
+      "key": "building_artifact_relic_workshop",
+      "title": "中央庭神器工坊",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_relic_workshop",
+      "target_icon": "building_artifact_relic_workshop_painted",
+      "source": "sources/building_artifact_relic_workshop_v1.png",
+      "tool_output_path": "C:/Users/Admin/.codex/generated_images/01a2208c-3ae4-7023-bbee-10c413cd59ce/exec-15c34f5a-55db-4ece-88f6-7963145597b2.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE production game building icon for a Chinese Stellaris mod, hand-painted anime city architectural miniature, square composition, genuinely transparent background. This is an original design, not a copy of a game building. Visual language of the existing project: a humane rebuilt modern city, pale grey masonry and ceramic panels, muted slate-blue roofs, steel structural framing, clear architectural volumes, a little warm window light and restrained cyan instrumentation. Three-quarter isometric view. One compact building complex filling 82-88% of a square canvas with safe clear margin all round. Designed to remain legible at 128x128 pixels: 3-5 broad primary masses, crisp outer silhouette, simplified small details, high clarity on a dark game UI. No text, labels, numbers, logos, watermark, icon border, circular badge, background scenery or characters. No palace, religious temple, crown, tarot cards, purple crystals, magical rings, floating debris or giant beam. Preserve true alpha around the object. Subject: the ADVANCED CENTRAL COURT ARTIFACT WORKSHOP, upgraded from an ordinary standard-parts workshop to a civic engineering campus for controlled resonance-material processing. A compact U-shaped pale masonry complex with two low slate-blue-roofed wings and ONE taller rear fabrication hall. The hall has a distinctive arched steel-and-glass roof; an open front cutaway clearly exposes a solid rectangular precision press holding a small warm amber material billet between two restrained cyan contact clamps. The clamps are mounted to the machine and do not float. Broad unobstructed courtyard/loading apron with TWO large finished pale modular components. Windows and structural ribs sparse and broad. Same humane urban architectural family as an early city workshop, but visibly upgraded through its U footprint, taller glass-roofed rear hall and specialized central machine. Engineering structure is the main read; no magical spectacle, no sci-fi reactor orb, no sacred shrine. Clean painted shading and subtle textured brushwork, very sparse small detail."
+    }
+  ]
+}
