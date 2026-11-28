@@ -1,0 +1,13 @@
+# 公共工坊两级独立图标。母版与开发用纹理保存在本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_building_artifact_vein_mapping_station_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch08/building_artifact_vein_mapping_station_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_building_artifact_phase_mine_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch08/building_artifact_phase_mine_v1.dds"
+		alwaystransparent = yes
+	}
+}

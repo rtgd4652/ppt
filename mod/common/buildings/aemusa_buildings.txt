@@ -500,7 +500,7 @@ building_artifact_phase_mine = {
 	# R2a成为升级目标后仍允许按原科技直接建造，无需补研低级测绘。
 	can_build = yes
 	base_buildtime = 600
-	icon = building_artifact_phase_mine
+	icon = "building_artifact_phase_mine_painted"
 	category = resource
 	building_sets = { resource }
 

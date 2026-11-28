@@ -1,0 +1,66 @@
+{
+  "batch": "painted_batch08",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "building_artifact_vein_mapping_station",
+      "title": "矿脉测绘站",
+      "target_gfx": "GFX_building_artifact_vein_mapping_station_painted",
+      "definition": "mod/common/buildings/artifact_midgame_resource_buildings.txt",
+      "previous_icon": "building_artifact_phase_mine",
+      "source": "art/icons/painted_batch08/sources/building_artifact_vein_mapping_station_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch08/exports/building_artifact_vein_mapping_station_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch08/building_artifact_vein_mapping_station_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_vein_mapping_station"
+      ]
+    },
+    {
+      "key": "building_artifact_phase_mine",
+      "title": "相位矿脉稳定站",
+      "target_gfx": "GFX_building_artifact_phase_mine_painted",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "previous_icon": "building_artifact_phase_mine",
+      "source": "art/icons/painted_batch08/sources/building_artifact_phase_mine_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_batch08/exports/building_artifact_phase_mine_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch08/building_artifact_phase_mine_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "building_artifact_phase_mine"
+      ]
+    }
+  ]
+}

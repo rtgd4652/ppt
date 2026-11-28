@@ -1,0 +1,25 @@
+{
+  "batch": "painted_batch08",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "building_artifact_vein_mapping_station",
+      "title": "矿脉测绘站",
+      "definition": "mod/common/buildings/artifact_midgame_resource_buildings.txt",
+      "legacy_icon": "building_artifact_phase_mine",
+      "target_icon": "building_artifact_vein_mapping_station_painted",
+      "source": "sources/building_artifact_vein_mapping_station_v1.png",
+      "prompt": "Low asymmetric mineral vein survey station: squat dark navy silver armored survey cabin, one compact angled cyan rangefinder aimed downward tracing three turquoise geological contour lines across exposed slate rock on the same pedestal. A small amber instrumentation window. Broad compact silhouette. Original space industrial strategy game building icon. Square 1:1, centered fully isolated complete silhouette with clear margin on true transparent alpha, three-quarter isometric, cool silver alloy and navy, cyan functional lights, readable at 128 pixels, no backdrop, no text or labels."
+    },
+    {
+      "key": "building_artifact_phase_mine",
+      "title": "相位矿脉稳定站",
+      "definition": "mod/common/buildings/aemusa_buildings.txt",
+      "legacy_icon": "building_artifact_phase_mine",
+      "target_icon": "building_artifact_phase_mine_painted",
+      "source": "sources/building_artifact_phase_mine_v1.png",
+      "prompt": "Advanced phase mineral vein stabilization station: broad octagonal silver and dark navy mining gantry with two tall separated angular stabilizer pylons holding a visible cyan field over a dark exposed jagged ore seam at floor level, substantial mechanical extraction channel and an unmistakable dark fractured rock base. Original space industrial strategy game building icon. Square 1:1, centered fully isolated complete silhouette with clear margin on true transparent alpha, three-quarter isometric, cool silver alloy and navy, cyan functional lights, readable at 128 pixels, no backdrop, no text or labels."
+    }
+  ]
+}

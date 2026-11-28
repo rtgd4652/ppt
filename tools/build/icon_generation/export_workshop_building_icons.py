@@ -12,6 +12,7 @@ BATCHES = {
     'painted_batch05': ('artifact_civic_goods_building_icons.gfx', ('v1',)),
     'painted_batch06': ('artifact_phase_power_building_icons.gfx', ('v1',)),
     'painted_batch07': ('artifact_trade_building_icons.gfx', ('v1',)),
+    'painted_batch08': ('artifact_mineral_building_icons.gfx', ('v1',)),
 }
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk

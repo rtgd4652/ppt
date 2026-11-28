@@ -3,7 +3,7 @@
 building_artifact_vein_mapping_station = {
 	can_build = yes
 	base_buildtime = 300
-	icon = "building_artifact_phase_mine"
+	icon = "building_artifact_vein_mapping_station_painted"
 	category = resource
 	building_sets = {
 		resource
