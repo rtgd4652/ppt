@@ -1,4 +1,4 @@
-# 首批只管理一项首都工程和两名实际参与者；不读取个人转变资格。
+# 一项首都工程最多一名主导和一名协作者；丽可选择安或晏华协作，不读取个人转变资格。
 artifact_engineering_player = {
     ar_player = yes
     owner_main_species = { is_species_class = "ARTIFACT_USER" }
@@ -26,6 +26,20 @@ artifact_engineering_li_qualified = {
         has_country_flag = ar_li_record_ready
         has_country_flag = ar_li_risk
         has_country_flag = ar_li_cooldown
+    }
+}
+
+# 晏华的既有结论实际应用后才有工程协作资格；未结研判或冷却不重复占用。
+artifact_engineering_yanhua_qualified = {
+    any_owned_leader = {
+        has_leader_flag = cc_yanhua_unique
+        leader_class = official
+    }
+    has_country_flag = cc_analysis_finished
+    NOR = {
+        has_country_flag = cc_analysis_collecting
+        has_country_flag = cc_analysis_conclusion
+        has_country_flag = cc_analysis_cooldown
     }
 }
 
@@ -123,6 +137,15 @@ artifact_engineering_work_ready = {
         NOT = { has_country_flag = ae_eng_li_committed }
         artifact_engineering_li_qualified = yes
     }
+    # 晏华只能占丽主导时的一个协作位，不能与安同时贡献。
+    OR = {
+        NOT = { has_country_flag = ae_eng_yanhua_committed }
+        AND = {
+            has_country_flag = ae_eng_lead_li
+            NOT = { has_country_flag = ae_eng_an_committed }
+            artifact_engineering_yanhua_qualified = yes
+        }
+    }
 }
 
 # 在途自由协作先核对原项目和唯一主导；已付账本与目标不改变。
@@ -154,6 +177,7 @@ artifact_engineering_join_an_available = {
     artifact_engineering_collaboration_editable = yes
     has_country_flag = ae_eng_lead_li
     NOT = { has_country_flag = ae_eng_an_committed }
+    NOT = { has_country_flag = ae_eng_yanhua_committed }
     artifact_engineering_work_ready = yes
     artifact_engineering_an_qualified = yes
 }
@@ -191,4 +215,20 @@ artifact_engineering_takeover_li_available = {
     has_country_flag = ae_eng_li_committed
     artifact_engineering_an_qualified = no
     artifact_engineering_li_qualified = yes
+}
+
+artifact_engineering_join_yanhua_available = {
+    artifact_engineering_collaboration_editable = yes
+    has_country_flag = ae_eng_lead_li
+    NOR = {
+        has_country_flag = ae_eng_an_committed
+        has_country_flag = ae_eng_yanhua_committed
+    }
+    artifact_engineering_work_ready = yes
+    artifact_engineering_yanhua_qualified = yes
+}
+artifact_engineering_withdraw_yanhua_available = {
+    artifact_engineering_collaboration_editable = yes
+    has_country_flag = ae_eng_lead_li
+    has_country_flag = ae_eng_yanhua_committed
 }

@@ -24,6 +24,7 @@ artifact_engineering_clear_task = {
     remove_country_flag = ae_eng_lead_li
     remove_country_flag = ae_eng_an_committed
     remove_country_flag = ae_eng_li_committed
+    remove_country_flag = ae_eng_yanhua_committed
     set_variable = { which = ae_eng_monthly_work value = 0 }
 }
 
@@ -78,6 +79,11 @@ artifact_engineering_compute_work = {
             limit = { has_country_flag = ae_eng_an_committed }
             artifact_growth_read_an = yes
             set_variable = { which = ae_eng_support_factor value = ag_an_support }
+        }
+        else_if = {
+            limit = { has_country_flag = ae_eng_yanhua_committed }
+            artifact_growth_read_yanhua = yes
+            set_variable = { which = ae_eng_support_factor value = ag_yanhua_support }
         }
     }
     if = {
@@ -179,8 +185,13 @@ artifact_engineering_complete = {
             limit = { has_country_flag = ae_eng_li_committed }
             every_owned_leader = { limit = { has_leader_flag = ar_li_unique } add_experience = 200 }
         }
+        if = {
+            limit = { has_country_flag = ae_eng_yanhua_committed }
+            every_owned_leader = { limit = { has_leader_flag = cc_yanhua_unique } add_experience = 200 }
+        }
         remove_country_flag = ae_eng_an_committed
         remove_country_flag = ae_eng_li_committed
+        remove_country_flag = ae_eng_yanhua_committed
         log = "ENGINEERING|capital_workshop_completed"
         country_event = { id = artifact_engineering.20 }
     }
@@ -296,5 +307,36 @@ artifact_engineering_takeover_li = {
         set_country_flag = ae_eng_lead_li
         artifact_engineering_refresh = yes
         log = "ENGINEERING|collaboration_takeover_li"
+    }
+}
+
+# 丽沿用原型投入职责，晏华以已应用过的研判记录提供目标评估；不是固定搭档。
+artifact_engineering_start_li_yanhua = {
+    if = {
+        limit = {
+            artifact_engineering_start_available = yes
+            artifact_engineering_li_qualified = yes
+            artifact_engineering_yanhua_qualified = yes
+        }
+        set_country_flag = ae_eng_lead_li
+        set_country_flag = ae_eng_li_committed
+        set_country_flag = ae_eng_yanhua_committed
+        artifact_engineering_start_common = yes
+    }
+}
+artifact_engineering_join_yanhua = {
+    if = {
+        limit = { artifact_engineering_join_yanhua_available = yes }
+        set_country_flag = ae_eng_yanhua_committed
+        artifact_engineering_refresh = yes
+        log = "ENGINEERING|collaboration_join_yanhua"
+    }
+}
+artifact_engineering_withdraw_yanhua = {
+    if = {
+        limit = { artifact_engineering_withdraw_yanhua_available = yes }
+        remove_country_flag = ae_eng_yanhua_committed
+        artifact_engineering_refresh = yes
+        log = "ENGINEERING|collaboration_withdraw_yanhua"
     }
 }

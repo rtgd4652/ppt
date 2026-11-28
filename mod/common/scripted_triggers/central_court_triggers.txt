@@ -43,6 +43,7 @@ cc_analysis_idle = {
         has_country_flag = cc_analysis_collecting
         has_country_flag = cc_analysis_conclusion
         has_country_flag = cc_analysis_cooldown
+        has_country_flag = ae_eng_yanhua_committed # 工坊占用期间不另开个人研判。
     }
 }
 cc_analysis_start_available = {

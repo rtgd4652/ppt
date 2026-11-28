@@ -1,0 +1,13 @@
+# 既有模型预览派生的P03/F08独立科技图标；图片仅留本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_aemusa_fate_hull_interface"
+		texturefile = "gfx/interface/icons/aemusa_model_technology/amt01_fate_hull_diagonal.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_postcrisis_megastructure_engineering"
+		texturefile = "gfx/interface/icons/aemusa_model_technology/amt01_world_former.dds"
+		alwaystransparent = yes
+	}
+}

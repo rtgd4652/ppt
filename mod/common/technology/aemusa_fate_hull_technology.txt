@@ -5,7 +5,7 @@ tech_aemusa_fate_hull_interface = {
 	category = { voidcraft }
 	cost = 18000
 	weight = 100
-	icon = "tech_artifact_destiny_lord"
+	icon = "tech_aemusa_fate_hull_interface"
 	prerequisites = { "tech_aemusa_possibility_branch_modeling" }
 	potential = { aemusa_personal_research_eligible = yes }
 }

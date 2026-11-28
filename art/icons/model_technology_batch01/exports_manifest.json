@@ -1,0 +1,89 @@
+{
+  "batch": "model_technology_batch01",
+  "new_drawing_masters": 0,
+  "technology_targets": 2,
+  "local_derivatives_only": true,
+  "model_and_gameplay_changed": false,
+  "source_images_uploaded": false,
+  "assets": [
+    {
+      "asset_id": "ASSET-ICON-P03-HULL-001",
+      "title": "命运舰体接口",
+      "key": "tech_aemusa_fate_hull_interface",
+      "definition": "mod/common/technology/aemusa_fate_hull_technology.txt",
+      "previous_icon": "tech_artifact_destiny_lord",
+      "source": "art/models/aemusa_fate_escort_32/previews/hero.png",
+      "stem": "amt01_fate_hull_diagonal",
+      "source_snapshot": "amt01_fate_hull_source_v01.png",
+      "rotation_degrees": 25,
+      "previous_preview": "art/icons/model_technology_batch01/exports/amt01_fate_hull_128.png",
+      "preserved_source": "art/icons/model_technology_batch01/sources/amt01_fate_hull_source_v01.png",
+      "source_size": [
+        1280,
+        630
+      ],
+      "alpha_crop": [
+        130,
+        92,
+        1179,
+        490
+      ],
+      "fitted_size": [
+        116,
+        101
+      ],
+      "png": "art/icons/model_technology_batch01/exports/amt01_fate_hull_diagonal_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_model_technology/amt01_fate_hull_diagonal.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "target_gfx": "GFX_tech_aemusa_fate_hull_interface",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    },
+    {
+      "asset_id": "ASSET-ICON-F08-WORLDFORMER-001",
+      "title": "传承造境工程",
+      "key": "tech_artifact_postcrisis_megastructure_engineering",
+      "definition": "mod/common/technology/artifact_postcrisis_megastructure_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/world_former_batch01/sources/world_former_active_v01.png",
+      "stem": "amt01_world_former",
+      "preserved_source": "art/icons/model_technology_batch01/sources/amt01_world_former_source_v01.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "alpha_crop": [
+        77,
+        87,
+        472,
+        415
+      ],
+      "fitted_size": [
+        116,
+        96
+      ],
+      "png": "art/icons/model_technology_batch01/exports/amt01_world_former_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_model_technology/amt01_world_former.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "target_gfx": "GFX_tech_artifact_postcrisis_megastructure_engineering",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "runtime_status": "pending"
+    }
+  ]
+}
