@@ -2,7 +2,7 @@
 district_artifact_nexus = {
 	base_buildtime = 480
 	icon = district_city
-	overlay_icon = GFX_district_artifact_destiny_research
+	overlay_icon = GFX_district_artifact_nexus_painted
 	# 4.0+ 区划必须声明区划槽；复用城市区划槽，避免加载时报缺失并崩溃。
 	zone_slots = {
 		slot_city_government
@@ -39,7 +39,7 @@ district_artifact_nexus = {
 district_artifact_destiny_commons = {
 	base_buildtime = 600
 	icon = district_city
-	overlay_icon = GFX_district_artifact_destiny_fleet
+	overlay_icon = GFX_district_artifact_destiny_commons_painted
 	# 中央庭作为命运都市主区划，必须承载政府槽与城市建筑槽。
 	zone_slots = {
 		slot_city_government
@@ -80,7 +80,7 @@ district_artifact_destiny_commons = {
 district_artifact_destiny_industry = {
 	base_buildtime = 600
 	icon = district_industrial
-	overlay_icon = GFX_district_artifact_destiny_industry
+	overlay_icon = GFX_district_artifact_destiny_industry_painted
 	# 工业区划使用城市槽，保证新区划不会因缺少 zone_slots 触发硬错误。
 	zone_slots = {
 		slot_city_01
@@ -116,7 +116,7 @@ district_artifact_destiny_industry = {
 district_artifact_destiny_foundation = {
 	base_buildtime = 600
 	icon = district_generator
-	overlay_icon = GFX_district_artifact_destiny_foundation
+	overlay_icon = GFX_district_artifact_destiny_foundation_painted
 	# 基建区划使用资源槽，匹配能源与资源向建筑布局。
 	zone_slots = {
 		slot_energy
@@ -152,7 +152,7 @@ district_artifact_destiny_foundation = {
 district_artifact_destiny_bay_area = {
 	base_buildtime = 600
 	icon = district_generator
-	overlay_icon = GFX_district_artifact_destiny_foundation
+	overlay_icon = GFX_district_artifact_destiny_bay_area_painted
 	# 海湾区偏向港湾与物流，因此使用能源槽承载基础设施。
 	zone_slots = {
 		slot_energy
@@ -189,7 +189,7 @@ district_artifact_destiny_bay_area = {
 district_artifact_destiny_research = {
 	base_buildtime = 600
 	icon = district_polytechnic
-	overlay_icon = GFX_district_artifact_destiny_research
+	overlay_icon = GFX_district_artifact_destiny_research_painted
 	# 科研区划复用城市槽，给研究与学院建筑保留合法承载区。
 	zone_slots = {
 		slot_city_01
@@ -224,7 +224,7 @@ district_artifact_destiny_research = {
 district_artifact_destiny_maritime_research = {
 	base_buildtime = 600
 	icon = district_polytechnic
-	overlay_icon = GFX_district_artifact_destiny_research
+	overlay_icon = GFX_district_artifact_destiny_maritime_research_painted
 	# 海上研究所承载实验室与精炼设施，复用城市槽保持建筑兼容。
 	zone_slots = {
 		slot_city_01
@@ -261,7 +261,7 @@ district_artifact_destiny_maritime_research = {
 district_artifact_destiny_fleet = {
 	base_buildtime = 600
 	icon = district_city
-	overlay_icon = GFX_district_artifact_destiny_commons
+	overlay_icon = GFX_district_artifact_destiny_fleet_painted
 	# 东方古街保留日常生活与商业巡查，承载普通城市槽。
 	zone_slots = {
 		slot_city_01
@@ -300,7 +300,7 @@ district_artifact_destiny_fleet = {
 district_artifact_destiny_old_town = {
 	base_buildtime = 600
 	icon = district_city
-	overlay_icon = GFX_district_artifact_destiny_commons
+	overlay_icon = GFX_district_artifact_destiny_old_town_painted
 	# 旧城区是档案与遗址密集区，复用城市槽以承载文化设施。
 	zone_slots = {
 		slot_city_01

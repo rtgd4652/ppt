@@ -1,0 +1,83 @@
+{
+  "tool": "built-in image_gen",
+  "size": [
+    32,
+    32
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "district_artifact_nexus",
+      "title": "学园巡查区",
+      "prompt": "Original science fiction city district UI overlay emblem: campus lane, academy and small cyan patrol beacon. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-43f076ee-1a99-4eee-a2c7-371fe2117004.png",
+      "source": "sources/district_artifact_nexus_v1.png",
+      "preview": "exports/district_artifact_nexus_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_commons",
+      "title": "中央庭",
+      "prompt": "Original science fiction city district UI overlay emblem: symmetrical civic headquarters above a circular urban plaza. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-f93f66a6-fb8f-41ff-8a16-43a6168c90a8.png",
+      "source": "sources/district_artifact_destiny_commons_v1.png",
+      "preview": "exports/district_artifact_destiny_commons_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_industry",
+      "title": "中央城区",
+      "prompt": "Original science fiction city district UI overlay emblem: industrial blocks with orange alloy works and compact manufacturing modules. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-1329aa33-7d6f-47e6-8f63-9e4d599a9a15.png",
+      "source": "sources/district_artifact_destiny_industry_v1.png",
+      "preview": "exports/district_artifact_destiny_industry_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_foundation",
+      "title": "海湾侧城",
+      "prompt": "Original science fiction city district UI overlay emblem: terraced harbor resource district with silver depots and navy breakwater. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-8373f046-4eaf-44b1-bff7-b66ef23cdcaf.png",
+      "source": "sources/district_artifact_destiny_foundation_v1.png",
+      "preview": "exports/district_artifact_destiny_foundation_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_bay_area",
+      "title": "海湾区",
+      "prompt": "Original science fiction city district UI overlay emblem: curved commercial waterfront with two amber trade piers. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-210a4f38-4087-4dac-8161-3b48bffefa68.png",
+      "source": "sources/district_artifact_destiny_bay_area_v1.png",
+      "preview": "exports/district_artifact_destiny_bay_area_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_research",
+      "title": "高校学园",
+      "prompt": "Original science fiction city district UI overlay emblem: three interconnected academic laboratories around a cyan research courtyard. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-ba1c6e21-edfe-42e2-a7da-c24607eb9cff.png",
+      "source": "sources/district_artifact_destiny_research_v1.png",
+      "preview": "exports/district_artifact_destiny_research_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_maritime_research",
+      "title": "海上研究所",
+      "prompt": "Original science fiction city district UI overlay emblem: coastal floating laboratory with a cyan marine sensor. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-385a02b1-e894-4b96-b290-70e8e3d0d587.png",
+      "source": "sources/district_artifact_destiny_maritime_research_v1.png",
+      "preview": "exports/district_artifact_destiny_maritime_research_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_fleet",
+      "title": "东方古街",
+      "prompt": "Original 32px square transparent science fiction urban district overlay emblem, a traditional East Asian old commercial street in a futuristic city, exactly two low stepped tiled roof facades, one warm amber lantern above the lane, sparse cyan futuristic pavement guide inset; civilian heritage neighborhood, navy and brushed silver with amber, simple strong iconic isometric silhouette, clean generous transparent margin, no text, no scenery.",
+      "tool_output": "exec-f7471694-02c5-4c23-8046-564f1653b287.png",
+      "source": "sources/district_artifact_destiny_fleet_v1.png",
+      "preview": "exports/district_artifact_destiny_fleet_32.png"
+    },
+    {
+      "key": "district_artifact_destiny_old_town",
+      "title": "旧城区",
+      "prompt": "Original science fiction city district UI overlay emblem: tight low stepped stone city blocks with subdued amber windows and futuristic service accents. Highly simplified 2 or 3 forms readable at tiny size, silver and navy with selective cyan or amber, centered isolated isometric painted cutout, square true transparent RGBA with generous margin, no background or words.",
+      "tool_output": "exec-7b016151-46bc-4a55-a049-5214753d3ab8.png",
+      "source": "sources/district_artifact_destiny_old_town_v1.png",
+      "preview": "exports/district_artifact_destiny_old_town_32.png"
+    }
+  ]
+}

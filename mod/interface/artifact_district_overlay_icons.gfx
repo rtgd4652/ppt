@@ -1,0 +1,12 @@
+# 神器文明区划专属叠加图标。
+spriteTypes = {
+	spriteType = { name = "GFX_district_artifact_nexus_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_nexus_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_commons_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_commons_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_industry_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_industry_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_foundation_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_foundation_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_bay_area_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_bay_area_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_research_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_research_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_maritime_research_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_maritime_research_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_fleet_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_fleet_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_district_artifact_destiny_old_town_painted" texturefile = "gfx/interface/icons/aemusa_painted_districts/district_artifact_destiny_old_town_v1.dds" alwaystransparent = yes }
+}

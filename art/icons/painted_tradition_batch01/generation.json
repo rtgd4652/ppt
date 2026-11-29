@@ -1,6 +1,6 @@
 {
   "tool": "built-in image_gen",
-  "art_review_status": "draft_pending_human_review",
+  "art_review_status": "appearance_accepted",
   "runtime_status": "pending",
   "assets": [
     {
@@ -123,5 +123,6 @@
       "texture": "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_final_day_v1.dds",
       "tool_output": "exec-bf73209c-1673-433e-bd10-7b84d97c57d8.png"
     }
-  ]
+  ],
+  "appearance_feedback": "2026-11-29 用户回复“都批准，继续”。"
 }
