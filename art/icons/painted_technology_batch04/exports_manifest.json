@@ -1,0 +1,94 @@
+{
+  "batch": "painted_technology_batch04",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "tech_artifact_long_baseline_measurement",
+      "title": "长基线高维测量",
+      "target_gfx": "GFX_tech_artifact_long_baseline_measurement_painted",
+      "definition": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch04/sources/tech_artifact_long_baseline_measurement_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch04/exports/tech_artifact_long_baseline_measurement_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch04/tech_artifact_long_baseline_measurement_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_long_baseline_measurement"
+      ]
+    },
+    {
+      "key": "tech_artifact_phase_disturbance_warning",
+      "title": "相位扰动预警",
+      "target_gfx": "GFX_tech_artifact_phase_disturbance_warning_painted",
+      "definition": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch04/sources/tech_artifact_phase_disturbance_warning_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch04/exports/tech_artifact_phase_disturbance_warning_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch04/tech_artifact_phase_disturbance_warning_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_phase_disturbance_warning"
+      ]
+    },
+    {
+      "key": "tech_artifact_orbital_coordination",
+      "title": "轨道协同工程",
+      "target_gfx": "GFX_tech_artifact_orbital_coordination_painted",
+      "definition": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch04/sources/tech_artifact_orbital_coordination_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch04/exports/tech_artifact_orbital_coordination_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch04/tech_artifact_orbital_coordination_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_orbital_coordination"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 # 实现：唯一阵列及其国家收益由artifact_midgame_sensing_buildings管理；科技本身不扫描目标或预测事件。
 tech_artifact_long_baseline_measurement = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_long_baseline_measurement_painted"
 	cost = 3000
 	tier = 3
 	category = {
@@ -26,7 +26,7 @@ tech_artifact_long_baseline_measurement = {
 # 实现：读取真实阵列与同星轨道接口；当前能力是传感、航道探知及隐形探测，不承担专属危机事件预报。
 tech_artifact_phase_disturbance_warning = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_phase_disturbance_warning_painted"
 	cost = 3600
 	tier = 3
 	category = {
@@ -47,7 +47,7 @@ tech_artifact_phase_disturbance_warning = {
 # 实现：接口占用星港建筑槽；同星阵列、拥有者与控制条件在artifact_midgame_sensing模块读取，不新增行星建筑。
 tech_artifact_orbital_coordination = {
 	area = engineering
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_orbital_coordination_painted"
 	cost = 3000
 	tier = 3
 	category = {

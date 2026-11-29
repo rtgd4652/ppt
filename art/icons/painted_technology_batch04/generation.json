@@ -1,0 +1,37 @@
+{
+  "batch": "painted_technology_batch04",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "tech_artifact_long_baseline_measurement",
+      "title": "长基线高维测量",
+      "definition": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_long_baseline_measurement_painted",
+      "source": "sources/tech_artifact_long_baseline_measurement_v1.png",
+      "prompt": "Original sci-fi strategy research icon, two separated broad flat phased-array receiver panels, diagonally opposed at different heights, a thin long cyan measurement baseline directly links them and a tiny correlation node marks its midpoint. Isometric painted realistic hard-surface technology closeup, navy and brushed silver alloys, cyan functional lights, strong visual contrast and clear distinct silhouette at 128 pixels. True transparent square RGBA, isolated centered complete cutout with clear margins, no words or scenery.",
+      "tool_output": "exec-5cf74d35-ce40-40ed-8d39-0b098aa60bc4.png"
+    },
+    {
+      "key": "tech_artifact_phase_disturbance_warning",
+      "title": "相位扰动预警",
+      "definition": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_phase_disturbance_warning_painted",
+      "source": "sources/tech_artifact_phase_disturbance_warning_v1.png",
+      "prompt": "Original sci-fi strategy research icon, a compact silver detector sweeps a cyan plane intersected by a sharp amber discontinuity, one prominent physical amber warning wedge illuminates above the instrument. Isometric painted realistic hard-surface technology closeup, navy and brushed silver alloys, cyan functional lights, strong visual contrast and clear distinct silhouette at 128 pixels. True transparent square RGBA, isolated centered complete cutout with clear margins, no words or scenery.",
+      "tool_output": "exec-e612130a-a999-4162-bf07-9bf88e736207.png"
+    },
+    {
+      "key": "tech_artifact_orbital_coordination",
+      "title": "轨道协同工程",
+      "definition": "mod/common/technology/artifact_midgame_sensing_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_orbital_coordination_painted",
+      "source": "sources/tech_artifact_orbital_coordination_v1.png",
+      "prompt": "Original sci-fi strategy research icon, a small silver orbital sensor relay above a partial solid planetary limb with a tiny surface receiver marker, two clear narrow cyan synchronized links bridge orbit and surface. Isometric painted realistic hard-surface technology closeup, navy and brushed silver alloys, cyan functional lights, strong visual contrast and clear distinct silhouette at 128 pixels. True transparent square RGBA, isolated centered complete cutout with clear margins, no words or scenery.",
+      "tool_output": "exec-b6dfaae3-cc52-477d-91ba-4e4822898bf4.png"
+    }
+  ]
+}
