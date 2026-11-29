@@ -5,7 +5,7 @@
 # 实现：只解锁原槽建筑升级；产能取决于实际岗位就业，新增维护写在高级建筑中，不提供额外全国乘区。
 tech_artifact_manufacturing_quality_control = {
 	area = engineering
-	icon = "tech_artifact_resonance_manufacturing"
+	icon = "tech_artifact_manufacturing_quality_control_painted"
 	cost = 10000
 	tier = 4
 	category = { materials }
@@ -31,7 +31,7 @@ tech_artifact_distributed_supply_storage = {
 # 实现：civil_supply保存互斥配方；调整90日期间使用基础配方，三种优先产物不能同时获得满额收益。
 tech_artifact_directed_resonance_refining = {
 	area = engineering
-	icon = "tech_artifact_rare_resonance"
+	icon = "tech_artifact_directed_resonance_refining_painted"
 	cost = 18000
 	tier = 5
 	category = { materials }

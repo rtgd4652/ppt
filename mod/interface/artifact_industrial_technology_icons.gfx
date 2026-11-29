@@ -1,0 +1,33 @@
+# 公共工业科技图标。母版与开发用纹理保存在本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_artifact_resonance_manufacturing_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_resonance_manufacturing_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_manufacturing_quality_control_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_manufacturing_quality_control_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_rare_resonance_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_rare_resonance_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_directed_resonance_refining_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_directed_resonance_refining_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_precision_vein_mapping_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_precision_vein_mapping_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_phase_extraction_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_phase_extraction_v1.dds"
+		alwaystransparent = yes
+	}
+}

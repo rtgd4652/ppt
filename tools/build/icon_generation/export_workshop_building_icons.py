@@ -14,6 +14,7 @@ BATCHES = {
     'painted_batch07': ('artifact_trade_building_icons.gfx', ('v1',)),
     'painted_batch08': ('artifact_mineral_building_icons.gfx', ('v1',)),
     'painted_batch09': ('artifact_remaining_building_icons.gfx', ('v1',)),
+    'painted_technology_batch01': ('artifact_industrial_technology_icons.gfx', ('v1',)),
 }
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk
@@ -38,7 +39,7 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pillow-dir', type=Path)
-    parser.add_argument('--batch', choices=BATCHES, default='painted_batch04', help='选择要导出的两级建筑')
+    parser.add_argument('--batch', choices=BATCHES, default='painted_batch04', help='选择要导出的图标批次')
     parser.add_argument('--revision', help='默认接入所选批次的最新版本')
     args = parser.parse_args()
     registration, versions = BATCHES[args.batch]
@@ -114,7 +115,8 @@ def main():
             assert not any(e.key == 'name' and e.value in names
                            for e, _ in walk(parse(path.read_text(encoding='utf-8-sig')))), path
     # 全部预检完成后才写出，避免某一素材冲突时已改了一半接线。
-    gfx_text = ('# 公共工坊两级独立图标。母版与开发用纹理保存在本机。\n'
+    comment = '# 公共工业科技图标。母版与开发用纹理保存在本机。\n' if args.batch == 'painted_technology_batch01' else '# 公共工坊两级独立图标。母版与开发用纹理保存在本机。\n'
+    gfx_text = (comment +
                 'spriteTypes = {\n' + '\n'.join(sprites) + '\n}\n')
     if gfx.exists():
         # 仅允许切换这两项已知版本；有外部接线变更则停止，图片仍禁止覆盖。
@@ -153,7 +155,7 @@ def main():
         batch=args.batch, revision=revision, gameplay_unchanged=True, unrelated_icons_unchanged=True,
         format='DDS uncompressed RGBA8', runtime_status='pending', assets=results),
         ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(f'{args.batch}：{len(results)}张128像素RGBA图标，DDS回读与建筑引用核对通过。')
+    print(f'{args.batch}：{len(results)}张128像素RGBA图标，DDS回读与图标引用核对通过。')
 
 
 if __name__ == '__main__':

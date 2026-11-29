@@ -5,7 +5,7 @@
 # 实现：建筑条件检查当地采矿开发；本节点不创建矿脉或自动解锁B04，既有升级链保持。
 tech_artifact_precision_vein_mapping = {
 	area = engineering
-	icon = "tech_artifact_phase_extraction"
+	icon = "tech_artifact_precision_vein_mapping_painted"
 	cost = 1200
 	tier = 2
 	category = {

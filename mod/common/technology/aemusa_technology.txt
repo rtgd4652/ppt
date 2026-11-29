@@ -94,7 +94,7 @@ tech_artifact_tarot_economy = {
 # 工程语义：标准化对象是普通材料、构件与制造设备；可扩展产线属于工程设定，不增加自动扩厂、资源复制或神器量产机制。
 tech_artifact_resonance_manufacturing = {
 	area = engineering
-	icon = tech_artifact_resonance_manufacturing
+	icon = "tech_artifact_resonance_manufacturing_painted"
 	cost = 8000
 	tier = 3
 	category = { materials }
@@ -174,7 +174,7 @@ tech_artifact_phase_energy = {
 # 实现：稳定站沿既有矿业建筑链接续；country_resource_max_add保持10000，不因文字调整改变旧档容量。
 tech_artifact_phase_extraction = {
 	area = engineering
-	icon = tech_artifact_phase_extraction
+	icon = "tech_artifact_phase_extraction_painted"
 	cost = 14000
 	tier = 4
 	category = { materials }
@@ -231,7 +231,7 @@ tech_artifact_civic_industry = {
 # 实现：精炼岗位承担三种资源的实际生产与维护；科技只解锁设施，定向配方由B13另行开放。
 tech_artifact_rare_resonance = {
 	area = engineering
-	icon = tech_artifact_rare_resonance
+	icon = "tech_artifact_rare_resonance_painted"
 	cost = 18000
 	tier = 4
 	category = { materials }

@@ -1,0 +1,178 @@
+{
+  "batch": "painted_technology_batch01",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "tech_artifact_resonance_manufacturing",
+      "title": "共鸣制造体系",
+      "target_gfx": "GFX_tech_artifact_resonance_manufacturing_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch01/sources/tech_artifact_resonance_manufacturing_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch01/exports/tech_artifact_resonance_manufacturing_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_resonance_manufacturing_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_resonance_manufacturing"
+      ]
+    },
+    {
+      "key": "tech_artifact_manufacturing_quality_control",
+      "title": "共鸣精密制造",
+      "target_gfx": "GFX_tech_artifact_manufacturing_quality_control_painted",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch01/sources/tech_artifact_manufacturing_quality_control_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch01/exports/tech_artifact_manufacturing_quality_control_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_manufacturing_quality_control_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_manufacturing_quality_control"
+      ]
+    },
+    {
+      "key": "tech_artifact_rare_resonance",
+      "title": "稀有共鸣精炼",
+      "target_gfx": "GFX_tech_artifact_rare_resonance_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_rare_resonance",
+      "source": "art/icons/painted_technology_batch01/sources/tech_artifact_rare_resonance_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch01/exports/tech_artifact_rare_resonance_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_rare_resonance_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_rare_resonance"
+      ]
+    },
+    {
+      "key": "tech_artifact_directed_resonance_refining",
+      "title": "定向共鸣精炼",
+      "target_gfx": "GFX_tech_artifact_directed_resonance_refining_painted",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "previous_icon": "tech_artifact_rare_resonance",
+      "source": "art/icons/painted_technology_batch01/sources/tech_artifact_directed_resonance_refining_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch01/exports/tech_artifact_directed_resonance_refining_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_directed_resonance_refining_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_directed_resonance_refining"
+      ]
+    },
+    {
+      "key": "tech_artifact_precision_vein_mapping",
+      "title": "精准矿脉测绘",
+      "target_gfx": "GFX_tech_artifact_precision_vein_mapping_painted",
+      "definition": "mod/common/technology/artifact_midgame_resource_technology.txt",
+      "previous_icon": "tech_artifact_phase_extraction",
+      "source": "art/icons/painted_technology_batch01/sources/tech_artifact_precision_vein_mapping_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch01/exports/tech_artifact_precision_vein_mapping_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_precision_vein_mapping_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_precision_vein_mapping"
+      ]
+    },
+    {
+      "key": "tech_artifact_phase_extraction",
+      "title": "相位矿脉采掘",
+      "target_gfx": "GFX_tech_artifact_phase_extraction_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_phase_extraction",
+      "source": "art/icons/painted_technology_batch01/sources/tech_artifact_phase_extraction_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch01/exports/tech_artifact_phase_extraction_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch01/tech_artifact_phase_extraction_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_phase_extraction"
+      ]
+    }
+  ]
+}

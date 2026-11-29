@@ -1,0 +1,67 @@
+{
+  "batch": "painted_technology_batch01",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "tech_artifact_resonance_manufacturing",
+      "title": "共鸣制造体系",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_resonance_manufacturing_painted",
+      "source": "sources/tech_artifact_resonance_manufacturing_v1.png",
+      "prompt": "One original public engineering research icon for a sci-fi strategy game. Depict molten silver alloy flowing in a short amber stream into two ingot molds held stable by opposed cyan resonance emitters. One isolated close-up of apparatus and process, no buildings, no text or scenery. Dark navy and finely brushed silver engineering hardware, selective cyan lights, strong focal silhouette, readable at 128 pixels, painted hard surface. Square 1:1 true transparent RGBA, centered complete subject with clear generous margin.",
+      "tool_output": "exec-5075ac33-795d-4b96-973f-5c4ac2bc5ffb.png"
+    },
+    {
+      "key": "tech_artifact_manufacturing_quality_control",
+      "title": "共鸣精密制造",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_manufacturing_quality_control_painted",
+      "source": "sources/tech_artifact_manufacturing_quality_control_v1.png",
+      "prompt": "One original public engineering research icon for a sci-fi strategy game. Depict a finished machined silver alloy coupling between two aligned precision dies, fine cyan metrology beams check its narrow tolerances. One isolated close-up of apparatus and process, no buildings, no text or scenery. Dark navy and finely brushed silver engineering hardware, selective cyan lights, strong focal silhouette, readable at 128 pixels, painted hard surface. Square 1:1 true transparent RGBA, centered complete subject with clear generous margin.",
+      "tool_output": "exec-02d4b794-f5fb-428a-b3ca-f6e3e500ee2a.png"
+    },
+    {
+      "key": "tech_artifact_rare_resonance",
+      "title": "稀有共鸣精炼",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_rare_resonance",
+      "target_icon": "tech_artifact_rare_resonance_painted",
+      "source": "sources/tech_artifact_rare_resonance_v1.png",
+      "prompt": "One original public engineering research icon for a sci-fi strategy game. Depict one cutaway separation cell feeding three distinct outputs: amber motes in vial, violet crystal in vial, teal gas in vial. One isolated close-up of apparatus and process, no buildings, no text or scenery. Dark navy and finely brushed silver engineering hardware, selective cyan lights, strong focal silhouette, readable at 128 pixels, painted hard surface. Square 1:1 true transparent RGBA, centered complete subject with clear generous margin.",
+      "tool_output": "exec-926aac6b-5aff-40d8-b9b5-833ce2fb0537.png"
+    },
+    {
+      "key": "tech_artifact_directed_resonance_refining",
+      "title": "定向共鸣精炼",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "legacy_icon": "tech_artifact_rare_resonance",
+      "target_icon": "tech_artifact_directed_resonance_refining_painted",
+      "source": "sources/tech_artifact_directed_resonance_refining_v1.png",
+      "prompt": "One original public engineering research icon for a sci-fi strategy game. Depict one clear selector manifold with three possible outlet tubes, ONLY one brightly active cyan branch feeding a single prominent violet crystal collection chamber, other branches visibly dim. One isolated close-up of apparatus and process, no buildings, no text or scenery. Dark navy and finely brushed silver engineering hardware, selective cyan lights, strong focal silhouette, readable at 128 pixels, painted hard surface. Square 1:1 true transparent RGBA, centered complete subject with clear generous margin.",
+      "tool_output": "exec-e524e6c1-412d-430d-ab43-e91572cdfa93.png"
+    },
+    {
+      "key": "tech_artifact_precision_vein_mapping",
+      "title": "精准矿脉测绘",
+      "definition": "mod/common/technology/artifact_midgame_resource_technology.txt",
+      "legacy_icon": "tech_artifact_phase_extraction",
+      "target_icon": "tech_artifact_precision_vein_mapping_painted",
+      "source": "sources/tech_artifact_precision_vein_mapping_v1.png",
+      "prompt": "One original public engineering research icon for a sci-fi strategy game. Depict cutaway geological core with layered rock and branching orange ore traces, a compact dark probe casts three narrow cyan scanning slices through the rock. One isolated close-up of apparatus and process, no buildings, no text or scenery. Dark navy and finely brushed silver engineering hardware, selective cyan lights, strong focal silhouette, readable at 128 pixels, painted hard surface. Square 1:1 true transparent RGBA, centered complete subject with clear generous margin.",
+      "tool_output": "exec-d7975d6d-5c39-4a6b-b00b-3f59ee0d9049.png"
+    },
+    {
+      "key": "tech_artifact_phase_extraction",
+      "title": "相位矿脉采掘",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_phase_extraction",
+      "target_icon": "tech_artifact_phase_extraction_painted",
+      "source": "sources/tech_artifact_phase_extraction_v1.png",
+      "prompt": "One original public engineering research icon for a sci-fi strategy game. Depict two silver phase stabilizer clamps hold a fractured dark ore seam in a narrow cyan field, a solid ore fragment is extracted along one short magnetic rail. One isolated close-up of apparatus and process, no buildings, no text or scenery. Dark navy and finely brushed silver engineering hardware, selective cyan lights, strong focal silhouette, readable at 128 pixels, painted hard surface. Square 1:1 true transparent RGBA, centered complete subject with clear generous margin.",
+      "tool_output": "exec-b6d5d1bc-f2b5-4299-9965-55ea146aabff.png"
+    }
+  ]
+}
