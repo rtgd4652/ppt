@@ -7,7 +7,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_tech_artifact_strategic_engineering_supply_painted"
-		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_strategic_engineering_supply_v1.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_strategic_engineering_supply_v2.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {

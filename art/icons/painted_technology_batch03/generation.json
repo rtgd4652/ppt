@@ -19,9 +19,15 @@
       "definition": "mod/common/technology/artifact_strategic_supply_technology.txt",
       "legacy_icon": "tech_artifact_resonance_manufacturing",
       "target_icon": "tech_artifact_strategic_engineering_supply_painted",
-      "source": "sources/tech_artifact_strategic_engineering_supply_v1.png",
-      "prompt": "Original sci-fi strategy research icon, depict four orange sealed modular supply blocks slot into one large silver engineering pallet with blue locking clamps. Isometric realistic painted hard-surface, dark navy and silver alloys, isolated compact apparatus and legible 128px silhouette. Square true transparent RGBA with clear margins, no words, scenery, buildings or background.",
-      "tool_output": "exec-ebf2f41d-738f-4221-8fd3-1c9580a4d9a5.png"
+      "source": "sources/tech_artifact_strategic_engineering_supply_v2.png",
+      "prompt": "Redesign this specific Stellaris technology icon for strategic engineering supply. Replace the passive orange crate pallet with a dramatic compact aerospace orbital staging apparatus: three DIFFERENT engineered modules (silver structural wedge, navy cylindrical power coupler, small copper composite cartridge) visibly floating just above a split hexagonal docking cradle, cyan magnetic alignment lines guide them into one luminous central locking collar. Strong distinctive triangular composition, recognizable clear gaps at 128 px, silver and navy with restrained amber, science fiction modular engineering tech, painterly isometric hard surface. No stacks of boxes, warehouse, backdrop, text, floor shadows or stars. One whole centered isolated silhouette with generous margins, square true transparent alpha.",
+      "tool_output": "exec-ca35f121-d15c-4e6c-acc2-a7e56ec476ac.png",
+      "previous_version": {
+        "source": "sources/tech_artifact_strategic_engineering_supply_v1.png",
+        "prompt": "Original sci-fi strategy research icon, depict four orange sealed modular supply blocks slot into one large silver engineering pallet with blue locking clamps. Isometric realistic painted hard-surface, dark navy and silver alloys, isolated compact apparatus and legible 128px silhouette. Square true transparent RGBA with clear margins, no words, scenery, buildings or background.",
+        "tool_output": "exec-ebf2f41d-738f-4221-8fd3-1c9580a4d9a5.png"
+      },
+      "revision": "v2"
     },
     {
       "key": "tech_artifact_baseline_observation_calibration",

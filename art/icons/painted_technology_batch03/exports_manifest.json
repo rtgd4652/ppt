@@ -40,13 +40,13 @@
       "target_gfx": "GFX_tech_artifact_strategic_engineering_supply_painted",
       "definition": "mod/common/technology/artifact_strategic_supply_technology.txt",
       "previous_icon": "tech_artifact_resonance_manufacturing",
-      "source": "art/icons/painted_technology_batch03/sources/tech_artifact_strategic_engineering_supply_v1.png",
+      "source": "art/icons/painted_technology_batch03/sources/tech_artifact_strategic_engineering_supply_v2.png",
       "source_size": [
         1254,
         1254
       ],
-      "source_png": "art/icons/painted_technology_batch03/exports/tech_artifact_strategic_engineering_supply_128.png",
-      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_strategic_engineering_supply_v1.dds",
+      "source_png": "art/icons/painted_technology_batch03/exports/tech_artifact_strategic_engineering_supply_v2_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_strategic_engineering_supply_v2.dds",
       "size": [
         128,
         128
