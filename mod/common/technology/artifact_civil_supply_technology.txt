@@ -18,7 +18,7 @@ tech_artifact_manufacturing_quality_control = {
 # 实现：库存为acs_supply_reserved与原拥有者记录；预留逐项扣500矿物、100合金，退款与交付由civil_supply效果处理。
 tech_artifact_distributed_supply_storage = {
 	area = society
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_distributed_supply_storage_painted"
 	cost = 1500
 	tier = 2
 	category = { statecraft }

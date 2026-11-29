@@ -27,7 +27,7 @@ tech_artifact_multi_source_comparison = {
 # 实现：供能岗位消耗消费品、试验站持续消耗合金；高阶反应堆保留B03资格，不能由本科技直接取得。
 tech_artifact_low_loss_phase_transmission = {
 	area = physics
-	icon = "tech_artifact_phase_energy"
+	icon = "tech_artifact_low_loss_phase_transmission_painted"
 	cost = 3000
 	tier = 3
 	category = {

@@ -1,0 +1,47 @@
+{
+  "batch": "painted_technology_batch02",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "tech_artifact_low_loss_phase_transmission",
+      "title": "低损耗相位传输",
+      "definition": "mod/common/technology/artifact_midgame_observation_energy_technology.txt",
+      "legacy_icon": "tech_artifact_phase_energy",
+      "target_icon": "tech_artifact_low_loss_phase_transmission_painted",
+      "source": "sources/tech_artifact_low_loss_phase_transmission_v1.png",
+      "prompt": "Original sci-fi strategy game research icon, close-up apparatus depicting two aligned compact phase couplers transmitting one thin uninterrupted cyan beam across a short isolated gap. Square 1:1 genuine alpha transparent background, one compact centered isolated cutout with margins, no scenery buildings labels arrows or words. Isometric painterly hard-surface, brushed silver and dark navy hardware, restrained cyan and amber lights, distinct silhouette readable at 128 pixels.",
+      "tool_output": "exec-1a2ff754-f3ce-4549-a586-30a23532accf.png"
+    },
+    {
+      "key": "tech_artifact_phase_energy",
+      "title": "相位能源网",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_phase_energy",
+      "target_icon": "tech_artifact_phase_energy_painted",
+      "source": "sources/tech_artifact_phase_energy_v1.png",
+      "prompt": "Original sci-fi strategy game research icon, close-up apparatus depicting a compact phase converter core feeding three visibly branching insulated cyan power buses, establishing a network topology. Square 1:1 genuine alpha transparent background, one compact centered isolated cutout with margins, no scenery buildings labels arrows or words. Isometric painterly hard-surface, brushed silver and dark navy hardware, restrained cyan and amber lights, distinct silhouette readable at 128 pixels.",
+      "tool_output": "exec-9125011a-5893-4acc-b5ca-d6c73a90477b.png"
+    },
+    {
+      "key": "tech_artifact_distributed_supply_storage",
+      "title": "分布式配给仓储",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_distributed_supply_storage_painted",
+      "source": "sources/tech_artifact_distributed_supply_storage_v1.png",
+      "prompt": "Original sci-fi strategy game research icon, close-up apparatus depicting three separated low storage trays joined by a branching distribution track, one distinct copper-orange sealed resource pack reserved in a highlighted slot. Square 1:1 genuine alpha transparent background, one compact centered isolated cutout with margins, no scenery buildings labels arrows or words. Isometric painterly hard-surface, brushed silver and dark navy hardware, restrained cyan and amber lights, distinct silhouette readable at 128 pixels.",
+      "tool_output": "exec-ea751d1d-30be-4323-ae7e-f031249cbd75.png"
+    },
+    {
+      "key": "tech_artifact_byproduct_recycling",
+      "title": "副产物闭环利用",
+      "definition": "mod/common/technology/artifact_midgame_resource_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_byproduct_recycling_painted",
+      "source": "sources/tech_artifact_byproduct_recycling_v1.png",
+      "prompt": "Original sci-fi strategy game research icon, close-up apparatus depicting closed triangular processing loop, dark offcuts enter a compact sorting cell and emerge as one consolidated reusable silver block. Square 1:1 genuine alpha transparent background, one compact centered isolated cutout with margins, no scenery buildings labels arrows or words. Isometric painterly hard-surface, brushed silver and dark navy hardware, restrained cyan and amber lights, distinct silhouette readable at 128 pixels.",
+      "tool_output": "exec-7e2caeee-82bc-4255-997e-806d08f19d9d.png"
+    }
+  ]
+}

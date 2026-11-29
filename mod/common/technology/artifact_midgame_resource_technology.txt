@@ -26,7 +26,7 @@ tech_artifact_precision_vein_mapping = {
 # 实现：资源由artifact_midgame_resource_jobs持续结算；有效产业来源约束回收岗位，不由事件返还已支付工程费用。
 tech_artifact_byproduct_recycling = {
 	area = engineering
-	icon = "tech_artifact_resonance_manufacturing"
+	icon = "tech_artifact_byproduct_recycling_painted"
 	cost = 3000
 	tier = 3
 	category = {

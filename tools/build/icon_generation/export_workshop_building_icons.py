@@ -15,6 +15,7 @@ BATCHES = {
     'painted_batch08': ('artifact_mineral_building_icons.gfx', ('v1',)),
     'painted_batch09': ('artifact_remaining_building_icons.gfx', ('v1',)),
     'painted_technology_batch01': ('artifact_industrial_technology_icons.gfx', ('v1',)),
+    'painted_technology_batch02': ('artifact_energy_supply_technology_icons.gfx', ('v1',)),
 }
 sys.path.insert(0, str(ROOT / 'tools/validation'))
 from check_mod import parse, scalar, walk
@@ -115,7 +116,10 @@ def main():
             assert not any(e.key == 'name' and e.value in names
                            for e, _ in walk(parse(path.read_text(encoding='utf-8-sig')))), path
     # 全部预检完成后才写出，避免某一素材冲突时已改了一半接线。
-    comment = '# 公共工业科技图标。母版与开发用纹理保存在本机。\n' if args.batch == 'painted_technology_batch01' else '# 公共工坊两级独立图标。母版与开发用纹理保存在本机。\n'
+    if args.batch.startswith('painted_technology_'):
+        comment = '# 公共工业科技图标。母版与开发用纹理保存在本机。\n'
+    else:
+        comment = '# 公共工坊两级独立图标。母版与开发用纹理保存在本机。\n'
     gfx_text = (comment +
                 'spriteTypes = {\n' + '\n'.join(sprites) + '\n}\n')
     if gfx.exists():

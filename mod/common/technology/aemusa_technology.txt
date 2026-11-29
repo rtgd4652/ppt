@@ -155,7 +155,7 @@ tech_artifact_destiny_economy = {
 # 实现：能源网及相位供能源自本Mod工程设计；仓储由科技modifier提供，设施负责能源产出，不把幻力或黑核定义为能源点。
 tech_artifact_phase_energy = {
 	area = physics
-	icon = tech_artifact_phase_energy
+	icon = "tech_artifact_phase_energy_painted"
 	cost = 14000
 	tier = 4
 	category = { field_manipulation }

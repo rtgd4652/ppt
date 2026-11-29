@@ -1,0 +1,122 @@
+{
+  "batch": "painted_technology_batch02",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "tech_artifact_low_loss_phase_transmission",
+      "title": "低损耗相位传输",
+      "target_gfx": "GFX_tech_artifact_low_loss_phase_transmission_painted",
+      "definition": "mod/common/technology/artifact_midgame_observation_energy_technology.txt",
+      "previous_icon": "tech_artifact_phase_energy",
+      "source": "art/icons/painted_technology_batch02/sources/tech_artifact_low_loss_phase_transmission_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch02/exports/tech_artifact_low_loss_phase_transmission_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch02/tech_artifact_low_loss_phase_transmission_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_low_loss_phase_transmission"
+      ]
+    },
+    {
+      "key": "tech_artifact_phase_energy",
+      "title": "相位能源网",
+      "target_gfx": "GFX_tech_artifact_phase_energy_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_phase_energy",
+      "source": "art/icons/painted_technology_batch02/sources/tech_artifact_phase_energy_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch02/exports/tech_artifact_phase_energy_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch02/tech_artifact_phase_energy_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_phase_energy"
+      ]
+    },
+    {
+      "key": "tech_artifact_distributed_supply_storage",
+      "title": "分布式配给仓储",
+      "target_gfx": "GFX_tech_artifact_distributed_supply_storage_painted",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch02/sources/tech_artifact_distributed_supply_storage_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch02/exports/tech_artifact_distributed_supply_storage_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch02/tech_artifact_distributed_supply_storage_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_distributed_supply_storage"
+      ]
+    },
+    {
+      "key": "tech_artifact_byproduct_recycling",
+      "title": "副产物闭环利用",
+      "target_gfx": "GFX_tech_artifact_byproduct_recycling_painted",
+      "definition": "mod/common/technology/artifact_midgame_resource_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch02/sources/tech_artifact_byproduct_recycling_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch02/exports/tech_artifact_byproduct_recycling_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch02/tech_artifact_byproduct_recycling_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_byproduct_recycling"
+      ]
+    }
+  ]
+}
