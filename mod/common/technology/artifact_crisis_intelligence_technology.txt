@@ -2,7 +2,7 @@
 # common_crisis_contact是路线设计概念，实际映射见本包contacted接口。
 tech_artifact_crisis_signal_identification = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_crisis_signal_identification_painted"
 	cost = 30000
 	tier = 5
 	category = { computing }

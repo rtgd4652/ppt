@@ -31,7 +31,7 @@ tech_artifact_stable_rule_interface = {
 # 实现：civil_supply记录部署窗口和原拥有者；建筑提供−20%轰炸伤害，运行条件必须允许轰炸，不能套用启动时的无轰炸限制。
 tech_artifact_rule_anchoring_engineering = {
 	area = physics
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_rule_anchoring_engineering_painted"
 	cost = 6800
 	tier = 4
 	category = { field_manipulation }

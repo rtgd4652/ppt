@@ -5,7 +5,7 @@
 # 实现：射程、追踪与冷却写在artifact_midgame_military_components，科技无全局射程加成。
 tech_artifact_long_range_phase_projection = {
 	area = physics
-	icon = "tech_artifact_user_combat_doctrine"
+	icon = "tech_artifact_long_range_phase_projection_painted"
 	cost = 8000
 	tier = 4
 	category = { particles }
@@ -18,7 +18,7 @@ tech_artifact_long_range_phase_projection = {
 # 实现：护盾读取D09，复合装甲同时读取D09和D15；双前置在组件层核对，不改写D09科技树依赖。
 tech_artifact_layered_phase_defense = {
 	area = physics
-	icon = "tech_artifact_relic_fabrication"
+	icon = "tech_artifact_layered_phase_defense_painted"
 	cost = 8000
 	tier = 4
 	category = { field_manipulation }
@@ -31,7 +31,7 @@ tech_artifact_layered_phase_defense = {
 # 实现：恢复使用舰体与装甲原生再生字段；维护使用ship_modifier中的ships_upkeep_mult，禁止重新使用曾导致加载故障的无效维护字段。
 tech_artifact_battle_damage_reclamation = {
 	area = engineering
-	icon = "tech_artifact_relic_fabrication"
+	icon = "tech_artifact_battle_damage_reclamation_painted"
 	cost = 7200
 	tier = 4
 	category = { industry }
@@ -44,7 +44,7 @@ tech_artifact_battle_damage_reclamation = {
 # 实现：使用常规FTL组件；只改变已配置的超空间性能字段，不赋予任意跳跃能力。
 tech_artifact_hyperspace_coordination = {
 	area = physics
-	icon = "tech_artifact_seven_day_logistics"
+	icon = "tech_artifact_hyperspace_coordination_painted"
 	cost = 8000
 	tier = 4
 	category = { particles }
@@ -57,7 +57,7 @@ tech_artifact_hyperspace_coordination = {
 # 实现：独立攻坚军由artifact_resonance_siege_armies定义；与定向登陆队保留不同代价和用途，不替代旧军种。
 tech_artifact_resonance_siege_engineering = {
 	area = engineering
-	icon = "tech_artifact_user_combat_doctrine"
+	icon = "tech_artifact_resonance_siege_engineering_painted"
 	cost = 8000
 	tier = 4
 	category = { materials }

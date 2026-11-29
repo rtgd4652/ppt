@@ -57,7 +57,7 @@ tech_artifact_intercolony_transport = {
 # 实现：共治方案由civil_supply互斥标记保存，180日调整期；两种高级治理设施并存时只供给一份方案收益。
 tech_artifact_covenant_cogovernance = {
 	area = society
-	icon = "tech_artifact_covenant_administration"
+	icon = "tech_artifact_covenant_cogovernance_painted"
 	cost = 18000
 	tier = 5
 	category = { statecraft }

@@ -5,7 +5,7 @@
 # 旧命运观测塔：仅保留原版型旧巨构的研究入口。
 tech_artifact_fate_observatory = {
 	area = physics
-	icon = tech_artifact_fate_observatory
+	icon = "tech_artifact_fate_observatory_painted"
 	cost = 24000
 	tier = 5
 	category = { computing }
@@ -22,7 +22,7 @@ tech_artifact_fate_observatory = {
 # 旧命运之主：保留旧舰研究身份，不充当新旗舰获取入口。
 tech_artifact_destiny_lord = {
 	area = engineering
-	icon = tech_artifact_destiny_lord
+	icon = "tech_artifact_destiny_lord_painted"
 	cost = 30000
 	tier = 5
 	category = { voidcraft }

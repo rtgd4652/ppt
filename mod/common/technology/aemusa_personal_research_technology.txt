@@ -28,7 +28,7 @@ tech_aemusa_possibility_engineering_interface = {
 	category = { field_manipulation }
 	cost = 18000
 	weight = 100
-	icon = "tech_artifact_destiny_economy"
+	icon = "tech_aemusa_possibility_engineering_interface_painted"
 	prerequisites = { "tech_aemusa_possibility_branch_modeling" }
 	potential = { aemusa_personal_research_eligible = yes }
 }

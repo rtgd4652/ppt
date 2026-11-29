@@ -4,7 +4,7 @@
 # 工程语义：公共造舰是既有正常订单、维护与改装的工程表达；中庭级不改为天体级，不新增威慑、免费补舰或个人旗舰恢复。
 tech_artifact_strategic_hull_engineering = {
 	area = engineering
-	icon = "tech_battleships"
+	icon = "tech_artifact_strategic_hull_engineering_painted"
 	cost = 28000
 	tier = 5
 	category = { voidcraft }

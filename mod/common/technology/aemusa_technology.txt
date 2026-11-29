@@ -5,7 +5,7 @@
 # 实现：共有计算分支入口；只提供异常研究速度，不检查个人等级。塔罗案例转译为研究方法，不复制爱缪莎预言或主线命运权限。
 tech_artifact_tarot_calculation = {
 	area = physics
-	icon = tech_artifact_tarot_calculation
+	icon = "tech_artifact_tarot_calculation_painted"
 	cost = 300
 	tier = 1
 	category = { computing }
@@ -42,7 +42,7 @@ tech_artifact_black_gate_observation = {
 # 实现：建筑与后续研究读取科技资格；此处锻造的是工程材料与构件，不量产神器或神器使；舰船武器入口独立。
 tech_artifact_relic_fabrication = {
 	area = engineering
-	icon = tech_artifact_relic_fabrication
+	icon = "tech_artifact_relic_fabrication_painted"
 	cost = 1400
 	tier = 3
 	category = { materials }
@@ -57,7 +57,7 @@ tech_artifact_relic_fabrication = {
 # 实现：国家法令经费由科技modifier提供；本节点不是角色组合或个人授权入口。
 tech_artifact_central_court_protocols = {
 	area = society
-	icon = tech_artifact_central_court_protocols
+	icon = "tech_artifact_central_court_protocols_painted"
 	cost = 2500
 	tier = 2
 	category = { statecraft }
@@ -76,7 +76,7 @@ tech_artifact_central_court_protocols = {
 # 实现：artifact_engineering从白夜馆系统入口读取本科技；保留丽、安单人及自由协作。塔罗方法来自角色案例转译，不直接结算后续研究。
 tech_artifact_tarot_economy = {
 	area = physics
-	icon = tech_artifact_tarot_economy
+	icon = "tech_artifact_tarot_economy_painted"
 	cost = 6000
 	tier = 3
 	category = { computing }
@@ -133,7 +133,7 @@ tech_artifact_seven_day_logistics = {
 # 实现：保留两座既有高级设施和产业修正；内部键及建筑名称兼容保留。公共经济演算不读取或授予个人命运权限。
 tech_artifact_destiny_economy = {
 	area = physics
-	icon = tech_artifact_destiny_economy
+	icon = "tech_artifact_destiny_economy_painted"
 	cost = 18000
 	tier = 4
 	category = { computing }
@@ -193,7 +193,7 @@ tech_artifact_phase_extraction = {
 # 实现：商业塔的岗位与维护在建筑模块中；科技modifier只提供现有凝聚力加成，不承诺新的外交或贸易路线系统。
 tech_artifact_crossing_trade = {
 	area = society
-	icon = tech_artifact_crossing_trade
+	icon = "tech_artifact_crossing_trade_painted"
 	cost = 14000
 	tier = 4
 	category = { statecraft }
@@ -212,7 +212,7 @@ tech_artifact_crossing_trade = {
 # 实现：消费品加成来自科技modifier，实际岗位来自建筑；保持与B02制造前置的连接。
 tech_artifact_civic_industry = {
 	area = engineering
-	icon = tech_artifact_civic_industry
+	icon = "tech_artifact_civic_industry_painted"
 	cost = 15000
 	tier = 4
 	category = { materials }
@@ -247,7 +247,7 @@ tech_artifact_rare_resonance = {
 # 实现：当前能力为议事厅资格和国家法令经费；不修改星海共同体决议或外交规则。
 tech_artifact_covenant_administration = {
 	area = society
-	icon = tech_artifact_covenant_administration
+	icon = "tech_artifact_covenant_administration_painted"
 	cost = 20000
 	tier = 4
 	category = { statecraft }
@@ -267,7 +267,7 @@ tech_artifact_covenant_administration = {
 # 实现：解锁档案馆及小型文物岗位；minor_artifacts是原版资源映射，不是量产神器、黑核或幻力结晶。
 tech_artifact_relic_archive_restoration = {
 	area = society
-	icon = tech_artifact_relic_archive_restoration
+	icon = "tech_artifact_relic_archive_restoration_painted"
 	cost = 22000
 	tier = 5
 	category = { archaeostudies }
@@ -283,7 +283,7 @@ tech_artifact_relic_archive_restoration = {
 # 实现：C2决议继续核对公共飞升、行星准备与一次性国家记录；本科技不自动改造星球或重置冷却。
 tech_artifact_destiny_city_project = {
 	area = engineering
-	icon = tech_artifact_destiny_city_project
+	icon = "tech_artifact_destiny_city_project_painted"
 	cost = 26000
 	tier = 5
 	category = { voidcraft }
@@ -299,7 +299,7 @@ tech_artifact_destiny_city_project = {
 # 实现：遗留基础军备总包由现有陆军与组件读取；研究只依赖基础军科，迁移前不得撤销旧解锁条件。
 tech_artifact_user_combat_doctrine = {
 	area = society
-	icon = tech_artifact_user_combat_doctrine
+	icon = "tech_artifact_user_combat_doctrine_painted"
 	cost = 3500
 	tier = 2
 	category = { statecraft }
@@ -314,7 +314,7 @@ tech_artifact_user_combat_doctrine = {
 # 实现：保留ap_artifact_user_resonance_path；本节点是既有中阶军备资格，具体强度由组件和陆军定义决定。
 tech_artifact_user_resonance_armaments = {
 	area = engineering
-	icon = tech_artifact_user_resonance_armaments
+	icon = "tech_artifact_user_resonance_armaments_painted"
 	cost = 16000
 	tier = 4
 	category = { materials }
@@ -330,7 +330,7 @@ tech_artifact_user_resonance_armaments = {
 # 实现：保留公共终解飞升与原版零点能源前置；终解是当前Mod公共军备阶段用语，不据此宣称原作统一状态或授予爱缪莎正式转变。
 tech_artifact_user_apotheosis_warfare = {
 	area = engineering
-	icon = tech_artifact_user_apotheosis_warfare
+	icon = "tech_artifact_user_apotheosis_warfare_painted"
 	cost = 32000
 	tier = 5
 	category = { voidcraft }

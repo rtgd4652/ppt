@@ -3,7 +3,7 @@
 # 不授予个人转变、免费舰船或全国减伤；E10战略舰体另行实现。
 tech_artifact_terminal_hull_support = {
 	area = engineering
-	icon = "tech_artifact_user_apotheosis_warfare"
+	icon = "tech_artifact_terminal_hull_support_painted"
 	cost = 24000
 	tier = 5
 	category = { voidcraft }

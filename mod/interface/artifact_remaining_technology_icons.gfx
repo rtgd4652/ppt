@@ -1,0 +1,303 @@
+# 公共工业科技图标。母版与开发用纹理保存在本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_artifact_fate_observatory_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_fate_observatory_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_destiny_lord_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_destiny_lord_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_aemusa_possibility_engineering_interface_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_aemusa_possibility_engineering_interface_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_tarot_calculation_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_tarot_calculation_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_relic_fabrication_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_relic_fabrication_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_central_court_protocols_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_central_court_protocols_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_tarot_economy_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_tarot_economy_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_destiny_economy_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_destiny_economy_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_crossing_trade_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_crossing_trade_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_civic_industry_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civic_industry_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_covenant_administration_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_covenant_administration_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_relic_archive_restoration_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_relic_archive_restoration_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_destiny_city_project_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_destiny_city_project_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_user_combat_doctrine_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_user_combat_doctrine_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_user_resonance_armaments_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_user_resonance_armaments_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_user_apotheosis_warfare_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_user_apotheosis_warfare_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_rule_anchoring_engineering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_rule_anchoring_engineering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_refuge_organization_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_refuge_organization_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_city_functional_zoning_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_city_functional_zoning_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_civil_engineering_coordination_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civil_engineering_coordination_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_civilization_joint_recovery_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civilization_joint_recovery_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_covenant_cogovernance_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_covenant_cogovernance_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_close_resonance_weapons_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_close_resonance_weapons_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_resonance_deflection_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_resonance_deflection_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_ship_phase_power_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_ship_phase_power_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_phase_maneuvering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_phase_maneuvering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_crisis_signal_identification_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_crisis_signal_identification_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_emergency_engineering_redundancy_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_emergency_engineering_redundancy_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_environment_buffering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_environment_buffering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_limited_field_suppression_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_limited_field_suppression_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_precision_landings_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_precision_landings_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_planetary_garrison_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_planetary_garrison_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_terminal_hull_support_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_terminal_hull_support_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_civilization_joint_defense_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civilization_joint_defense_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_joint_combat_core_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_joint_combat_core_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_expedition_reconstitution_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_expedition_reconstitution_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_long_range_phase_projection_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_long_range_phase_projection_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_layered_phase_defense_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_layered_phase_defense_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_battle_damage_reclamation_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_battle_damage_reclamation_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_hyperspace_coordination_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_hyperspace_coordination_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_resonance_siege_engineering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_resonance_siege_engineering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_cross_colony_calibration_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_cross_colony_calibration_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_high_dimensional_model_review_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_high_dimensional_model_review_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_post_disaster_record_decoding_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_post_disaster_record_decoding_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_postcrisis_ship_engineering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_postcrisis_ship_engineering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_public_countermeasure_plan_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_public_countermeasure_plan_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_standard_parts_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_standard_parts_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_colony_public_services_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_colony_public_services_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_resonance_material_screening_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_resonance_material_screening_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_memory_cataloguing_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_memory_cataloguing_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_modular_colony_construction_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_modular_colony_construction_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_public_artifact_theory_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_public_artifact_theory_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_public_reproduction_protocol_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_public_reproduction_protocol_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_research_campus_integration_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_research_campus_integration_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_segmented_large_engineering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_segmented_large_engineering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_shipboard_interface_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_shipboard_interface_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_phase_ranging_array_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_phase_ranging_array_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_runic_hull_armor_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_runic_hull_armor_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_strategic_hull_engineering_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_strategic_hull_engineering_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_interstellar_engineering_coordination_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_interstellar_engineering_coordination_v1.dds"
+		alwaystransparent = yes
+	}
+}

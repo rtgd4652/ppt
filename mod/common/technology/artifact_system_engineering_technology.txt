@@ -3,7 +3,7 @@
 # 工程语义：跨星系分工对应原单一工程接收点和实付交付；不新增超光速网络、无限端点或全银河供给模拟。
 tech_artifact_interstellar_engineering_coordination = {
 	area = engineering
-	icon = "tech_artifact_resonance_manufacturing"
+	icon = "tech_artifact_interstellar_engineering_coordination_painted"
 	cost = 26000
 	tier = 5
 	category = { industry }

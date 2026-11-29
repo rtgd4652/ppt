@@ -2,7 +2,7 @@
 # 实际成果是本国档案与可付费部署的轨道支持，不复制唯一阵列或预知危机。
 tech_artifact_cross_colony_calibration = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_cross_colony_calibration_painted"
 	cost = 8000
 	tier = 4
 	category = { field_manipulation }

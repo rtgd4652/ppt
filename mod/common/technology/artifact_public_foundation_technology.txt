@@ -27,7 +27,7 @@ tech_artifact_baseline_observation_calibration = {
 # 工程语义：标准构件为后续装配与维护提供设定基础；本节点仍只解锁工坊，不新增舰船维修或自动施工。
 tech_artifact_standard_parts = {
 	area = engineering
-	icon = "tech_artifact_relic_fabrication"
+	icon = "tech_artifact_standard_parts_painted"
 	cost = 300
 	tier = 1
 	category = {
@@ -48,7 +48,7 @@ tech_artifact_standard_parts = {
 # 实现：只解锁基础设施；轰炸民生支援与驻防分别由C09、D20及实际付费决议启用。
 tech_artifact_colony_public_services = {
 	area = society
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_colony_public_services_painted"
 	cost = 300
 	tier = 1
 	category = {
@@ -90,7 +90,7 @@ tech_artifact_sample_containment = {
 # 实现：材料试制及精密营建由artifact_foundation处理，和其他当地公共项目互斥；不增设材料货币。
 tech_artifact_resonance_material_screening = {
 	area = engineering
-	icon = "tech_artifact_relic_fabrication"
+	icon = "tech_artifact_resonance_material_screening_painted"
 	cost = 1000
 	tier = 2
 	category = {
@@ -112,7 +112,7 @@ tech_artifact_resonance_material_screening = {
 # 实现：解锁记忆档案室并衔接高级记忆宫；文案只指留存档案与个人记述，不承诺恢复所有轮回记忆。
 tech_artifact_memory_cataloguing = {
 	area = society
-	icon = "tech_artifact_seven_day_logistics"
+	icon = "tech_artifact_memory_cataloguing_painted"
 	cost = 800
 	tier = 2
 	category = {
@@ -135,7 +135,7 @@ tech_artifact_memory_cataloguing = {
 # 工程语义：自律设备与扩充单元仅说明模块化施工方式；玩法仍是原付费项目与有限期当地支援，不生成设备或额外建筑。
 tech_artifact_modular_colony_construction = {
 	area = engineering
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_modular_colony_construction_painted"
 	cost = 1000
 	tier = 2
 	category = {

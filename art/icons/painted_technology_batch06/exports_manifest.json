@@ -1,0 +1,1690 @@
+{
+  "batch": "painted_technology_batch06",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "tech_artifact_fate_observatory",
+      "title": "命运观测塔",
+      "target_gfx": "GFX_tech_artifact_fate_observatory_painted",
+      "definition": "mod/common/technology/aemusa_legacy_technology.txt",
+      "previous_icon": "tech_artifact_fate_observatory",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_fate_observatory_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_fate_observatory_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_fate_observatory_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_fate_observatory"
+      ]
+    },
+    {
+      "key": "tech_artifact_destiny_lord",
+      "title": "命运之主舰体工程",
+      "target_gfx": "GFX_tech_artifact_destiny_lord_painted",
+      "definition": "mod/common/technology/aemusa_legacy_technology.txt",
+      "previous_icon": "tech_artifact_destiny_lord",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_destiny_lord_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_destiny_lord_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_destiny_lord_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_destiny_lord"
+      ]
+    },
+    {
+      "key": "tech_aemusa_possibility_engineering_interface",
+      "title": "可能性工程接口",
+      "target_gfx": "GFX_tech_aemusa_possibility_engineering_interface_painted",
+      "definition": "mod/common/technology/aemusa_personal_research_technology.txt",
+      "previous_icon": "tech_artifact_destiny_economy",
+      "source": "art/icons/painted_technology_batch06/sources/tech_aemusa_possibility_engineering_interface_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_aemusa_possibility_engineering_interface_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_aemusa_possibility_engineering_interface_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_aemusa_possibility_engineering_interface"
+      ]
+    },
+    {
+      "key": "tech_artifact_tarot_calculation",
+      "title": "塔罗演算",
+      "target_gfx": "GFX_tech_artifact_tarot_calculation_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_tarot_calculation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_tarot_calculation_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_tarot_calculation_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_tarot_calculation_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_tarot_calculation"
+      ]
+    },
+    {
+      "key": "tech_artifact_relic_fabrication",
+      "title": "神器锻造",
+      "target_gfx": "GFX_tech_artifact_relic_fabrication_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_relic_fabrication_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_relic_fabrication_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_relic_fabrication_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_relic_fabrication"
+      ]
+    },
+    {
+      "key": "tech_artifact_central_court_protocols",
+      "title": "中央庭调度协议",
+      "target_gfx": "GFX_tech_artifact_central_court_protocols_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_central_court_protocols_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_central_court_protocols_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_central_court_protocols_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_central_court_protocols"
+      ]
+    },
+    {
+      "key": "tech_artifact_tarot_economy",
+      "title": "塔罗经济演算",
+      "target_gfx": "GFX_tech_artifact_tarot_economy_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_tarot_economy",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_tarot_economy_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_tarot_economy_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_tarot_economy_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_tarot_economy"
+      ]
+    },
+    {
+      "key": "tech_artifact_destiny_economy",
+      "title": "行星经济矩阵",
+      "target_gfx": "GFX_tech_artifact_destiny_economy_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_destiny_economy",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_destiny_economy_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_destiny_economy_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_destiny_economy_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_destiny_economy"
+      ]
+    },
+    {
+      "key": "tech_artifact_crossing_trade",
+      "title": "交界商业网络",
+      "target_gfx": "GFX_tech_artifact_crossing_trade_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_crossing_trade",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_crossing_trade_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_crossing_trade_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_crossing_trade_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_crossing_trade"
+      ]
+    },
+    {
+      "key": "tech_artifact_civic_industry",
+      "title": "神器民生产业",
+      "target_gfx": "GFX_tech_artifact_civic_industry_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_civic_industry",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_civic_industry_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_civic_industry_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civic_industry_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_civic_industry"
+      ]
+    },
+    {
+      "key": "tech_artifact_covenant_administration",
+      "title": "星海契约行政",
+      "target_gfx": "GFX_tech_artifact_covenant_administration_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_covenant_administration",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_covenant_administration_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_covenant_administration_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_covenant_administration_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_covenant_administration"
+      ]
+    },
+    {
+      "key": "tech_artifact_relic_archive_restoration",
+      "title": "旧日神器档案修复",
+      "target_gfx": "GFX_tech_artifact_relic_archive_restoration_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_relic_archive_restoration",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_relic_archive_restoration_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_relic_archive_restoration_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_relic_archive_restoration_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_relic_archive_restoration"
+      ]
+    },
+    {
+      "key": "tech_artifact_destiny_city_project",
+      "title": "命运都市工程",
+      "target_gfx": "GFX_tech_artifact_destiny_city_project_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_destiny_city_project",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_destiny_city_project_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_destiny_city_project_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_destiny_city_project_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_destiny_city_project"
+      ]
+    },
+    {
+      "key": "tech_artifact_user_combat_doctrine",
+      "title": "神器使战斗编制",
+      "target_gfx": "GFX_tech_artifact_user_combat_doctrine_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_user_combat_doctrine",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_user_combat_doctrine_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_user_combat_doctrine_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_user_combat_doctrine_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_user_combat_doctrine"
+      ]
+    },
+    {
+      "key": "tech_artifact_user_resonance_armaments",
+      "title": "神器共鸣军备",
+      "target_gfx": "GFX_tech_artifact_user_resonance_armaments_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_user_resonance_armaments",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_user_resonance_armaments_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_user_resonance_armaments_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_user_resonance_armaments_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_user_resonance_armaments"
+      ]
+    },
+    {
+      "key": "tech_artifact_user_apotheosis_warfare",
+      "title": "神器终解战争学",
+      "target_gfx": "GFX_tech_artifact_user_apotheosis_warfare_painted",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "previous_icon": "tech_artifact_user_apotheosis_warfare",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_user_apotheosis_warfare_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_user_apotheosis_warfare_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_user_apotheosis_warfare_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_user_apotheosis_warfare"
+      ]
+    },
+    {
+      "key": "tech_artifact_rule_anchoring_engineering",
+      "title": "规则锚定工程",
+      "target_gfx": "GFX_tech_artifact_rule_anchoring_engineering_painted",
+      "definition": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_rule_anchoring_engineering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_rule_anchoring_engineering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_rule_anchoring_engineering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_rule_anchoring_engineering"
+      ]
+    },
+    {
+      "key": "tech_artifact_refuge_organization",
+      "title": "中央庭灾害统筹",
+      "target_gfx": "GFX_tech_artifact_refuge_organization_painted",
+      "definition": "mod/common/technology/artifact_city_governance_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_refuge_organization_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_refuge_organization_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_refuge_organization_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_refuge_organization"
+      ]
+    },
+    {
+      "key": "tech_artifact_city_functional_zoning",
+      "title": "城市功能分区",
+      "target_gfx": "GFX_tech_artifact_city_functional_zoning_painted",
+      "definition": "mod/common/technology/artifact_city_governance_technology.txt",
+      "previous_icon": "tech_artifact_tarot_economy",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_city_functional_zoning_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_city_functional_zoning_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_city_functional_zoning_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_city_functional_zoning"
+      ]
+    },
+    {
+      "key": "tech_artifact_civil_engineering_coordination",
+      "title": "文明工程统筹",
+      "target_gfx": "GFX_tech_artifact_civil_engineering_coordination_painted",
+      "definition": "mod/common/technology/artifact_civil_engineering_technology.txt",
+      "previous_icon": "tech_artifact_covenant_administration",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_civil_engineering_coordination_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_civil_engineering_coordination_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civil_engineering_coordination_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_civil_engineering_coordination"
+      ]
+    },
+    {
+      "key": "tech_artifact_civilization_joint_recovery",
+      "title": "文明联合恢复",
+      "target_gfx": "GFX_tech_artifact_civilization_joint_recovery_painted",
+      "definition": "mod/common/technology/artifact_civil_reconstruction_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_civilization_joint_recovery_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_civilization_joint_recovery_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civilization_joint_recovery_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_civilization_joint_recovery"
+      ]
+    },
+    {
+      "key": "tech_artifact_covenant_cogovernance",
+      "title": "文明契约共治",
+      "target_gfx": "GFX_tech_artifact_covenant_cogovernance_painted",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "previous_icon": "tech_artifact_covenant_administration",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_covenant_cogovernance_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_covenant_cogovernance_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_covenant_cogovernance_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_covenant_cogovernance"
+      ]
+    },
+    {
+      "key": "tech_artifact_close_resonance_weapons",
+      "title": "近程共鸣武器",
+      "target_gfx": "GFX_tech_artifact_close_resonance_weapons_painted",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "previous_icon": "tech_artifact_user_combat_doctrine",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_close_resonance_weapons_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_close_resonance_weapons_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_close_resonance_weapons_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_close_resonance_weapons"
+      ]
+    },
+    {
+      "key": "tech_artifact_resonance_deflection",
+      "title": "共鸣偏折护盾",
+      "target_gfx": "GFX_tech_artifact_resonance_deflection_painted",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_resonance_deflection_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_resonance_deflection_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_resonance_deflection_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_resonance_deflection"
+      ]
+    },
+    {
+      "key": "tech_artifact_ship_phase_power",
+      "title": "舰载相位供能",
+      "target_gfx": "GFX_tech_artifact_ship_phase_power_painted",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "previous_icon": "tech_artifact_phase_energy",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_ship_phase_power_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_ship_phase_power_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_ship_phase_power_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_ship_phase_power"
+      ]
+    },
+    {
+      "key": "tech_artifact_phase_maneuvering",
+      "title": "相位机动推进",
+      "target_gfx": "GFX_tech_artifact_phase_maneuvering_painted",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "previous_icon": "tech_artifact_seven_day_logistics",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_phase_maneuvering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_phase_maneuvering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_phase_maneuvering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_phase_maneuvering"
+      ]
+    },
+    {
+      "key": "tech_artifact_crisis_signal_identification",
+      "title": "危机信号鉴别",
+      "target_gfx": "GFX_tech_artifact_crisis_signal_identification_painted",
+      "definition": "mod/common/technology/artifact_crisis_intelligence_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_crisis_signal_identification_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_crisis_signal_identification_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_crisis_signal_identification_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_crisis_signal_identification"
+      ]
+    },
+    {
+      "key": "tech_artifact_emergency_engineering_redundancy",
+      "title": "应急工程冗余",
+      "target_gfx": "GFX_tech_artifact_emergency_engineering_redundancy_painted",
+      "definition": "mod/common/technology/artifact_engineering_redundancy_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_emergency_engineering_redundancy_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_emergency_engineering_redundancy_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_emergency_engineering_redundancy_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_emergency_engineering_redundancy"
+      ]
+    },
+    {
+      "key": "tech_artifact_environment_buffering",
+      "title": "行星环境缓冲",
+      "target_gfx": "GFX_tech_artifact_environment_buffering_painted",
+      "definition": "mod/common/technology/artifact_environment_technology.txt",
+      "previous_icon": "tech_artifact_phase_energy",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_environment_buffering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_environment_buffering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_environment_buffering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_environment_buffering"
+      ]
+    },
+    {
+      "key": "tech_artifact_limited_field_suppression",
+      "title": "有限场域压制",
+      "target_gfx": "GFX_tech_artifact_limited_field_suppression_painted",
+      "definition": "mod/common/technology/artifact_field_suppression_technology.txt",
+      "previous_icon": "tech_shield_rechargers_1",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_limited_field_suppression_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_limited_field_suppression_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_limited_field_suppression_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_limited_field_suppression"
+      ]
+    },
+    {
+      "key": "tech_artifact_precision_landings",
+      "title": "定向登陆学",
+      "target_gfx": "GFX_tech_artifact_precision_landings_painted",
+      "definition": "mod/common/technology/artifact_ground_forces_technology.txt",
+      "previous_icon": "tech_artifact_user_combat_doctrine",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_precision_landings_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_precision_landings_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_precision_landings_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_precision_landings"
+      ]
+    },
+    {
+      "key": "tech_artifact_planetary_garrison",
+      "title": "行星驻防统筹",
+      "target_gfx": "GFX_tech_artifact_planetary_garrison_painted",
+      "definition": "mod/common/technology/artifact_ground_forces_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_planetary_garrison_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_planetary_garrison_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_planetary_garrison_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_planetary_garrison"
+      ]
+    },
+    {
+      "key": "tech_artifact_terminal_hull_support",
+      "title": "终解舰体承载",
+      "target_gfx": "GFX_tech_artifact_terminal_hull_support_painted",
+      "definition": "mod/common/technology/artifact_hull_support_technology.txt",
+      "previous_icon": "tech_artifact_user_apotheosis_warfare",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_terminal_hull_support_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_terminal_hull_support_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_terminal_hull_support_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_terminal_hull_support"
+      ]
+    },
+    {
+      "key": "tech_artifact_civilization_joint_defense",
+      "title": "文明联合防务",
+      "target_gfx": "GFX_tech_artifact_civilization_joint_defense_painted",
+      "definition": "mod/common/technology/artifact_joint_defense_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_civilization_joint_defense_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_civilization_joint_defense_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_civilization_joint_defense_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_civilization_joint_defense"
+      ]
+    },
+    {
+      "key": "tech_artifact_joint_combat_core",
+      "title": "联合作战核心",
+      "target_gfx": "GFX_tech_artifact_joint_combat_core_painted",
+      "definition": "mod/common/technology/artifact_joint_operations_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_joint_combat_core_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_joint_combat_core_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_joint_combat_core_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_joint_combat_core"
+      ]
+    },
+    {
+      "key": "tech_artifact_expedition_reconstitution",
+      "title": "远征整补体系",
+      "target_gfx": "GFX_tech_artifact_expedition_reconstitution_painted",
+      "definition": "mod/common/technology/artifact_joint_operations_technology.txt",
+      "previous_icon": "tech_artifact_seven_day_logistics",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_expedition_reconstitution_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_expedition_reconstitution_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_expedition_reconstitution_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_expedition_reconstitution"
+      ]
+    },
+    {
+      "key": "tech_artifact_long_range_phase_projection",
+      "title": "长程相位投射",
+      "target_gfx": "GFX_tech_artifact_long_range_phase_projection_painted",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "previous_icon": "tech_artifact_user_combat_doctrine",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_long_range_phase_projection_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_long_range_phase_projection_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_long_range_phase_projection_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_long_range_phase_projection"
+      ]
+    },
+    {
+      "key": "tech_artifact_layered_phase_defense",
+      "title": "分层相位防御",
+      "target_gfx": "GFX_tech_artifact_layered_phase_defense_painted",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_layered_phase_defense_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_layered_phase_defense_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_layered_phase_defense_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_layered_phase_defense"
+      ]
+    },
+    {
+      "key": "tech_artifact_battle_damage_reclamation",
+      "title": "舰内维修循环",
+      "target_gfx": "GFX_tech_artifact_battle_damage_reclamation_painted",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_battle_damage_reclamation_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_battle_damage_reclamation_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_battle_damage_reclamation_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_battle_damage_reclamation"
+      ]
+    },
+    {
+      "key": "tech_artifact_hyperspace_coordination",
+      "title": "超空间航行协调",
+      "target_gfx": "GFX_tech_artifact_hyperspace_coordination_painted",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "previous_icon": "tech_artifact_seven_day_logistics",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_hyperspace_coordination_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_hyperspace_coordination_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_hyperspace_coordination_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_hyperspace_coordination"
+      ]
+    },
+    {
+      "key": "tech_artifact_resonance_siege_engineering",
+      "title": "共鸣攻坚工程",
+      "target_gfx": "GFX_tech_artifact_resonance_siege_engineering_painted",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "previous_icon": "tech_artifact_user_combat_doctrine",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_resonance_siege_engineering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_resonance_siege_engineering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_resonance_siege_engineering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_resonance_siege_engineering"
+      ]
+    },
+    {
+      "key": "tech_artifact_cross_colony_calibration",
+      "title": "跨殖民地观测联校",
+      "target_gfx": "GFX_tech_artifact_cross_colony_calibration_painted",
+      "definition": "mod/common/technology/artifact_observation_calibration_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_cross_colony_calibration_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_cross_colony_calibration_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_cross_colony_calibration_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_cross_colony_calibration"
+      ]
+    },
+    {
+      "key": "tech_artifact_high_dimensional_model_review",
+      "title": "高维模型复核",
+      "target_gfx": "GFX_tech_artifact_high_dimensional_model_review_painted",
+      "definition": "mod/common/technology/artifact_observation_review_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_high_dimensional_model_review_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_high_dimensional_model_review_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_high_dimensional_model_review_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_high_dimensional_model_review"
+      ]
+    },
+    {
+      "key": "tech_artifact_post_disaster_record_decoding",
+      "title": "灾后记录解译",
+      "target_gfx": "GFX_tech_artifact_post_disaster_record_decoding_painted",
+      "definition": "mod/common/technology/artifact_postcrisis_archive_technology.txt",
+      "previous_icon": "tech_artifact_relic_archive_restoration",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_post_disaster_record_decoding_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_post_disaster_record_decoding_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_post_disaster_record_decoding_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_post_disaster_record_decoding"
+      ]
+    },
+    {
+      "key": "tech_artifact_postcrisis_ship_engineering",
+      "title": "终局舰船工程",
+      "target_gfx": "GFX_tech_artifact_postcrisis_ship_engineering_painted",
+      "definition": "mod/common/technology/artifact_postcrisis_fleet_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_postcrisis_ship_engineering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_postcrisis_ship_engineering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_postcrisis_ship_engineering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_postcrisis_ship_engineering"
+      ]
+    },
+    {
+      "key": "tech_artifact_public_countermeasure_plan",
+      "title": "公共反制预案",
+      "target_gfx": "GFX_tech_artifact_public_countermeasure_plan_painted",
+      "definition": "mod/common/technology/artifact_public_countermeasure_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_public_countermeasure_plan_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_public_countermeasure_plan_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_public_countermeasure_plan_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_public_countermeasure_plan"
+      ]
+    },
+    {
+      "key": "tech_artifact_standard_parts",
+      "title": "标准构件工程",
+      "target_gfx": "GFX_tech_artifact_standard_parts_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_standard_parts_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_standard_parts_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_standard_parts_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_standard_parts"
+      ]
+    },
+    {
+      "key": "tech_artifact_colony_public_services",
+      "title": "殖民地公共服务",
+      "target_gfx": "GFX_tech_artifact_colony_public_services_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_colony_public_services_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_colony_public_services_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_colony_public_services_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_colony_public_services"
+      ]
+    },
+    {
+      "key": "tech_artifact_resonance_material_screening",
+      "title": "共鸣材料筛选",
+      "target_gfx": "GFX_tech_artifact_resonance_material_screening_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_resonance_material_screening_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_resonance_material_screening_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_resonance_material_screening_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_resonance_material_screening"
+      ]
+    },
+    {
+      "key": "tech_artifact_memory_cataloguing",
+      "title": "记忆档案编目",
+      "target_gfx": "GFX_tech_artifact_memory_cataloguing_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_seven_day_logistics",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_memory_cataloguing_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_memory_cataloguing_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_memory_cataloguing_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_memory_cataloguing"
+      ]
+    },
+    {
+      "key": "tech_artifact_modular_colony_construction",
+      "title": "模块化营建",
+      "target_gfx": "GFX_tech_artifact_modular_colony_construction_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_central_court_protocols",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_modular_colony_construction_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_modular_colony_construction_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_modular_colony_construction_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_modular_colony_construction"
+      ]
+    },
+    {
+      "key": "tech_artifact_public_artifact_theory",
+      "title": "公共神器理论",
+      "target_gfx": "GFX_tech_artifact_public_artifact_theory_painted",
+      "definition": "mod/common/technology/artifact_public_theory_technology.txt",
+      "previous_icon": "tech_artifact_tarot_calculation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_public_artifact_theory_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_public_artifact_theory_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_public_artifact_theory_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_public_artifact_theory"
+      ]
+    },
+    {
+      "key": "tech_artifact_public_reproduction_protocol",
+      "title": "实验复现体系",
+      "target_gfx": "GFX_tech_artifact_public_reproduction_protocol_painted",
+      "definition": "mod/common/technology/artifact_research_reproduction_technology.txt",
+      "previous_icon": "tech_artifact_seven_day_logistics",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_public_reproduction_protocol_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_public_reproduction_protocol_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_public_reproduction_protocol_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_public_reproduction_protocol"
+      ]
+    },
+    {
+      "key": "tech_artifact_research_campus_integration",
+      "title": "科研平台工程",
+      "target_gfx": "GFX_tech_artifact_research_campus_integration_painted",
+      "definition": "mod/common/technology/artifact_research_reproduction_technology.txt",
+      "previous_icon": "tech_artifact_tarot_calculation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_research_campus_integration_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_research_campus_integration_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_research_campus_integration_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_research_campus_integration"
+      ]
+    },
+    {
+      "key": "tech_artifact_segmented_large_engineering",
+      "title": "分段大型工程",
+      "target_gfx": "GFX_tech_artifact_segmented_large_engineering_painted",
+      "definition": "mod/common/technology/artifact_segmented_engineering_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_segmented_large_engineering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_segmented_large_engineering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_segmented_large_engineering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_segmented_large_engineering"
+      ]
+    },
+    {
+      "key": "tech_artifact_shipboard_interface",
+      "title": "神器舰载接口",
+      "target_gfx": "GFX_tech_artifact_shipboard_interface_painted",
+      "definition": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+      "previous_icon": "tech_artifact_user_combat_doctrine",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_shipboard_interface_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_shipboard_interface_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_shipboard_interface_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_shipboard_interface"
+      ]
+    },
+    {
+      "key": "tech_artifact_phase_ranging_array",
+      "title": "相位测距阵列",
+      "target_gfx": "GFX_tech_artifact_phase_ranging_array_painted",
+      "definition": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_phase_ranging_array_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_phase_ranging_array_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_phase_ranging_array_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_phase_ranging_array"
+      ]
+    },
+    {
+      "key": "tech_artifact_runic_hull_armor",
+      "title": "符文舰体装甲",
+      "target_gfx": "GFX_tech_artifact_runic_hull_armor_painted",
+      "definition": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+      "previous_icon": "tech_artifact_relic_fabrication",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_runic_hull_armor_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_runic_hull_armor_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_runic_hull_armor_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_runic_hull_armor"
+      ]
+    },
+    {
+      "key": "tech_artifact_strategic_hull_engineering",
+      "title": "公共战略舰体工程",
+      "target_gfx": "GFX_tech_artifact_strategic_hull_engineering_painted",
+      "definition": "mod/common/technology/artifact_strategic_hull_technology.txt",
+      "previous_icon": "tech_battleships",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_strategic_hull_engineering_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_strategic_hull_engineering_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_strategic_hull_engineering_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_strategic_hull_engineering"
+      ]
+    },
+    {
+      "key": "tech_artifact_interstellar_engineering_coordination",
+      "title": "星系协同基础设施",
+      "target_gfx": "GFX_tech_artifact_interstellar_engineering_coordination_painted",
+      "definition": "mod/common/technology/artifact_system_engineering_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch06/sources/tech_artifact_interstellar_engineering_coordination_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch06/exports/tech_artifact_interstellar_engineering_coordination_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch06/tech_artifact_interstellar_engineering_coordination_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_interstellar_engineering_coordination"
+      ]
+    }
+  ]
+}

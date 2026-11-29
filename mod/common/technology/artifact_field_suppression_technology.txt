@@ -2,7 +2,7 @@
 # 科技本身不赠送舰船；实际宿主另需E10中庭级及D13已归档的承载定型。
 tech_artifact_limited_field_suppression = {
 	area = physics
-	icon = "tech_shield_rechargers_1"
+	icon = "tech_artifact_limited_field_suppression_painted"
 	cost = 24000
 	tier = 5
 	category = { field_manipulation }

@@ -3,7 +3,7 @@
 # 工程语义：巨构级工业与可扩展自律施工属于Mod设定；真实消费者仍为三阶段营建与条件性并行名额，不新增产能自增或天体拆解。
 tech_artifact_segmented_large_engineering = {
 	area = engineering
-	icon = "tech_artifact_resonance_manufacturing"
+	icon = "tech_artifact_segmented_large_engineering_painted"
 	cost = 22000
 	tier = 5
 	category = { industry }

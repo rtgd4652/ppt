@@ -2,7 +2,7 @@
 # 研究本身只开放汇编入口；国家工程资格与后续反制成果分别核对。
 tech_artifact_public_artifact_theory = {
 	area = physics
-	icon = "tech_artifact_tarot_calculation"
+	icon = "tech_artifact_public_artifact_theory_painted"
 	cost = 30000
 	tier = 5
 	category = { field_manipulation }

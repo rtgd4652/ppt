@@ -5,7 +5,7 @@
 # 实现：七种电脑使用各自原生行为和舰体职责条件；A槽模块只修改本舰，不作为全舰队光环。
 tech_artifact_joint_combat_core = {
 	area = society
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_joint_combat_core_painted"
 	cost = 7200
 	tier = 4
 	category = { military_theory }
@@ -18,7 +18,7 @@ tech_artifact_joint_combat_core = {
 # 实现：复用civil_supply库存与接收端身份；360日训练支援不治疗现有部队，费用及设施失效逻辑由决议和有效建筑核对。
 tech_artifact_expedition_reconstitution = {
 	area = society
-	icon = "tech_artifact_seven_day_logistics"
+	icon = "tech_artifact_expedition_reconstitution_painted"
 	cost = 7200
 	tier = 4
 	category = { military_theory }

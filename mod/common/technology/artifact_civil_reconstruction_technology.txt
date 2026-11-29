@@ -1,7 +1,7 @@
 # F05承接F03+F04的公共恢复，不要求危机胜利或个人转变。
 tech_artifact_civilization_joint_recovery = {
 	area = society
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_civilization_joint_recovery_painted"
 	cost = 30000
 	tier = 5
 	category = { statecraft }

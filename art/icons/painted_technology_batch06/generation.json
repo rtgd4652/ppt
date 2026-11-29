@@ -1,0 +1,607 @@
+{
+  "batch": "painted_technology_batch06",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "tech_artifact_fate_observatory",
+      "title": "命运观测塔",
+      "definition": "mod/common/technology/aemusa_legacy_technology.txt",
+      "legacy_icon": "tech_artifact_fate_observatory",
+      "target_icon": "tech_artifact_fate_observatory_painted",
+      "source": "sources/tech_artifact_fate_observatory_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 命运观测塔 (fate observatory). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 将黑门观测阵列、中央庭档案与塔罗演算核心汇聚为一座巨构。它能够守望整片星海的灾厄征兆。. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-8695d5d9-d704-4659-8448-11af5851e602.png"
+    },
+    {
+      "key": "tech_artifact_destiny_lord",
+      "title": "命运之主舰体工程",
+      "definition": "mod/common/technology/aemusa_legacy_technology.txt",
+      "legacy_icon": "tech_artifact_destiny_lord",
+      "target_icon": "tech_artifact_destiny_lord_painted",
+      "source": "sources/tech_artifact_destiny_lord_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 命运之主舰体工程 (destiny lord). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 以命运观测塔的演算结果统合超旗舰的武器、装甲与航行系统。这艘舰并非为了战争而存在，而是为了让灾厄无从抵达应被守护之人。. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-e40f4bf6-47fe-4ccc-b66c-e2c8458c38fa.png"
+    },
+    {
+      "key": "tech_aemusa_possibility_engineering_interface",
+      "title": "可能性工程接口",
+      "definition": "mod/common/technology/aemusa_personal_research_technology.txt",
+      "legacy_icon": "tech_artifact_destiny_economy",
+      "target_icon": "tech_aemusa_possibility_engineering_interface_painted",
+      "source": "sources/tech_aemusa_possibility_engineering_interface_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 可能性工程接口 (possibility engineering interface). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 面对同一颗荒芜星球，爱缪莎能沿着造境平台已有的观测，找出不同的水循环和热量分布。工程人员可以把水集中在少数绿洲，也可以令地热为寒冷地表供能。最终建成哪一种世界，要由筹措物资、在这里生活的人决定。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-5e08fe80-b35e-4a0c-a8e9-c4a5347b3bbb.png"
+    },
+    {
+      "key": "tech_artifact_tarot_calculation",
+      "title": "塔罗演算",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_tarot_calculation",
+      "target_icon": "tech_artifact_tarot_calculation_painted",
+      "source": "sources/tech_artifact_tarot_calculation_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 塔罗演算 (tarot calculation). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 爱缪莎的塔罗与计算能力为异常研究提供了独特案例。研究者记录牌阵、判断条件与实际结果，尝试提炼可由仪器和实验检验的分析方法。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-284e5478-1ff7-45c2-9470-85fa061907d7.png"
+    },
+    {
+      "key": "tech_artifact_relic_fabrication",
+      "title": "神器锻造",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_relic_fabrication_painted",
+      "source": "sources/tech_artifact_relic_fabrication_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 神器锻造 (relic fabrication). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中央庭工坊记录神器使参与加工时的材料响应，将可重复的温度、形变与处理步骤整理为工艺。仪器承接了精密控制，个体共鸣仍由神器使本人维持。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-a62f314d-1db0-4eab-bb54-98d2f5b4cb12.png"
+    },
+    {
+      "key": "tech_artifact_central_court_protocols",
+      "title": "中央庭调度协议",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_central_court_protocols_painted",
+      "source": "sources/tech_artifact_central_court_protocols_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 中央庭调度协议 (central court protocols). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中央庭曾把巡查、救援与物资申请汇集到同一张调度表上。如今这套经验延伸到星海，让远方殖民地也能明确谁负责、谁支援，以及资源将送往何处。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-7ad3f73e-f25b-45ff-8173-d7df337d76e7.png"
+    },
+    {
+      "key": "tech_artifact_tarot_economy",
+      "title": "塔罗经济演算",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_tarot_economy",
+      "target_icon": "tech_artifact_tarot_economy_painted",
+      "source": "sources/tech_artifact_tarot_economy_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 塔罗经济演算 (tarot economy). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 塔罗演算启发了比较不同选择的研究方法。中央庭将它用于物资与建设方案，在实际试验中检验收益、代价和风险，让下一步投入有据可循。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-080975d4-baee-485e-867b-47943aa08075.png"
+    },
+    {
+      "key": "tech_artifact_destiny_economy",
+      "title": "行星经济矩阵",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_destiny_economy",
+      "target_icon": "tech_artifact_destiny_economy_painted",
+      "source": "sources/tech_artifact_destiny_economy_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 行星经济矩阵 (destiny economy). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 从塔罗演算发展出的方案比较方法，被用于更大规模的生产与研究调度。城市能够检验不同资源配置的结果，并据此调整下一阶段的建设。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-9085f7be-35ce-4cdd-9f2f-f75e4bdd9e8f.png"
+    },
+    {
+      "key": "tech_artifact_crossing_trade",
+      "title": "交界商业网络",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_crossing_trade",
+      "target_icon": "tech_artifact_crossing_trade_painted",
+      "source": "sources/tech_artifact_crossing_trade_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 交界商业网络 (crossing trade). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 从交界都市的街区市场到殖民地港口，交易建立在安全通行与持续信任之上。相互连接的市场，让遥远社区也能获得稳定供应。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-208d1f30-a1ab-40dc-a6d5-05bf12eacd9c.png"
+    },
+    {
+      "key": "tech_artifact_civic_industry",
+      "title": "神器民生产业",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_civic_industry",
+      "target_icon": "tech_artifact_civic_industry_painted",
+      "source": "sources/tech_artifact_civic_industry_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 神器民生产业 (civic industry). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 神器研究中适合反复使用的材料工艺走出了试验场。工匠将它们用于工具、居住用品与公共设施，让异常研究的成果进入普通人的生活。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-4d838cfd-8442-40e4-8528-92e1910807ed.png"
+    },
+    {
+      "key": "tech_artifact_covenant_administration",
+      "title": "星海契约行政",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_covenant_administration",
+      "target_icon": "tech_artifact_covenant_administration_painted",
+      "source": "sources/tech_artifact_covenant_administration_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 星海契约行政 (covenant administration). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中央庭的协调职责随殖民地一同延伸。跨越星系的承诺需要明确责任、权限与履约方式，才能让相隔遥远的社区保持可预期的合作。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-a9079faa-2128-4d63-b397-522a01714d89.png"
+    },
+    {
+      "key": "tech_artifact_relic_archive_restoration",
+      "title": "旧日神器档案修复",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_relic_archive_restoration",
+      "target_icon": "tech_artifact_relic_archive_restoration_painted",
+      "source": "sources/tech_artifact_relic_archive_restoration_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 旧日神器档案修复 (relic archive restoration). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 旧档案中的器物记录与保存下来的历史样本被重新编目。修复工作恢复了它们的研究价值，也为后续神器考据留下能够反复查验的材料。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-e7c3110f-743e-4c61-b5b2-85cbe5fb023b.png"
+    },
+    {
+      "key": "tech_artifact_destiny_city_project",
+      "title": "命运都市工程",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_destiny_city_project",
+      "target_icon": "tech_artifact_destiny_city_project_painted",
+      "source": "sources/tech_artifact_destiny_city_project_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 命运都市工程 (destiny city project). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 从交界都市的重建到星际殖民，人类逐渐学会把居住、生产与研究纳入同一座人工城市。行星环境本身成为长期建设的一部分，也承载着共同选择的未来。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-291cd8ed-8212-4254-a513-7d091b7c7847.png"
+    },
+    {
+      "key": "tech_artifact_user_combat_doctrine",
+      "title": "神器使战斗编制",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_user_combat_doctrine",
+      "target_icon": "tech_artifact_user_combat_doctrine_painted",
+      "source": "sources/tech_artifact_user_combat_doctrine_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 神器使战斗编制 (user combat doctrine). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 神器使、常规部队与舰载设备各有所长。共同的训练和指挥规程把这些力量安排在相互支持的位置，也为人员轮换与救援留下余地。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-8b554b5d-50eb-4579-953d-12a2aceebf7c.png"
+    },
+    {
+      "key": "tech_artifact_user_resonance_armaments",
+      "title": "神器共鸣军备",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_user_resonance_armaments",
+      "target_icon": "tech_artifact_user_resonance_armaments_painted",
+      "source": "sources/tech_artifact_user_resonance_armaments_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 神器共鸣军备 (user resonance armaments). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 军备围绕已记录的共鸣表现调整承载、供能与防护。统一的校准规程，让不同部队能够在各自的任务中使用这些工程成果。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-b2a05192-db1c-4765-8c8c-6f0d9bd88b3b.png"
+    },
+    {
+      "key": "tech_artifact_user_apotheosis_warfare",
+      "title": "神器终解战争学",
+      "definition": "mod/common/technology/aemusa_technology.txt",
+      "legacy_icon": "tech_artifact_user_apotheosis_warfare",
+      "target_icon": "tech_artifact_user_apotheosis_warfare_painted",
+      "source": "sources/tech_artifact_user_apotheosis_warfare_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 神器终解战争学 (user apotheosis warfare). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 随着神器工程进入终解阶段，公共军备需要同时容纳高负荷设备、常规部队与神器使协作。供能、人员轮换和指挥制度必须一同成熟。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-9ccd6241-2b74-4143-94de-f0246322003c.png"
+    },
+    {
+      "key": "tech_artifact_rule_anchoring_engineering",
+      "title": "规则锚定工程",
+      "definition": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_rule_anchoring_engineering_painted",
+      "source": "sources/tech_artifact_rule_anchoring_engineering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 规则锚定工程 (rule anchoring engineering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 经验证的边界条件被部署到公共设施，并在持续供能下短时维持。实验室中的稳定方法由此成为保护殖民地的工程能力。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-592df6d7-34ed-4a3b-a4fc-98f21fc7ff84.png"
+    },
+    {
+      "key": "tech_artifact_refuge_organization",
+      "title": "中央庭灾害统筹",
+      "definition": "mod/common/technology/artifact_city_governance_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_refuge_organization_painted",
+      "source": "sources/tech_artifact_refuge_organization_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 中央庭灾害统筹 (refuge organization). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 黑门危机中的疏散与安置经验，如今也用于应对来自轨道的威胁。避难路线、应急配给和服务人员被纳入常备安排，在城市受损时维持基本生活。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-4dcc301b-1d90-40f9-b22a-20352d88f9b9.png"
+    },
+    {
+      "key": "tech_artifact_city_functional_zoning",
+      "title": "城市功能分区",
+      "definition": "mod/common/technology/artifact_city_governance_technology.txt",
+      "legacy_icon": "tech_artifact_tarot_economy",
+      "target_icon": "tech_artifact_city_functional_zoning_painted",
+      "source": "sources/tech_artifact_city_functional_zoning_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 城市功能分区 (city functional zoning). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 城市布局与资源流向可以围绕当前需要重新组织。研究、生产和民生各自获得清晰的位置，调整也需要相应投入。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-e352dab1-d9d3-492f-8e4e-4032ce6fe1f1.png"
+    },
+    {
+      "key": "tech_artifact_civil_engineering_coordination",
+      "title": "文明工程统筹",
+      "definition": "mod/common/technology/artifact_civil_engineering_technology.txt",
+      "legacy_icon": "tech_artifact_covenant_administration",
+      "target_icon": "tech_artifact_civil_engineering_coordination_painted",
+      "source": "sources/tech_artifact_civil_engineering_coordination_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 文明工程统筹 (civil engineering coordination). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 当城市工业开始支撑星际大型工程，建设计划也必须给居民服务、物资储备和运输调度留出位置。中央庭以命运都市统筹分散的采购与施工安排，使公共生活和远方工地能够共享一套可持续的工业计划。文明规模的动员，需要长期承担这些彼此相连的责任。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-9e0dc336-1380-4828-be16-f546c410a621.png"
+    },
+    {
+      "key": "tech_artifact_civilization_joint_recovery",
+      "title": "文明联合恢复",
+      "definition": "mod/common/technology/artifact_civil_reconstruction_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_civilization_joint_recovery_painted",
+      "source": "sources/tech_artifact_civilization_joint_recovery_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 文明联合恢复 (civilization joint recovery). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中央庭曾把疏散、救治、配给与城市重建接续成一项长期责任。进入星海后，这种经验成为各殖民地能够共同调用的恢复方法：防卫仍在继续时，工场也可以开始修复生活与生产所依赖的环境。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-f57ce160-d462-40fb-b394-d7af2cd6cbef.png"
+    },
+    {
+      "key": "tech_artifact_covenant_cogovernance",
+      "title": "文明契约共治",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "legacy_icon": "tech_artifact_covenant_administration",
+      "target_icon": "tech_artifact_covenant_cogovernance_painted",
+      "source": "sources/tech_artifact_covenant_cogovernance_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 文明契约共治 (covenant cogovernance). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 公共资源的分配需要让生产、研究与生活保障都拥有明确的位置。共同约定的调整程序，使城市能够有序改变运行重点。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-1380453f-d65e-4168-97e6-3d3d32d2ac20.png"
+    },
+    {
+      "key": "tech_artifact_close_resonance_weapons",
+      "title": "近程共鸣武器",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "legacy_icon": "tech_artifact_user_combat_doctrine",
+      "target_icon": "tech_artifact_close_resonance_weapons_painted",
+      "source": "sources/tech_artifact_close_resonance_weapons_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 近程共鸣武器 (close resonance weapons). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 近距离持续扰动目标的能量场，可以使护盾难以维持完整结构。快速追踪让共鸣束能够跟随短促而频繁的机动。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-9612a3a8-4890-4650-beb6-3df59291d828.png"
+    },
+    {
+      "key": "tech_artifact_resonance_deflection",
+      "title": "共鸣偏折护盾",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_resonance_deflection_painted",
+      "source": "sources/tech_artifact_resonance_deflection_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 共鸣偏折护盾 (resonance deflection). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 防护场持续重建受击区域，以更快的恢复补偿有限的容量。维持这种响应需要更高的供能。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-1c6bb0e9-2ba4-47c7-8ab7-248e3af426ea.png"
+    },
+    {
+      "key": "tech_artifact_ship_phase_power",
+      "title": "舰载相位供能",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "legacy_icon": "tech_artifact_phase_energy",
+      "target_icon": "tech_artifact_ship_phase_power_painted",
+      "source": "sources/tech_artifact_ship_phase_power_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 舰载相位供能 (ship phase power). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 相位传输装置被整合进常规舰用反应堆，为高负荷装备提供稳定功率。更复杂的结构提高了制造和维护成本。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-b47144ae-dd23-4239-8086-39d02fec8630.png"
+    },
+    {
+      "key": "tech_artifact_phase_maneuvering",
+      "title": "相位机动推进",
+      "definition": "mod/common/technology/artifact_close_combat_technology.txt",
+      "legacy_icon": "tech_artifact_seven_day_logistics",
+      "target_icon": "tech_artifact_phase_maneuvering_painted",
+      "source": "sources/tech_artifact_phase_maneuvering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 相位机动推进 (phase maneuvering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 推进控制把更多功率用于姿态修正和规避动作。舰船获得更灵活的战术机动，同时为持续加速保留不同的取舍。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-5d1a5dc3-4e99-4845-aa09-49e46042378c.png"
+    },
+    {
+      "key": "tech_artifact_crisis_signal_identification",
+      "title": "危机信号鉴别",
+      "definition": "mod/common/technology/artifact_crisis_intelligence_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_crisis_signal_identification_painted",
+      "source": "sources/tech_artifact_crisis_signal_identification_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 危机信号鉴别 (crisis signal identification). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 独立复测留下的边界回应，可以与现场记录中的异常模式相互对照。研究者为能够重现的征兆建立识别标准，让常规观测和公共防务知道应当注意什么，也清楚哪些解释仍然缺乏证据。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-cba64ccc-d481-4f00-9003-4525632ac0ec.png"
+    },
+    {
+      "key": "tech_artifact_emergency_engineering_redundancy",
+      "title": "应急工程冗余",
+      "definition": "mod/common/technology/artifact_engineering_redundancy_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_emergency_engineering_redundancy_painted",
+      "source": "sources/tech_artifact_emergency_engineering_redundancy_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 应急工程冗余 (emergency engineering redundancy). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 灾难中的重建经验让中央庭明白，关键工程不能把全部余地都留给一条供给线。锚定设施开始保存可替换构件和应急调度预算，在常规物流中断时，让已经投入的工作仍有条件继续。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-abde1f56-0cbe-4959-a180-971ded8f9365.png"
+    },
+    {
+      "key": "tech_artifact_environment_buffering",
+      "title": "行星环境缓冲",
+      "definition": "mod/common/technology/artifact_environment_technology.txt",
+      "legacy_icon": "tech_artifact_phase_energy",
+      "target_icon": "tech_artifact_environment_buffering_painted",
+      "source": "sources/tech_artifact_environment_buffering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 行星环境缓冲 (environment buffering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 灾后城市对安全生活空间的需要延伸到了异星。持续供能的缓冲设施为居民区与生产场地维持局部环境，让殖民地能够适应部分恶劣自然条件。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-d58e7c8c-d356-4252-bfac-f093123426ae.png"
+    },
+    {
+      "key": "tech_artifact_limited_field_suppression",
+      "title": "有限场域压制",
+      "definition": "mod/common/technology/artifact_field_suppression_technology.txt",
+      "legacy_icon": "tech_shield_rechargers_1",
+      "target_icon": "tech_artifact_limited_field_suppression_painted",
+      "source": "sources/tech_artifact_limited_field_suppression_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 有限场域压制 (limited field suppression). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 从黑门研究的风险观测中，中央庭学会辨认边界扰动留下的可测征兆。舰用团队将这些记录与稳定场试验结合，把扰动限制在短暂的作战窗口：让敌舰难以维持射控和推进节奏，为常规舰队争取行动时间。  应用：开放中庭级专用场域压制模块。装入A槽后，可付费启动一次本星. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-7470c167-bb06-478e-a0f4-490cbde2135d.png"
+    },
+    {
+      "key": "tech_artifact_precision_landings",
+      "title": "定向登陆学",
+      "definition": "mod/common/technology/artifact_ground_forces_technology.txt",
+      "legacy_icon": "tech_artifact_user_combat_doctrine",
+      "target_icon": "tech_artifact_precision_landings_painted",
+      "source": "sources/tech_artifact_precision_landings_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 定向登陆学 (precision landings). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 明确的作战目标、行动边界与撤离计划，使登陆队能够集中力量完成局部任务，同时减少对周围区域的破坏。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-6601cbfb-d504-4146-9e04-dff8d46e14ef.png"
+    },
+    {
+      "key": "tech_artifact_planetary_garrison",
+      "title": "行星驻防统筹",
+      "definition": "mod/common/technology/artifact_ground_forces_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_planetary_garrison_painted",
+      "source": "sources/tech_artifact_planetary_garrison_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 行星驻防统筹 (planetary garrison). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 防御部署与当地服务、维护和配给设施接续，使守备力量能够长期驻留。动员能力因此成为城市日常组织的一部分。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-2f70aada-5fb5-4964-bbd0-e89371f3c3be.png"
+    },
+    {
+      "key": "tech_artifact_terminal_hull_support",
+      "title": "终解舰体承载",
+      "definition": "mod/common/technology/artifact_hull_support_technology.txt",
+      "legacy_icon": "tech_artifact_user_apotheosis_warfare",
+      "target_icon": "tech_artifact_terminal_hull_support_painted",
+      "source": "sources/tech_artifact_terminal_hull_support_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 终解舰体承载 (terminal hull support). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 神器研究需要普通工业提供仪器、材料与安全环境。中央庭将共鸣设备的负荷记录交给造舰团队，让供能、推进与防护在同一套承载结构上协同运行；能够复制的是经过试验的构件和工艺。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-8194fa77-e5c3-422e-b0ea-4ad39eafca28.png"
+    },
+    {
+      "key": "tech_artifact_civilization_joint_defense",
+      "title": "文明联合防务",
+      "definition": "mod/common/technology/artifact_joint_defense_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_civilization_joint_defense_painted",
+      "source": "sources/tech_artifact_civilization_joint_defense_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 文明联合防务 (civilization joint defense). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中央庭在灾难中积累的守护经验，既来自前线，也来自维持补给、疏散和公共秩序的人们。进入星际时代，地表驻防与轨道星港被纳入同一套可持续的行动安排：让不同岗位共享情报与责任，使一座殖民地能够共同应对威胁。  应用：开放行星联合防务部署。已有驻防方案与同星. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-0ae6f8fe-d0b7-449e-ab34-94dca018e276.png"
+    },
+    {
+      "key": "tech_artifact_joint_combat_core",
+      "title": "联合作战核心",
+      "definition": "mod/common/technology/artifact_joint_operations_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_joint_combat_core_painted",
+      "source": "sources/tech_artifact_joint_combat_core_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 联合作战核心 (joint combat core). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 舰队中的不同舰体承担不同距离和节奏的任务。按职责配置的作战核心协调各自的接敌方式与火力安排。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-9f5dbf37-c188-49f9-bfb7-e98c76744305.png"
+    },
+    {
+      "key": "tech_artifact_expedition_reconstitution",
+      "title": "远征整补体系",
+      "definition": "mod/common/technology/artifact_joint_operations_technology.txt",
+      "legacy_icon": "tech_artifact_seven_day_logistics",
+      "target_icon": "tech_artifact_expedition_reconstitution_painted",
+      "source": "sources/tech_artifact_expedition_reconstitution_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 远征整补体系 (expedition reconstitution). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 联运接收地把物资、训练与人员补充安排在同一流程中。前线需要的后备力量能够在持续供应下做好准备。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-76c03f63-89d5-4da2-8e37-3e1c05b0f0dc.png"
+    },
+    {
+      "key": "tech_artifact_long_range_phase_projection",
+      "title": "长程相位投射",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "legacy_icon": "tech_artifact_user_combat_doctrine",
+      "target_icon": "tech_artifact_long_range_phase_projection_painted",
+      "source": "sources/tech_artifact_long_range_phase_projection_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 长程相位投射 (long range phase projection). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 将相位能量集中并维持到更远距离，使舰队能够在目标接近前展开火力。稳定投射所需的准备限制了开火频率。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-f6a6c903-8633-4801-a4c5-036a54ec3cb7.png"
+    },
+    {
+      "key": "tech_artifact_layered_phase_defense",
+      "title": "分层相位防御",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_layered_phase_defense_painted",
+      "source": "sources/tech_artifact_layered_phase_defense_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 分层相位防御 (layered phase defense). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 多层防护分别处理冲击与穿透，降低单一防护层失效后的风险。分层结构需要更复杂的供能与维护。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-237f079a-81c9-4049-8ff0-d88b69210e13.png"
+    },
+    {
+      "key": "tech_artifact_battle_damage_reclamation",
+      "title": "舰内维修循环",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_battle_damage_reclamation_painted",
+      "source": "sources/tech_artifact_battle_damage_reclamation_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 舰内维修循环 (battle damage reclamation). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 受损材料经过分选与处理，重新进入舰内维修流程。恢复设备和材料循环共同降低长期航行的补给压力。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-a89435fb-d0f7-490a-9842-cd92a3f972f2.png"
+    },
+    {
+      "key": "tech_artifact_hyperspace_coordination",
+      "title": "超空间航行协调",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "legacy_icon": "tech_artifact_seven_day_logistics",
+      "target_icon": "tech_artifact_hyperspace_coordination_painted",
+      "source": "sources/tech_artifact_hyperspace_coordination_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 超空间航行协调 (hyperspace coordination). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 舰载系统持续校正进入航道前的相位条件，减少充能准备中的冗余。舰队因而能够更有效地沿既有航道移动。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-16383227-70b3-44c4-babd-67fbe94900fa.png"
+    },
+    {
+      "key": "tech_artifact_resonance_siege_engineering",
+      "title": "共鸣攻坚工程",
+      "definition": "mod/common/technology/artifact_midgame_military_technology.txt",
+      "legacy_icon": "tech_artifact_user_combat_doctrine",
+      "target_icon": "tech_artifact_resonance_siege_engineering_painted",
+      "source": "sources/tech_artifact_resonance_siege_engineering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 共鸣攻坚工程 (resonance siege engineering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 共鸣防护与重型突破装备共同支撑持续推进。更高耐久让部队能够承担强攻任务，也提高了部署成本与战场破坏。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-893c4287-810b-4bec-9a15-2734352a9698.png"
+    },
+    {
+      "key": "tech_artifact_cross_colony_calibration",
+      "title": "跨殖民地观测联校",
+      "definition": "mod/common/technology/artifact_observation_calibration_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_cross_colony_calibration_painted",
+      "source": "sources/tech_artifact_cross_colony_calibration_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 跨殖民地观测联校 (cross colony calibration). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 同一种扰动在不同殖民地留下的记录，也会混入仪器、环境和观测时序造成的差异。中央庭将长基线阵列与地方观测站纳入共同校核，在保留原始记录的同时辨认这些偏差，使一地积累的经验能够被别处的研究者继续使用。  应用：指定一处长基线基准端与另一星系的一处普通观. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-04043c6f-4686-4858-b64c-ae6a0781ca64.png"
+    },
+    {
+      "key": "tech_artifact_high_dimensional_model_review",
+      "title": "高维模型复核",
+      "definition": "mod/common/technology/artifact_observation_review_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_high_dimensional_model_review_painted",
+      "source": "sources/tech_artifact_high_dimensional_model_review_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 高维模型复核 (high dimensional model review). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 联校让分散记录具有了共同尺度，受控实验则为解释这些记录划定了边界。研究者将假说的适用条件写入可重复审查的档案，再把已经掌握的危机事实和实际损失逐项纳入比对。每一次修正都应说明证据来自哪里，还有哪些问题尚未得到回答。  应用：将黑门观测站升级为高维观. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-eb3c4b9b-29c8-462c-b191-a925fc2f3fdf.png"
+    },
+    {
+      "key": "tech_artifact_post_disaster_record_decoding",
+      "title": "灾后记录解译",
+      "definition": "mod/common/technology/artifact_postcrisis_archive_technology.txt",
+      "legacy_icon": "tech_artifact_relic_archive_restoration",
+      "target_icon": "tech_artifact_post_disaster_record_decoding_painted",
+      "source": "sources/tech_artifact_post_disaster_record_decoding_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 灾后记录解译 (post disaster record decoding). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 共同取得的胜利留下了设备读数、战场记录与幸存者的证言。中央庭把这些资料与保存下来的旧日样本交叉编目，使危机中的经验成为能够继续检验的公共知识，而不是只留在少数人的回忆中。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-8e4deb29-277c-41a4-a409-7ae727f9eeb5.png"
+    },
+    {
+      "key": "tech_artifact_postcrisis_ship_engineering",
+      "title": "终局舰船工程",
+      "definition": "mod/common/technology/artifact_postcrisis_fleet_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_postcrisis_ship_engineering_painted",
+      "source": "sources/tech_artifact_postcrisis_ship_engineering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 终局舰船工程 (postcrisis ship engineering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 危机中共同完成的观测、制造与作战记录，经过解译成为可以继续交付的舰装标准。汇流供能、重型武器与舰内整备被纳入同一套设计，使建造和维持这些装备的工业经验随胜利一起留下。普通舰队得以承接文明付出代价后取得的成果。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-89278e87-fad9-4bda-863b-285f8092ef3d.png"
+    },
+    {
+      "key": "tech_artifact_public_countermeasure_plan",
+      "title": "公共反制预案",
+      "definition": "mod/common/technology/artifact_public_countermeasure_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_public_countermeasure_plan_painted",
+      "source": "sources/tech_artifact_public_countermeasure_plan_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 公共反制预案 (public countermeasure plan). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中央庭把信号识别资料、可复核的工程方法与联防队伍的现场经验写入同一份预案。研究者说明反制能够干预的部分，物资部门准备器材，常规舰队在接触中把有限的机会转化为实际战果。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-12594c34-fa46-477f-a0b5-0939815c6529.png"
+    },
+    {
+      "key": "tech_artifact_standard_parts",
+      "title": "标准构件工程",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_standard_parts_painted",
+      "source": "sources/tech_artifact_standard_parts_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 标准构件工程 (standard parts). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 交界都市的重建让人们认识到，远方送来的零件必须真正能够装上当地的设备。统一的尺寸、公差与接头，使构件能够跨工坊交付、在不同现场接续装配。大型工程的能力从这些可以制造、运输和替换的小部件开始积累。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-cc9fad8c-d39f-42e1-a7c1-34078806505f.png"
+    },
+    {
+      "key": "tech_artifact_colony_public_services",
+      "title": "殖民地公共服务",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_colony_public_services_painted",
+      "source": "sources/tech_artifact_colony_public_services_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 殖民地公共服务 (colony public services). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 交界都市的重建经验首先关乎人的生活：有水、有食物、有能够求助的地方。殖民规划把供给、维护与社区服务一同带入新的家园。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-1896b616-2ae1-4dbc-b3a1-dd7a3668b277.png"
+    },
+    {
+      "key": "tech_artifact_resonance_material_screening",
+      "title": "共鸣材料筛选",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_resonance_material_screening_painted",
+      "source": "sources/tech_artifact_resonance_material_screening_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 共鸣材料筛选 (resonance material screening). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 材料在稳定状态下的表现不足以决定其用途。反复比较不同共鸣条件下的响应，才能选出适合研究与工程的构件。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-d36ac77c-cbdc-4140-8a96-8ae7d72aa2c1.png"
+    },
+    {
+      "key": "tech_artifact_memory_cataloguing",
+      "title": "记忆档案编目",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_seven_day_logistics",
+      "target_icon": "tech_artifact_memory_cataloguing_painted",
+      "source": "sources/tech_artifact_memory_cataloguing_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 记忆档案编目 (memory cataloguing). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 七日轮回结束后，保存下来的档案与幸存者的记述终于能够持续积累。编目工作标明来源、分歧和缺页，让后来者知道哪些经验可以依循，哪些仍待查证。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-a4095b9a-a0b1-432a-90a6-ab54e71959bf.png"
+    },
+    {
+      "key": "tech_artifact_modular_colony_construction",
+      "title": "模块化营建",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_central_court_protocols",
+      "target_icon": "tech_artifact_modular_colony_construction_painted",
+      "source": "sources/tech_artifact_modular_colony_construction_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 模块化营建 (modular colony construction). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 供能、支撑和居住设施在工坊预制为标准模块，现场队伍依照接口接续施工。自律设备承担重复搬运与装配，人员负责校准、检验和异常处置；新增施工单元沿同一套工序扩充，使一次建造的经验能够在更多殖民地复用。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-bb6e452d-2f35-4beb-807d-7aa1fe24f081.png"
+    },
+    {
+      "key": "tech_artifact_public_artifact_theory",
+      "title": "公共神器理论",
+      "definition": "mod/common/technology/artifact_public_theory_technology.txt",
+      "legacy_icon": "tech_artifact_tarot_calculation",
+      "target_icon": "tech_artifact_public_artifact_theory_painted",
+      "source": "sources/tech_artifact_public_artifact_theory_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 公共神器理论 (public artifact theory). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 神器研究逐渐积累了可以相互检验的模型、方法与适用边界。中央庭将这些认识整理为公共工程标准，使异常研究的成果能够走出少数实验室，并继续接受来自实际应用的修正。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-85c9c2d7-8852-4f9c-a08a-16c952336bf5.png"
+    },
+    {
+      "key": "tech_artifact_public_reproduction_protocol",
+      "title": "实验复现体系",
+      "definition": "mod/common/technology/artifact_research_reproduction_technology.txt",
+      "legacy_icon": "tech_artifact_seven_day_logistics",
+      "target_icon": "tech_artifact_public_reproduction_protocol_painted",
+      "source": "sources/tech_artifact_public_reproduction_protocol_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 实验复现体系 (public reproduction protocol). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 研究方法与结果一起保存，其他研究者才能重新建立相同的实验条件。一次试验的价值因此能够延伸到更多殖民地。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-25c90df4-2a96-4e03-a56f-ea09fe963727.png"
+    },
+    {
+      "key": "tech_artifact_research_campus_integration",
+      "title": "科研平台工程",
+      "definition": "mod/common/technology/artifact_research_reproduction_technology.txt",
+      "legacy_icon": "tech_artifact_tarot_calculation",
+      "target_icon": "tech_artifact_research_campus_integration_painted",
+      "source": "sources/tech_artifact_research_campus_integration_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 科研平台工程 (research campus integration). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 黑门研究曾依赖少数难以重建的现场条件。长期科研平台把隔离、标定、演算和人员支持纳入可维护的设施，使已经归档的方法能在其他殖民地重新实施。中央庭因此能够围绕共同的实验条件接续研究，而无需每次从危险的首次接触开始。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-9c835964-51b9-4560-8a21-fd8f4de1e73d.png"
+    },
+    {
+      "key": "tech_artifact_segmented_large_engineering",
+      "title": "分段大型工程",
+      "definition": "mod/common/technology/artifact_segmented_engineering_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_segmented_large_engineering_painted",
+      "source": "sources/tech_artifact_segmented_large_engineering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 分段大型工程 (segmented large engineering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 巨型结构需要把物质处理、构件制造、供能散热和现场装配组织成持续运行的体系。中央庭将交界都市的重建协作延伸到星际施工：自律作业单元沿标准区段扩充，人员逐段校准与验收，让建造能力随着已交付的工程体系增长。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-ed66ab2c-27f5-44b2-8614-3b24833cabc7.png"
+    },
+    {
+      "key": "tech_artifact_shipboard_interface",
+      "title": "神器舰载接口",
+      "definition": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_user_combat_doctrine",
+      "target_icon": "tech_artifact_shipboard_interface_painted",
+      "source": "sources/tech_artifact_shipboard_interface_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 神器舰载接口 (shipboard interface). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 共鸣装置的监测与供能被接入舰体标准接口。舰员通过仪器管理负载，常规船厂也能维护装置周围的承载结构。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-fff396da-2e77-4e30-9dd1-9765ea9f092b.png"
+    },
+    {
+      "key": "tech_artifact_phase_ranging_array",
+      "title": "相位测距阵列",
+      "definition": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_phase_ranging_array_painted",
+      "source": "sources/tech_artifact_phase_ranging_array_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 相位测距阵列 (phase ranging array). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 相位差测量被缩小到舰载尺度。相同的感知基础可以用于拉远观测距离，也可以专注于跟踪交战中的目标。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-8b5e77ae-cde6-4918-a62f-d8e2eb4fd935.png"
+    },
+    {
+      "key": "tech_artifact_runic_hull_armor",
+      "title": "符文舰体装甲",
+      "definition": "mod/common/technology/artifact_shipboard_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_relic_fabrication",
+      "target_icon": "tech_artifact_runic_hull_armor_painted",
+      "source": "sources/tech_artifact_runic_hull_armor_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 符文舰体装甲 (runic hull armor). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 符文结构被嵌入实体装甲，使穿透作用更难绕过防护。材料与维护上的额外投入换来了新的抗打击方式。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-20272d8f-d52d-4ec9-9b2a-71a8a4c53f56.png"
+    },
+    {
+      "key": "tech_artifact_strategic_hull_engineering",
+      "title": "公共战略舰体工程",
+      "definition": "mod/common/technology/artifact_strategic_hull_technology.txt",
+      "legacy_icon": "tech_battleships",
+      "target_icon": "tech_artifact_strategic_hull_engineering_painted",
+      "source": "sources/tech_artifact_strategic_hull_engineering_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 公共战略舰体工程 (strategic hull engineering). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 中庭级把分段装配和承载试验积累的能力用于公共造舰。结构、供能、武备与维护通道围绕共同的作战任务组织，分散工业交付的构件在船厂汇成能够持续服役的舰体。面对未知威胁，中央庭所展示的力量也包括支撑这类舰船建造、补充与整备的文明基础。  应用：开放中庭级战. Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-180be3cc-3578-45e4-9630-92385f84e2ed.png"
+    },
+    {
+      "key": "tech_artifact_interstellar_engineering_coordination",
+      "title": "星系协同基础设施",
+      "definition": "mod/common/technology/artifact_system_engineering_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_interstellar_engineering_coordination_painted",
+      "source": "sources/tech_artifact_interstellar_engineering_coordination_v1.png",
+      "prompt": "One original research technology icon for a space strategy game. Topic 星系协同基础设施 (interstellar engineering coordination). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 巨构级建设的材料、设备与施工队伍不必来自同一颗行星。共同的检验、运输与交接标准把分散工业接入远方工地，让一地完成的备料能够支撑另一星系的装配。中央庭由此开始以星系之间的分工组织工程，同时承担跨越距离的运力与供给成本。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+      "tool_output": "exec-4dddee5a-bd57-4f0f-8b51-59995cc4f8ae.png"
+    }
+  ]
+}

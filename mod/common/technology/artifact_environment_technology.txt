@@ -5,7 +5,7 @@
 # 实现：artifact_environment_buildings按具体行星修正提供局部补偿；维护持续结算，不移除原风险特征或改写星球类型。
 tech_artifact_environment_buffering = {
 	area = society
-	icon = "tech_artifact_phase_energy"
+	icon = "tech_artifact_environment_buffering_painted"
 	cost = 6000
 	tier = 4
 	category = { new_worlds }

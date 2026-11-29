@@ -5,7 +5,7 @@
 # 实现：组件提供固定30功率且占A槽；实际输出来自artifact_shipboard_foundation_components，不替换主反应堆。
 tech_artifact_shipboard_interface = {
 	area = engineering
-	icon = "tech_artifact_user_combat_doctrine"
+	icon = "tech_artifact_shipboard_interface_painted"
 	cost = 1600
 	tier = 2
 	category = {
@@ -27,7 +27,7 @@ tech_artifact_shipboard_interface = {
 # 实现：两种变体共用传感器槽，组件承担范围与追踪取舍；不将观测和射控收益合并为同一免费升级。
 tech_artifact_phase_ranging_array = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_phase_ranging_array_painted"
 	cost = 3600
 	tier = 3
 	category = {
@@ -49,7 +49,7 @@ tech_artifact_phase_ranging_array = {
 # 实现：基础符文装甲读取D15；复合型号另需D09，保留旧装甲与现有舰船设计的解锁条件。
 tech_artifact_runic_hull_armor = {
 	area = engineering
-	icon = "tech_artifact_relic_fabrication"
+	icon = "tech_artifact_runic_hull_armor_painted"
 	cost = 3600
 	tier = 3
 	category = {

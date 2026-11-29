@@ -5,7 +5,7 @@
 # 实现：S/M/L参数显式定义于artifact_close_combat_components；本科技无国家伤害修正，也不赋予防御穿透。
 tech_artifact_close_resonance_weapons = {
 	area = physics
-	icon = "tech_artifact_user_combat_doctrine"
+	icon = "tech_artifact_close_resonance_weapons_painted"
 	cost = 3600
 	tier = 3
 	category = {
@@ -27,7 +27,7 @@ tech_artifact_close_resonance_weapons = {
 # 实现：偏折护盾的容量、回复与耗能由各尺寸组件定义；硬化不是本研究的固有收益。
 tech_artifact_resonance_deflection = {
 	area = physics
-	icon = "tech_artifact_relic_fabrication"
+	icon = "tech_artifact_resonance_deflection_painted"
 	cost = 3600
 	tier = 3
 	category = {
@@ -49,7 +49,7 @@ tech_artifact_resonance_deflection = {
 # 实现：公共反应堆族由组件和舰体限制决定；个人专属核心及未来D13承载条件另行处理。
 tech_artifact_ship_phase_power = {
 	area = physics
-	icon = "tech_artifact_phase_energy"
+	icon = "tech_artifact_ship_phase_power_painted"
 	cost = 3600
 	tier = 3
 	category = {
@@ -71,7 +71,7 @@ tech_artifact_ship_phase_power = {
 # 实现：使用常规thruster槽；当前速度、闪避和功耗取舍由组件定义，不开放跃迁或更改FTL类型。
 tech_artifact_phase_maneuvering = {
 	area = engineering
-	icon = "tech_artifact_seven_day_logistics"
+	icon = "tech_artifact_phase_maneuvering_painted"
 	cost = 3600
 	tier = 3
 	category = {

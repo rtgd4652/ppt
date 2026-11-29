@@ -3,7 +3,7 @@
 # 工程语义：文明动员在本节点只落实为既有都市方案与指定费用统筹；不新增普遍折扣、社会模拟或第二座命运都市。
 tech_artifact_civil_engineering_coordination = {
 	area = society
-	icon = "tech_artifact_covenant_administration"
+	icon = "tech_artifact_civil_engineering_coordination_painted"
 	cost = 30000
 	tier = 5
 	category = { statecraft }

@@ -5,7 +5,7 @@
 # 实现：独立陆军类型由artifact_ground_forces_armies定义；降低附带伤害不等于保证居民或建筑免受损失。
 tech_artifact_precision_landings = {
 	area = society
-	icon = "tech_artifact_user_combat_doctrine"
+	icon = "tech_artifact_precision_landings_painted"
 	cost = 1600
 	tier = 2
 	category = { military_theory }
@@ -23,7 +23,7 @@ tech_artifact_precision_landings = {
 # 实现：驻防由artifact_garrison状态与有效建筑派生原生防御军；失控和供源失效按现有规则处理，不生成可免费循环运出的进攻军。
 tech_artifact_planetary_garrison = {
 	area = society
-	icon = "tech_artifact_central_court_protocols"
+	icon = "tech_artifact_planetary_garrison_painted"
 	cost = 3600
 	tier = 3
 	category = { military_theory }
