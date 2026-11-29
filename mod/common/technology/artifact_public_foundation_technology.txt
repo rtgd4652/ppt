@@ -5,7 +5,7 @@
 # 实现：解锁基准观测站；低级建造与高级接续由建筑定义管理，不由研究完成事件直接造楼。
 tech_artifact_baseline_observation_calibration = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_baseline_observation_calibration_painted"
 	cost = 300
 	tier = 1
 	category = {

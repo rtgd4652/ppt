@@ -1,0 +1,122 @@
+{
+  "batch": "painted_technology_batch03",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "tech_artifact_intercolony_transport",
+      "title": "星际物资联运",
+      "target_gfx": "GFX_tech_artifact_intercolony_transport_painted",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "previous_icon": "tech_artifact_seven_day_logistics",
+      "source": "art/icons/painted_technology_batch03/sources/tech_artifact_intercolony_transport_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch03/exports/tech_artifact_intercolony_transport_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_intercolony_transport_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_intercolony_transport"
+      ]
+    },
+    {
+      "key": "tech_artifact_strategic_engineering_supply",
+      "title": "战略工程供应",
+      "target_gfx": "GFX_tech_artifact_strategic_engineering_supply_painted",
+      "definition": "mod/common/technology/artifact_strategic_supply_technology.txt",
+      "previous_icon": "tech_artifact_resonance_manufacturing",
+      "source": "art/icons/painted_technology_batch03/sources/tech_artifact_strategic_engineering_supply_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch03/exports/tech_artifact_strategic_engineering_supply_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_strategic_engineering_supply_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_strategic_engineering_supply"
+      ]
+    },
+    {
+      "key": "tech_artifact_baseline_observation_calibration",
+      "title": "基准观测标定",
+      "target_gfx": "GFX_tech_artifact_baseline_observation_calibration_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch03/sources/tech_artifact_baseline_observation_calibration_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch03/exports/tech_artifact_baseline_observation_calibration_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_baseline_observation_calibration_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_baseline_observation_calibration"
+      ]
+    },
+    {
+      "key": "tech_artifact_multi_source_comparison",
+      "title": "多源异常比对",
+      "target_gfx": "GFX_tech_artifact_multi_source_comparison_painted",
+      "definition": "mod/common/technology/artifact_midgame_observation_energy_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch03/sources/tech_artifact_multi_source_comparison_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch03/exports/tech_artifact_multi_source_comparison_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_multi_source_comparison_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_multi_source_comparison"
+      ]
+    }
+  ]
+}

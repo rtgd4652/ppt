@@ -1,5 +1,7 @@
 # 相位供能与物资循环科技图标
 
+2026-11-29 用户已批准四张图标的外观。游戏内显示待集中验收。
+
 | 研究线 | 图标一 | 图标二 |
 | --- | --- | --- |
 | 相位供能 | ![低损耗相位传输](exports/tech_artifact_low_loss_phase_transmission_128.png) 低损耗相位传输 | ![相位能源网](exports/tech_artifact_phase_energy_128.png) 相位能源网 |

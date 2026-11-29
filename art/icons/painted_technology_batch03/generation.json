@@ -1,0 +1,47 @@
+{
+  "batch": "painted_technology_batch03",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "tech_artifact_intercolony_transport",
+      "title": "星际物资联运",
+      "definition": "mod/common/technology/artifact_civil_supply_technology.txt",
+      "legacy_icon": "tech_artifact_seven_day_logistics",
+      "target_icon": "tech_artifact_intercolony_transport_painted",
+      "source": "sources/tech_artifact_intercolony_transport_v1.png",
+      "prompt": "Original sci-fi strategy research icon, depict two compact transfer docks linked by a curved cyan route, one orange sealed freight capsule moves between them. Isometric realistic painted hard-surface, dark navy and silver alloys, isolated compact apparatus and legible 128px silhouette. Square true transparent RGBA with clear margins, no words, scenery, buildings or background.",
+      "tool_output": "exec-32f420b0-8145-47d2-805a-20369e3676fd.png"
+    },
+    {
+      "key": "tech_artifact_strategic_engineering_supply",
+      "title": "战略工程供应",
+      "definition": "mod/common/technology/artifact_strategic_supply_technology.txt",
+      "legacy_icon": "tech_artifact_resonance_manufacturing",
+      "target_icon": "tech_artifact_strategic_engineering_supply_painted",
+      "source": "sources/tech_artifact_strategic_engineering_supply_v1.png",
+      "prompt": "Original sci-fi strategy research icon, depict four orange sealed modular supply blocks slot into one large silver engineering pallet with blue locking clamps. Isometric realistic painted hard-surface, dark navy and silver alloys, isolated compact apparatus and legible 128px silhouette. Square true transparent RGBA with clear margins, no words, scenery, buildings or background.",
+      "tool_output": "exec-ebf2f41d-738f-4221-8fd3-1c9580a4d9a5.png"
+    },
+    {
+      "key": "tech_artifact_baseline_observation_calibration",
+      "title": "基准观测标定",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_baseline_observation_calibration_painted",
+      "source": "sources/tech_artifact_baseline_observation_calibration_v1.png",
+      "prompt": "Original sci-fi strategy research icon, depict three flat phased sensor plates aim at one small floating reference target on precisely aligned thin cyan rays. Isometric realistic painted hard-surface, dark navy and silver alloys, isolated compact apparatus and legible 128px silhouette. Square true transparent RGBA with clear margins, no words, scenery, buildings or background.",
+      "tool_output": "exec-564532a7-4f19-40d4-a7a3-a49e4fd5a277.png"
+    },
+    {
+      "key": "tech_artifact_multi_source_comparison",
+      "title": "多源异常比对",
+      "definition": "mod/common/technology/artifact_midgame_observation_energy_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_multi_source_comparison_painted",
+      "source": "sources/tech_artifact_multi_source_comparison_v1.png",
+      "prompt": "Original sci-fi strategy research icon, depict side by side a flat sensor receiver and a sealed violet specimen capsule, each feeds one colored waveform on a common comparison panel. Isometric realistic painted hard-surface, dark navy and silver alloys, isolated compact apparatus and legible 128px silhouette. Square true transparent RGBA with clear margins, no words, scenery, buildings or background.",
+      "tool_output": "exec-4c448c65-11b8-4211-8ebf-f363ad8e77ee.png"
+    }
+  ]
+}

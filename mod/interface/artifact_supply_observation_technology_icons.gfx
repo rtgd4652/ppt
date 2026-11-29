@@ -1,0 +1,23 @@
+# 公共工业科技图标。母版与开发用纹理保存在本机。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_artifact_intercolony_transport_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_intercolony_transport_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_strategic_engineering_supply_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_strategic_engineering_supply_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_baseline_observation_calibration_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_baseline_observation_calibration_v1.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_tech_artifact_multi_source_comparison_painted"
+		texturefile = "gfx/interface/icons/aemusa_painted_technology_batch03/tech_artifact_multi_source_comparison_v1.dds"
+		alwaystransparent = yes
+	}
+}

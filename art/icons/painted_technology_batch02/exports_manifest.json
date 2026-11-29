@@ -29,7 +29,7 @@
       ],
       "dds_png_roundtrip_equal": true,
       "runtime_status": "pending",
-      "art_review_status": "draft_integrated_pending_human_review",
+      "art_review_status": "appearance_accepted",
       "consumers": [
         "tech_artifact_low_loss_phase_transmission"
       ]
@@ -57,7 +57,7 @@
       ],
       "dds_png_roundtrip_equal": true,
       "runtime_status": "pending",
-      "art_review_status": "draft_integrated_pending_human_review",
+      "art_review_status": "appearance_accepted",
       "consumers": [
         "tech_artifact_phase_energy"
       ]
@@ -85,7 +85,7 @@
       ],
       "dds_png_roundtrip_equal": true,
       "runtime_status": "pending",
-      "art_review_status": "draft_integrated_pending_human_review",
+      "art_review_status": "appearance_accepted",
       "consumers": [
         "tech_artifact_distributed_supply_storage"
       ]
@@ -113,7 +113,7 @@
       ],
       "dds_png_roundtrip_equal": true,
       "runtime_status": "pending",
-      "art_review_status": "draft_integrated_pending_human_review",
+      "art_review_status": "appearance_accepted",
       "consumers": [
         "tech_artifact_byproduct_recycling"
       ]

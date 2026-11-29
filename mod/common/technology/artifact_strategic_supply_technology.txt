@@ -4,7 +4,7 @@
 # 工程语义：工业动员表达对应既有实物集成与交付；全国唯一备料、原材料面额及撤回损耗保持，不自动补给或复制库存。
 tech_artifact_strategic_engineering_supply = {
 	area = engineering
-	icon = "tech_artifact_resonance_manufacturing"
+	icon = "tech_artifact_strategic_engineering_supply_painted"
 	cost = 20000
 	tier = 5
 	category = { industry }

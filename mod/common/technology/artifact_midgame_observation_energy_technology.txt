@@ -5,7 +5,7 @@
 # 实现：收益由观测站的triggered_planet_modifier提供；样本库与高级实验室是同一来源的替代项，停用后失效。
 tech_artifact_multi_source_comparison = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_multi_source_comparison_painted"
 	cost = 1200
 	tier = 2
 	category = {
