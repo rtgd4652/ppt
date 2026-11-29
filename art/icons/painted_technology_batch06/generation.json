@@ -39,9 +39,15 @@
       "definition": "mod/common/technology/aemusa_technology.txt",
       "legacy_icon": "tech_artifact_tarot_calculation",
       "target_icon": "tech_artifact_tarot_calculation_painted",
-      "source": "sources/tech_artifact_tarot_calculation_v1.png",
-      "prompt": "One original research technology icon for a space strategy game. Topic 塔罗演算 (tarot calculation). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 爱缪莎的塔罗与计算能力为异常研究提供了独特案例。研究者记录牌阵、判断条件与实际结果，尝试提炼可由仪器和实验检验的分析方法。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
-      "tool_output": "exec-284e5478-1ff7-45c2-9470-85fa061907d7.png"
+      "source": "sources/tech_artifact_tarot_calculation_v2.png",
+      "prompt": "Original isometric sci-fi research icon about mathematical inference from a tarot spread. Three small recognizable dark navy tarot cards with abstract original sun, crescent and star emblems sit face-up as input nodes in a triangular spread. Between them, thin cyan lines reveal two branching possible relationships; one selected amber path converges on a simple circular result node with a tiny confirmation dot. Cards occupy a third of silhouette, diagram is the focus. No scanner, light cone, scanning hardware, sweeping beam, monitor or text. Compact coherent triangular silhouette, silver and navy fittings, hand-painted realistic game icon readable at 128px. Square true alpha transparent background with clear margins around entire artwork.",
+      "tool_output": "exec-4fca87b3-07a8-440b-82ba-84716a40765f.png",
+      "previous_version": {
+        "source": "sources/tech_artifact_tarot_calculation_v1.png",
+        "prompt": "One original research technology icon for a space strategy game. Topic 塔罗演算 (tarot calculation). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 爱缪莎的塔罗与计算能力为异常研究提供了独特案例。研究者记录牌阵、判断条件与实际结果，尝试提炼可由仪器和实验检验的分析方法。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
+        "tool_output": "exec-284e5478-1ff7-45c2-9470-85fa061907d7.png"
+      },
+      "revision": "v2"
     },
     {
       "key": "tech_artifact_relic_fabrication",
