@@ -47,7 +47,9 @@
         "prompt": "One original research technology icon for a space strategy game. Topic 塔罗演算 (tarot calculation). Design a single concrete apparatus, specimen, or small visual process uniquely expressing this topic. Design brief for meaning only: 爱缪莎的塔罗与计算能力为异常研究提供了独特案例。研究者记录牌阵、判断条件与实际结果，尝试提炼可由仪器和实验检验的分析方法。  . Do not write any of the brief or text in the picture. Strong silhouette with 2–3 clear forms legible at 128 pixels. Public engineering visual language is brushed silver, navy and restrained cyan functional light with selective amber or violet as semantically useful; distinct motifs for economic, observation, civic and vessel topics; futuristic painterly hard-surface three-quarter view. Square 1:1 composition, centered entirely within safe margins, transparent RGBA surrounding it, no scenery, no frame, no text.",
         "tool_output": "exec-284e5478-1ff7-45c2-9470-85fa061907d7.png"
       },
-      "revision": "v2"
+      "revision": "v2",
+      "art_review_status": "appearance_accepted",
+      "appearance_feedback": "2026-11-29 用户批准第37项新版外观。"
     },
     {
       "key": "tech_artifact_relic_fabrication",

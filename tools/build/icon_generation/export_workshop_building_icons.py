@@ -112,7 +112,7 @@ def main():
             source_png=png.relative_to(ROOT).as_posix(), target=dds.relative_to(ROOT).as_posix(),
             size=[128, 128], alpha_extrema=list(small.getchannel('A').getextrema()),
             dds_png_roundtrip_equal=True, runtime_status='pending',
-            art_review_status=art_status))
+            art_review_status=record.get('art_review_status', art_status)))
 
     names = {row['target_gfx'] for row in results}
     for path in (ROOT / 'mod/interface').glob('*.gfx'):
