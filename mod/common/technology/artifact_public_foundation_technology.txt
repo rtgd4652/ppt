@@ -69,7 +69,7 @@ tech_artifact_colony_public_services = {
 # 实现：样本分析使用artifact_foundation共享项目槽，3次有效月度完成；实际扣费、暂停和清理由项目效果处理。
 tech_artifact_sample_containment = {
 	area = physics
-	icon = "tech_artifact_black_gate_observation"
+	icon = "tech_artifact_sample_containment_painted"
 	cost = 400
 	tier = 1
 	category = {

@@ -1,0 +1,37 @@
+{
+  "batch": "painted_technology_batch05",
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "assets": [
+    {
+      "key": "tech_artifact_sample_containment",
+      "title": "异常样本封存",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_sample_containment_painted",
+      "source": "sources/tech_artifact_sample_containment_v1.png",
+      "prompt": "Original sci-fi strategy research icon closeup of a compact heavily sealed double wall horizontal transparent specimen canister, violet irregular anomaly fragment behind thick glass, silver locking collars and amber seal indicators. Isometric realistic painterly hard surface, silver and navy chassis, clear bold silhouette readable at 128px. Square true RGBA alpha, isolated complete object with margin, no background, scenery, text, labels or building.",
+      "tool_output": "exec-fcfca3be-a119-4473-aac4-6e901f06b941.png"
+    },
+    {
+      "key": "tech_artifact_controlled_boundary_experiments",
+      "title": "受控边界实验",
+      "definition": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+      "legacy_icon": "tech_artifact_black_gate_observation",
+      "target_icon": "tech_artifact_controlled_boundary_experiments_painted",
+      "source": "sources/tech_artifact_controlled_boundary_experiments_v1.png",
+      "prompt": "Original sci-fi strategy research icon closeup of flat rectangular experiment platform with four corner instrumentation emitters making a small cyan square field over a dark violet ripple, built-in amber measurement console. Isometric realistic painterly hard surface, silver and navy chassis, clear bold silhouette readable at 128px. Square true RGBA alpha, isolated complete object with margin, no background, scenery, text, labels or building.",
+      "tool_output": "exec-4e1156ee-dd85-4283-96fb-7d37e6ef7e53.png"
+    },
+    {
+      "key": "tech_artifact_stable_rule_interface",
+      "title": "边界稳定理论",
+      "definition": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+      "legacy_icon": "tech_artifact_tarot_calculation",
+      "target_icon": "tech_artifact_stable_rule_interface_painted",
+      "source": "sources/tech_artifact_stable_rule_interface_v1.png",
+      "prompt": "Original sci-fi strategy research icon closeup of two precisely aligned silver frames holding a clearly flat upright cyan boundary membrane, smoothly flattening a warped violet grid on one side into uniform blue squares on the other. Isometric realistic painterly hard surface, silver and navy chassis, clear bold silhouette readable at 128px. Square true RGBA alpha, isolated complete object with margin, no background, scenery, text, labels or building.",
+      "tool_output": "exec-6155aa9f-d58c-4aeb-ae22-02ca0b354085.png"
+    }
+  ]
+}

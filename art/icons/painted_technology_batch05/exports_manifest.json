@@ -1,0 +1,94 @@
+{
+  "batch": "painted_technology_batch05",
+  "revision": "v1",
+  "gameplay_unchanged": true,
+  "unrelated_icons_unchanged": true,
+  "format": "DDS uncompressed RGBA8",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "tech_artifact_sample_containment",
+      "title": "异常样本封存",
+      "target_gfx": "GFX_tech_artifact_sample_containment_painted",
+      "definition": "mod/common/technology/artifact_public_foundation_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch05/sources/tech_artifact_sample_containment_v1.png",
+      "source_size": [
+        1312,
+        1199
+      ],
+      "source_png": "art/icons/painted_technology_batch05/exports/tech_artifact_sample_containment_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch05/tech_artifact_sample_containment_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_sample_containment"
+      ]
+    },
+    {
+      "key": "tech_artifact_controlled_boundary_experiments",
+      "title": "受控边界实验",
+      "target_gfx": "GFX_tech_artifact_controlled_boundary_experiments_painted",
+      "definition": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+      "previous_icon": "tech_artifact_black_gate_observation",
+      "source": "art/icons/painted_technology_batch05/sources/tech_artifact_controlled_boundary_experiments_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch05/exports/tech_artifact_controlled_boundary_experiments_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch05/tech_artifact_controlled_boundary_experiments_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_controlled_boundary_experiments"
+      ]
+    },
+    {
+      "key": "tech_artifact_stable_rule_interface",
+      "title": "边界稳定理论",
+      "target_gfx": "GFX_tech_artifact_stable_rule_interface_painted",
+      "definition": "mod/common/technology/artifact_boundary_engineering_technology.txt",
+      "previous_icon": "tech_artifact_tarot_calculation",
+      "source": "art/icons/painted_technology_batch05/sources/tech_artifact_stable_rule_interface_v1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_png": "art/icons/painted_technology_batch05/exports/tech_artifact_stable_rule_interface_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_technology_batch05/tech_artifact_stable_rule_interface_v1.dds",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "dds_png_roundtrip_equal": true,
+      "runtime_status": "pending",
+      "art_review_status": "draft_integrated_pending_human_review",
+      "consumers": [
+        "tech_artifact_stable_rule_interface"
+      ]
+    }
+  ]
+}
