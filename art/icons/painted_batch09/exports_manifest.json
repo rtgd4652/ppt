@@ -740,13 +740,13 @@
       "target_gfx": "GFX_building_artifact_baseline_observation_station_painted",
       "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
       "previous_icon": "building_artifact_black_gate_observatory",
-      "source": "art/icons/painted_batch09/sources/building_artifact_baseline_observation_station_v1.png",
+      "source": "art/icons/painted_batch09/sources/building_artifact_baseline_observation_station_v2.png",
       "source_size": [
         1254,
         1254
       ],
-      "source_png": "art/icons/painted_batch09/exports/building_artifact_baseline_observation_station_128.png",
-      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_baseline_observation_station_v1.dds",
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_baseline_observation_station_v2_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_baseline_observation_station_v2.dds",
       "size": [
         128,
         128
@@ -880,13 +880,13 @@
       "target_gfx": "GFX_building_artifact_large_engineering_yard_painted",
       "definition": "mod/common/buildings/artifact_segmented_engineering_buildings.txt",
       "previous_icon": "building_artifact_relic_workshop",
-      "source": "art/icons/painted_batch09/sources/building_artifact_large_engineering_yard_v1.png",
+      "source": "art/icons/painted_batch09/sources/building_artifact_large_engineering_yard_v2.png",
       "source_size": [
         1254,
         1254
       ],
-      "source_png": "art/icons/painted_batch09/exports/building_artifact_large_engineering_yard_128.png",
-      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_large_engineering_yard_v1.dds",
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_large_engineering_yard_v2_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_large_engineering_yard_v2.dds",
       "size": [
         128,
         128
@@ -908,13 +908,13 @@
       "target_gfx": "GFX_building_artifact_engineering_supply_yard_painted",
       "definition": "mod/common/buildings/artifact_strategic_supply_buildings.txt",
       "previous_icon": "building_artifact_relic_workshop",
-      "source": "art/icons/painted_batch09/sources/building_artifact_engineering_supply_yard_v1.png",
+      "source": "art/icons/painted_batch09/sources/building_artifact_engineering_supply_yard_v2.png",
       "source_size": [
         1254,
         1254
       ],
-      "source_png": "art/icons/painted_batch09/exports/building_artifact_engineering_supply_yard_128.png",
-      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_engineering_supply_yard_v1.dds",
+      "source_png": "art/icons/painted_batch09/exports/building_artifact_engineering_supply_yard_v2_128.png",
+      "target": "mod/gfx/interface/icons/aemusa_painted_batch09/building_artifact_engineering_supply_yard_v2.dds",
       "size": [
         128,
         128

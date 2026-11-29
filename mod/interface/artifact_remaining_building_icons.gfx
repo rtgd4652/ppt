@@ -132,7 +132,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_building_artifact_baseline_observation_station_painted"
-		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_baseline_observation_station_v1.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_baseline_observation_station_v2.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
@@ -157,12 +157,12 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_building_artifact_large_engineering_yard_painted"
-		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_large_engineering_yard_v1.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_large_engineering_yard_v2.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
 		name = "GFX_building_artifact_engineering_supply_yard_painted"
-		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_engineering_supply_yard_v1.dds"
+		texturefile = "gfx/interface/icons/aemusa_painted_batch09/building_artifact_engineering_supply_yard_v2.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {

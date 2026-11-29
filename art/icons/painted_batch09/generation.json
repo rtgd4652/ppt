@@ -269,9 +269,15 @@
       "definition": "mod/common/buildings/artifact_public_foundation_buildings.txt",
       "legacy_icon": "building_artifact_black_gate_observatory",
       "target_icon": "building_artifact_baseline_observation_station_painted",
-      "source": "sources/building_artifact_baseline_observation_station_v1.png",
-      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict simple baseline observation station with a single tripod telescope looking upward.",
-      "tool_output": "exec-051a2b06-0985-4df1-b50c-8102a9bfa390.png"
+      "source": "sources/building_artifact_baseline_observation_station_v2.png",
+      "prompt": "Original sci-fi strategy game building icon. Low asymmetric baseline metrology station with three fixed flat phased sensor tiles on separated short piers, cyan calibration lines converge along a vertical light plane over an inset timing reference. No telescope, dome, dishes or optical tube. Dark navy and brushed silver panels, cyan functional lights, isometric hand painted realistic hard surface, clearly readable at 128 pixels. Square centered complete silhouette and true transparent alpha, no backdrop, no words.",
+      "tool_output": "exec-4c24b52a-4ca8-44bb-ba67-96e9c1c8a799.png",
+      "previous_version": {
+        "source": "sources/building_artifact_baseline_observation_station_v1.png",
+        "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict simple baseline observation station with a single tripod telescope looking upward.",
+        "tool_output": "exec-051a2b06-0985-4df1-b50c-8102a9bfa390.png"
+      },
+      "revision": "v2"
     },
     {
       "key": "building_artifact_community_service_center",
@@ -319,9 +325,15 @@
       "definition": "mod/common/buildings/artifact_segmented_engineering_buildings.txt",
       "legacy_icon": "building_artifact_relic_workshop",
       "target_icon": "building_artifact_large_engineering_yard_painted",
-      "source": "sources/building_artifact_large_engineering_yard_v1.png",
-      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict broad segmented construction yard with overhead gantries positioning a partially assembled large framework.",
-      "tool_output": "exec-217253d7-fb1b-4f32-8619-f0301ca0e4af.png"
+      "source": "sources/building_artifact_large_engineering_yard_v2.png",
+      "prompt": "Original sci-fi strategy game building icon. Two low split rows of electromagnetic alignment emitters suspend a partially assembled massive hexagonal structural frame over an open deep fabrication berth. No cranes, hoists, cables or overhead gantry. Dark navy and brushed silver panels, cyan functional lights, isometric hand painted realistic hard surface, clearly readable at 128 pixels. Square centered complete silhouette and true transparent alpha, no backdrop, no words.",
+      "tool_output": "exec-30bde1d2-a09d-4306-8b28-70f997b8621a.png",
+      "previous_version": {
+        "source": "sources/building_artifact_large_engineering_yard_v1.png",
+        "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict broad segmented construction yard with overhead gantries positioning a partially assembled large framework.",
+        "tool_output": "exec-217253d7-fb1b-4f32-8619-f0301ca0e4af.png"
+      },
+      "revision": "v2"
     },
     {
       "key": "building_artifact_engineering_supply_yard",
@@ -329,9 +341,15 @@
       "definition": "mod/common/buildings/artifact_strategic_supply_buildings.txt",
       "legacy_icon": "building_artifact_relic_workshop",
       "target_icon": "building_artifact_engineering_supply_yard_painted",
-      "source": "sources/building_artifact_engineering_supply_yard_v1.png",
-      "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict engineering supply integration yard with three container stacks feeding a central industrial loading frame.",
-      "tool_output": "exec-194379ac-97a2-4ae5-844a-06b6d34f02b2.png"
+      "source": "sources/building_artifact_engineering_supply_yard_v2.png",
+      "prompt": "Original sci-fi strategy game building icon. Compact multiway enclosed logistics building with three embedded linear magnetic cargo channels converge into central indexing hub, sealed copper rectangular engineering cargo payloads visibly being routed into one assembled supply cassette. No cranes, gantries, hooks or towers. Dark navy and brushed silver panels, cyan functional lights, isometric hand painted realistic hard surface, clearly readable at 128 pixels. Square centered complete silhouette and true transparent alpha, no backdrop, no words.",
+      "tool_output": "exec-9952850b-2d05-499a-9e96-7aaaa88d1b91.png",
+      "previous_version": {
+        "source": "sources/building_artifact_engineering_supply_yard_v1.png",
+        "prompt": "Square 1:1 true transparent RGBA original space strategy game building icon. One isolated complete building, centered with generous empty transparent margins, no scenery or background, no words. Three-quarter isometric hard-surface painterly rendering, dark navy and silver alloy with restrained cyan and amber functional lights, bold distinct silhouette legible at 128 px. Depict engineering supply integration yard with three container stacks feeding a central industrial loading frame.",
+        "tool_output": "exec-194379ac-97a2-4ae5-844a-06b6d34f02b2.png"
+      },
+      "revision": "v2"
     },
     {
       "key": "artifact_orbital_observation_link",

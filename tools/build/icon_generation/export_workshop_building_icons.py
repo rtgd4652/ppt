@@ -79,8 +79,10 @@ def main():
         with Image.open(BytesIO(dds_bytes.getvalue())) as readback:
             assert readback.size == (128, 128)
             assert readback.convert('RGBA').tobytes() == small.tobytes()
-        png = batch / 'exports' / f'{key}{suffix}_128.png'
-        dds = target / f'{key}_{revision}.dds'
+        asset_revision = record.get('revision', revision)
+        asset_suffix = '' if asset_revision == 'v1' else f'_{asset_revision}'
+        png = batch / 'exports' / f'{key}{asset_suffix}_128.png'
+        dds = target / f'{key}_{asset_revision}.dds'
         outputs.extend(((png, png_bytes.getvalue()), (dds, dds_bytes.getvalue())))
 
         # 在已经存在的目标定义内只替换首个 icon；逐对象核对字段防止误改共享引用。
@@ -124,6 +126,7 @@ def main():
             row = next(r for r in results if r['target_gfx'] == scalar(sprite, 'name'))
             allowed = {(target / f'{row["key"]}_{version}.dds').relative_to(ROOT / 'mod').as_posix()
                        for version in versions}
+            allowed.add(Path(row['target']).relative_to('mod').as_posix())
             assert scalar(sprite, 'texturefile') in allowed
     for path, data in outputs:
         validate_output(path, data)
