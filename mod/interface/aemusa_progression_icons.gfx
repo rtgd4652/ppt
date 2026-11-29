@@ -16,17 +16,17 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_tradition_category_icon_tradition_artifact_court"
-		textureFile = "gfx/interface/icons/traditions/tradition_icon_artifact_court.dds"
+		textureFile = "gfx/interface/icons/aemusa_painted_traditions/tradition_icon_artifact_court_v1.dds"
 	}
 
 	# 神器使传统节点图标使用自绘资源，避免继续借用原版传统图标。
-	spriteType = { name = "GFX_tr_artifact_court_adopt" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_adopt.dds" }
-	spriteType = { name = "GFX_tr_artifact_court_finish" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_finish.dds" }
-	spriteType = { name = "GFX_tr_artifact_court_black_gate_watch" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_black_gate_watch.dds" }
-	spriteType = { name = "GFX_tr_artifact_court_seven_guardians" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_seven_guardians.dds" }
-	spriteType = { name = "GFX_tr_artifact_court_tarot_archive" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_tarot_archive.dds" }
-	spriteType = { name = "GFX_tr_artifact_court_city_network" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_city_network.dds" }
-	spriteType = { name = "GFX_tr_artifact_court_final_day" textureFile = "gfx/interface/icons/traditions/tr_artifact_court_final_day.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_adopt" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_adopt_v1.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_finish" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_finish_v1.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_black_gate_watch" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_black_gate_watch_v1.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_seven_guardians" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_seven_guardians_v1.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_tarot_archive" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_tarot_archive_v1.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_city_network" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_city_network_v1.dds" }
+	spriteType = { name = "GFX_tr_artifact_court_final_day" textureFile = "gfx/interface/icons/aemusa_painted_traditions/tr_artifact_court_final_day_v1.dds" }
 
 	# 飞升图标分为神器使物种线与爱缪莎个人线。
 	spriteType = {
