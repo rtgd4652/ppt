@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "key": "ap_artifact_court_destiny",
+  "source": "ap_artifact_court_destiny_v1.png",
+  "tool_output": "exec-1ab5e727-a584-409c-81b5-bad6b5130b29.png",
+  "prompt": "Original personal ascension perk emblem for a sci-fi strategy game, concept: a calculating navigator chooses a future for a protected fleet. Compact shield-shaped brushed silver and midnight navy badge framing one upright navy tarot card with original gold eight-point star, one chosen ruby-gold trajectory curves around it and resolves above a tiny stylized fleet-wing silhouette; a second faint cyan branch remains visible. Restrained magenta accents, confident ceremonial focal point, no crown, character, writing, numbers, copied symbols, background or scenery. Square true transparent RGBA, ample margins, very clean distinct forms legible at 64px, painterly realistic metal.",
+  "size": [
+    64,
+    64
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending"
+}

@@ -41,7 +41,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_ap_artifact_court_destiny"
-		texturefile = "gfx/interface/icons/ascension_perks/ap_artifact_court_destiny.dds"
+		texturefile = "gfx/interface/icons/aemusa_personal_ascension/ap_artifact_court_destiny_v1.dds"
 		alwaystransparent = yes
 	}
 }
