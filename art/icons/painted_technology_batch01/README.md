@@ -1,5 +1,7 @@
 # 公共工业科技图标
 
+2026-11-29 用户反馈「看着还可以，我们没有什么反对意见」。本批外观无修改意见，后续公共工程科技可沿用工艺特写的画法。游戏内显示待集中验收。
+
 | 研究线 | 图标一 | 图标二 |
 | --- | --- | --- |
 | 合金 | ![共鸣制造体系](exports/tech_artifact_resonance_manufacturing_128.png) 共鸣制造体系 | ![共鸣精密制造](exports/tech_artifact_manufacturing_quality_control_128.png) 共鸣精密制造 |
