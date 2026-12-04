@@ -1635,6 +1635,12 @@ country_event = {
 		name = aemusa_finale.200.close
 		default_hide_option = yes
 	}
+	# 从结局回顾直接进入奖励通讯，仍由原尾声资格决定是否开放。
+	option = {
+		name = aemusa_finale.210.reward
+		trigger = { aemusa_fate_reward_available = yes }
+		hidden_effect = { country_event = { id = aemusa_fate_reward.1 } }
+	}
 	option = {
 		name = aemusa_finale.handover
 		trigger = { artifact_postcrisis_handover_visible = yes }
