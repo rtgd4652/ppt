@@ -50,7 +50,7 @@ artifact_relic_artificer = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = foundry
+			icon = "artifact_relic_artificer_painted"
 		}
 	}
 	category = specialist
@@ -227,7 +227,7 @@ artifact_civic_artisan = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = artisan
+			icon = "artifact_civic_artisan_painted"
 		}
 	}
 	category = specialist

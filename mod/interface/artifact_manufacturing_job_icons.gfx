@@ -1,0 +1,7 @@
+# 制造岗位专属图标。
+spriteTypes = {
+	spriteType = { name = "GFX_job_artifact_standard_parts_worker_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_standard_parts_worker_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_relic_artificer_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_relic_artificer_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_basic_civic_artisan_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_basic_civic_artisan_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_civic_artisan_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_civic_artisan_v1.dds" alwaystransparent = yes }
+}

@@ -1,0 +1,47 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_standard_parts_worker",
+      "title": "标准件技工",
+      "legacy_icon": "foundry",
+      "prompt": "Original sci-fi strategy job icon, silver standardized modular coupling held by cyan alignment jig. Extremely simple strong silhouette readable at 30 pixels. Square centered isolated cutout with generous margins, true transparent RGBA, navy and silver industrial design, no text or background.",
+      "source": "sources/artifact_standard_parts_worker_v1.png",
+      "preview": "exports/artifact_standard_parts_worker_30.png",
+      "definition": "mod/common/pop_jobs/artifact_public_foundation_jobs.txt",
+      "source_output": "exec-94d7ef05-ec5b-4fc1-87ad-09c6fbdf5b88.png"
+    },
+    {
+      "key": "artifact_relic_artificer",
+      "title": "神器铸造师",
+      "legacy_icon": "foundry",
+      "prompt": "Original sci-fi strategy job icon, violet artifact shard being shaped by silver precision jaws. Extremely simple strong silhouette readable at 30 pixels. Square centered isolated cutout with generous margins, true transparent RGBA, navy and silver industrial design, no text or background.",
+      "source": "sources/artifact_relic_artificer_v1.png",
+      "preview": "exports/artifact_relic_artificer_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-32afa3c8-fb74-4573-a0a9-fe205442657e.png"
+    },
+    {
+      "key": "artifact_basic_civic_artisan",
+      "title": "民生技工",
+      "legacy_icon": "artisan",
+      "prompt": "Original sci-fi strategy job icon, one amber sealed consumer goods cube under a small silver press. Extremely simple strong silhouette readable at 30 pixels. Square centered isolated cutout with generous margins, true transparent RGBA, navy and silver industrial design, no text or background.",
+      "source": "sources/artifact_basic_civic_artisan_v1.png",
+      "preview": "exports/artifact_basic_civic_artisan_30.png",
+      "definition": "mod/common/pop_jobs/artifact_public_foundation_jobs.txt",
+      "source_output": "exec-1f9759bf-418a-4ded-8e49-b305f874f1fd.png"
+    },
+    {
+      "key": "artifact_civic_artisan",
+      "title": "神器工艺师",
+      "legacy_icon": "artisan",
+      "prompt": "Original sci-fi strategy job icon, two bright copper consumer goods cubes around a cyan precision fabrication head. Extremely simple strong silhouette readable at 30 pixels. Square centered isolated cutout with generous margins, true transparent RGBA, navy and silver industrial design, no text or background.",
+      "source": "sources/artifact_civic_artisan_v1.png",
+      "preview": "exports/artifact_civic_artisan_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-1e3a062e-074d-45bf-99b5-0139f12816e2.png"
+    }
+  ]
+}

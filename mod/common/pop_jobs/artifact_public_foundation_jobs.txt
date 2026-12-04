@@ -46,7 +46,7 @@ artifact_junior_observer = {
 artifact_standard_parts_worker = {
 	swappable_data = {
 		default = {
-			icon = "foundry"
+			icon = "artifact_standard_parts_worker_painted"
 		}
 	}
 	category = specialist
@@ -137,7 +137,7 @@ artifact_community_coordinator = {
 artifact_basic_civic_artisan = {
 	swappable_data = {
 		default = {
-			icon = "artisan"
+			icon = "artifact_basic_civic_artisan_painted"
 		}
 	}
 	category = specialist
