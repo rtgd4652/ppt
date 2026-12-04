@@ -39,6 +39,10 @@ aemusa_fate_reward_claim_galaxy = {
 					limit = { NOT = { is_owned_by = root } }
 					set_owner = root
 				}
+				# 原版通过星堡关联舰队恢复实际控制权，独立于星堡所有权。
+				fleet = {
+					set_controller = root
+				}
 			}
 		}
 		else_if = {
