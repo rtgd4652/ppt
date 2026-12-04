@@ -49,9 +49,15 @@ aemusa_fate_reward_claim_galaxy = {
 			}
 		}
 		every_system_planet_colony = {
-			limit = { NOT = { is_owned_by = root } }
-			set_owner = root
-			set_controller = root
+			# 已属于本国但被占领的殖民地也要交还控制权。
+			if = {
+				limit = { NOT = { is_owned_by = root } }
+				set_owner = root
+			}
+			if = {
+				limit = { NOT = { is_controlled_by = root } }
+				set_controller = root
+			}
 		}
 		every_system_megastructure = {
 			limit = {
