@@ -107,14 +107,7 @@ defined_text = {
 		trigger = { artifact_postcrisis_world_former_can_activate = yes }
 		localization_key = aph.handover.platform_ready
 	}
-	text = {
-		trigger = {
-			any_owned_megastructure = {
-				is_megastructure_type = artifact_postcrisis_world_former_0
-			}
-		}
-		localization_key = aph.handover.platform_upgrade
-	}
+	# 优先说明已有未用运行态为何无法启用，避免另一座基址遮住阻碍。
 	text = {
 		trigger = {
 			any_owned_megastructure = {
@@ -123,6 +116,14 @@ defined_text = {
 			}
 		}
 		localization_key = aph.handover.platform_control
+	}
+	text = {
+		trigger = {
+			any_owned_megastructure = {
+				is_megastructure_type = artifact_postcrisis_world_former_0
+			}
+		}
+		localization_key = aph.handover.platform_upgrade
 	}
 	text = {
 		trigger = { artifact_postcrisis_world_former_owned = yes }
