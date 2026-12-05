@@ -1,31 +1,53 @@
-# 通讯可重复打开，只补登记缺失且尚未开研的奖励选项。
-aemusa_fate_reward_register_option = {
-	if = {
-		limit = {
-			NOR = {
-				has_technology = "$TECH$"
-				is_researching_technology = "$TECH$"
-				has_tech_option = "$TECH$"
-			}
-		}
-		add_research_option = "$TECH$"
-	}
-}
-
 # 旧档打开通讯时补发固定研究。P01 → P03 → P05/P06并列，调用入口均复核尾声资格。
 aemusa_fate_reward_research = {
 	if = {
 		limit = { NOT = { has_technology = "tech_aemusa_possibility_branch_modeling" } }
-		aemusa_fate_reward_register_option = { TECH = tech_aemusa_possibility_branch_modeling }
+		if = {
+			limit = {
+				NOR = {
+					has_technology = "tech_aemusa_possibility_branch_modeling"
+					is_researching_technology = "tech_aemusa_possibility_branch_modeling"
+					has_tech_option = "tech_aemusa_possibility_branch_modeling"
+				}
+			}
+			add_research_option = tech_aemusa_possibility_branch_modeling
+		}
 	}
 	else_if = {
 		limit = { NOT = { has_technology = "tech_aemusa_fate_hull_interface" } }
-		aemusa_fate_reward_register_option = { TECH = tech_aemusa_fate_hull_interface }
+		if = {
+			limit = {
+				NOR = {
+					has_technology = "tech_aemusa_fate_hull_interface"
+					is_researching_technology = "tech_aemusa_fate_hull_interface"
+					has_tech_option = "tech_aemusa_fate_hull_interface"
+				}
+			}
+			add_research_option = tech_aemusa_fate_hull_interface
+		}
 	}
 	# 两项结局军备并列开放，不替代另一学科的选项，也不直接完成研究。
 	else = {
-		aemusa_fate_reward_register_option = { TECH = tech_aemusa_fate_escort_weapons }
-		aemusa_fate_reward_register_option = { TECH = tech_aemusa_fate_escort_power }
+		if = {
+			limit = {
+				NOR = {
+					has_technology = "tech_aemusa_fate_escort_weapons"
+					is_researching_technology = "tech_aemusa_fate_escort_weapons"
+					has_tech_option = "tech_aemusa_fate_escort_weapons"
+				}
+			}
+			add_research_option = tech_aemusa_fate_escort_weapons
+		}
+		if = {
+			limit = {
+				NOR = {
+					has_technology = "tech_aemusa_fate_escort_power"
+					is_researching_technology = "tech_aemusa_fate_escort_power"
+					has_tech_option = "tech_aemusa_fate_escort_power"
+				}
+			}
+			add_research_option = tech_aemusa_fate_escort_power
+		}
 	}
 }
 
