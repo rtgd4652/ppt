@@ -1670,6 +1670,8 @@ country_event = {
 			artifact_postcrisis_has_archive_site = yes
 		}
 		hidden_effect = {
+			# 从定位页返回原交接国，即使档案馆在窗口打开后易主。
+			save_event_target_as = aemusa_postcrisis_archive_requester
 			random_owned_colony = {
 				limit = { carrier = { artifact_postcrisis_archive_site = yes } }
 				carrier = { planet_event = { id = aemusa_finale.211 } }
@@ -1736,5 +1738,15 @@ planet_event = {
 	option = {
 		name = aemusa_finale.211.close
 		default_hide_option = yes
+	}
+	option = {
+		name = aemusa_finale.211.back
+		trigger = {
+			exists = event_target:aemusa_postcrisis_archive_requester
+			event_target:aemusa_postcrisis_archive_requester = { artifact_postcrisis_handover_visible = yes }
+		}
+		hidden_effect = {
+			event_target:aemusa_postcrisis_archive_requester = { country_event = { id = aemusa_finale.210 } }
+		}
 	}
 }

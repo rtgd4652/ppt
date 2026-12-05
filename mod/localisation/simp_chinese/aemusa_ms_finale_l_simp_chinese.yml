@@ -114,6 +114,7 @@
  aemusa_finale.211.title:0 "档案馆的位置"
  aemusa_finale.211.desc:0 "§Y[Root.GetName]§! 的文明传承档案馆可以承办解译。使用本窗口的定位按钮前往该星球，在行星决议中选择「$decision_artifact_postcrisis_archive_decode$」。执行决议需500能源、200消费品和20小型文物。"
  aemusa_finale.211.close:0 "收好馆址。"
+ aemusa_finale.211.back:0 "返回战后工程交接单。"
  aph.handover.ledger:0 "舰队击破了[Root.aemusa_ms_country_projections_defeated]个投影。中央庭已归档[Root.aemusa_ms_country_anchors_archived]处锚点，解放节点[Root.aemusa_ms_country_anchors_liberated]处，永久失去的资源节点[Root.aemusa_ms_country_anchor_losses]处。"
  aph.handover.ledger_summary:0 "中央庭留存着共同胜利的归档。现存明细不足以逐项核对战果与损失。"
  aph.handover.archive_decoded:0 "共同胜利记录已解译，全国研究速度永久提高10%。"
