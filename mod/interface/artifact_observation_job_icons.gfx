@@ -1,0 +1,5 @@
+# 观测与档案岗位专属图标。
+spriteTypes = {
+	spriteType = { name = "GFX_job_artifact_junior_observer_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_junior_observer_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_junior_archivist_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_junior_archivist_v1.dds" alwaystransparent = yes }
+}

@@ -3,7 +3,7 @@
 artifact_junior_observer = {
 	swappable_data = {
 		default = {
-			icon = "physicist"
+			icon = "artifact_junior_observer_painted"
 		}
 	}
 	category = specialist
@@ -178,7 +178,7 @@ artifact_basic_civic_artisan = {
 artifact_junior_archivist = {
 	swappable_data = {
 		default = {
-			icon = "culture_worker"
+			icon = "artifact_junior_archivist_painted"
 		}
 	}
 	category = specialist

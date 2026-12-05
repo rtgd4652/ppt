@@ -1,0 +1,27 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_junior_observer",
+      "title": "初级观测员",
+      "legacy_icon": "physicist",
+      "prompt": "Original sci-fi strategy job icon, one silver flat phased receiver with a bright cyan pinpoint and two short signal arcs. Bold simple silhouette legible at 30 pixels, square centered isolated complete original cutout, clear transparent RGBA margins, brushed silver and navy, no text or scenery.",
+      "source": "sources/artifact_junior_observer_v1.png",
+      "preview": "exports/artifact_junior_observer_30.png",
+      "definition": "mod/common/pop_jobs/artifact_public_foundation_jobs.txt",
+      "source_output": "exec-0760ae27-9007-4103-b51c-950ba5c97e6c.png"
+    },
+    {
+      "key": "artifact_junior_archivist",
+      "title": "初级档案员",
+      "legacy_icon": "culture_worker",
+      "prompt": "Original sci-fi strategy job icon, one upright amber data folio slotted in a broad navy and silver index cradle. Bold simple silhouette legible at 30 pixels, square centered isolated complete original cutout, clear transparent RGBA margins, brushed silver and navy, no text or scenery.",
+      "source": "sources/artifact_junior_archivist_v1.png",
+      "preview": "exports/artifact_junior_archivist_30.png",
+      "definition": "mod/common/pop_jobs/artifact_public_foundation_jobs.txt",
+      "source_output": "exec-8eb8602d-7633-4596-8d3d-2b8eeaaaa043.png"
+    }
+  ]
+}

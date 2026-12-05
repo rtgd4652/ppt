@@ -7,18 +7,23 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[3]
-BATCH = ROOT / 'art/icons/painted_job_batch01'
+BATCHES = {
+    '01': 'artifact_manufacturing_job_icons.gfx',
+    '02': 'artifact_observation_job_icons.gfx',
+}
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--pillow-dir', type=Path)
+    cli.add_argument('--batch', choices=BATCHES, default='01')
     options = cli.parse_args()
+    batch = ROOT / 'art/icons' / f'painted_job_batch{options.batch}'
     if options.pillow_dir:
         sys.path.insert(0, str(options.pillow_dir.resolve()))
     from PIL import Image, ImageOps
 
-    assets = json.loads((BATCH / 'generation.json').read_text(encoding='utf-8'))['assets']
+    assets = json.loads((batch / 'generation.json').read_text(encoding='utf-8'))['assets']
     edits, outputs, sprites = {}, {}, []
     for row in assets:
         key = row['key']
@@ -29,7 +34,7 @@ def main():
         pattern = rf'({key}\s*=\s*\{{\s*(?:#[^\n]*\n\s*)*swappable_data\s*=\s*\{{\s*default\s*=\s*\{{\s*icon\s*=\s*)"?({old}|{target})"?(?=\s)'
         edits[path], count = re.subn(pattern, lambda match: match[1] + '"' + target + '"', text)
         assert count == 1, key
-        with Image.open(BATCH / row['source']) as image:
+        with Image.open(batch / row['source']) as image:
             assert image.mode == 'RGBA'
             icon = ImageOps.pad(image, (30, 30), Image.Resampling.LANCZOS, (0, 0, 0, 0))
         low, high = icon.getchannel('A').getextrema()
@@ -41,10 +46,11 @@ def main():
         with Image.open(dds) as check:
             assert check.size == (30, 30) and check.convert('RGBA').tobytes() == icon.tobytes()
         outputs[ROOT / 'mod' / texture] = dds.getvalue()
-        outputs[BATCH / row['preview']] = png.getvalue()
+        outputs[batch / row['preview']] = png.getvalue()
         sprites.append(f'\tspriteType = {{ name = "GFX_job_{target}" texturefile = "{texture}" alwaystransparent = yes }}')
-    gfx = ROOT / 'mod/interface/artifact_manufacturing_job_icons.gfx'
-    edits[gfx] = '# 制造岗位专属图标。\nspriteTypes = {\n' + '\n'.join(sprites) + '\n}\n'
+    gfx = ROOT / 'mod/interface' / BATCHES[options.batch]
+    comment = '# 制造岗位专属图标。' if options.batch == '01' else '# 观测与档案岗位专属图标。'
+    edits[gfx] = comment + '\nspriteTypes = {\n' + '\n'.join(sprites) + '\n}\n'
     assert not gfx.exists() or gfx.read_text(encoding='utf-8') == edits[gfx]
     for path, data in outputs.items():
         assert not path.exists() or path.read_bytes() == data, path
