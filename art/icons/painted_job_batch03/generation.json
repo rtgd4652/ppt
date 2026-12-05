@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_community_coordinator",
+      "title": "社区协调员",
+      "legacy_icon": "entertainer",
+      "prompt": "Original sci-fi grand strategy job icon, three amber people silhouettes linked to one cyan civic service node. Isolated compact centered square cutout, transparent RGBA, explicit margin, navy, silver and selective cyan amber, bold simple silhouette readable at 30 pixels, no text or backdrop.",
+      "source": "sources/artifact_community_coordinator_v1.png",
+      "preview": "exports/artifact_community_coordinator_30.png",
+      "definition": "mod/common/pop_jobs/artifact_public_foundation_jobs.txt",
+      "source_output": "exec-33f043c2-3127-4b38-829b-e6f4fc31a583.png"
+    },
+    {
+      "key": "artifact_vein_surveyor",
+      "title": "矿脉测绘员",
+      "legacy_icon": "miner",
+      "prompt": "Original sci-fi grand strategy job icon, one angular slate ore cross section with an orange vein and three cyan survey marks. Isolated compact centered square cutout, transparent RGBA, explicit margin, navy, silver and selective cyan amber, bold simple silhouette readable at 30 pixels, no text or backdrop.",
+      "source": "sources/artifact_vein_surveyor_v1.png",
+      "preview": "exports/artifact_vein_surveyor_30.png",
+      "definition": "mod/common/pop_jobs/artifact_midgame_resource_jobs.txt",
+      "source_output": "exec-e83123af-07e4-4dc5-ad8c-607e4d4f45c0.png"
+    },
+    {
+      "key": "artifact_recycling_technician",
+      "title": "回收技师",
+      "legacy_icon": "artisan",
+      "prompt": "Original sci-fi grand strategy job icon, a single compact circular silver recycling rotor around an amber scrap block, clear cyan loop. Isolated compact centered square cutout, transparent RGBA, explicit margin, navy, silver and selective cyan amber, bold simple silhouette readable at 30 pixels, no text or backdrop.",
+      "source": "sources/artifact_recycling_technician_v1.png",
+      "preview": "exports/artifact_recycling_technician_30.png",
+      "definition": "mod/common/pop_jobs/artifact_midgame_resource_jobs.txt",
+      "source_output": "exec-1a0a9a02-9b23-46d7-b886-4dce1910c8b9.png"
+    }
+  ]
+}

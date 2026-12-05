@@ -2,7 +2,7 @@
 artifact_vein_surveyor = {
 	swappable_data = {
 		default = {
-			icon = "miner"
+			icon = "artifact_vein_surveyor_painted"
 		}
 	}
 	category = specialist
@@ -44,7 +44,7 @@ artifact_vein_surveyor = {
 artifact_recycling_technician = {
 	swappable_data = {
 		default = {
-			icon = "artisan"
+			icon = "artifact_recycling_technician_painted"
 		}
 	}
 	category = specialist

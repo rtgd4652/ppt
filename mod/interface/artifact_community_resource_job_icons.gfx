@@ -1,0 +1,6 @@
+# 社区服务与资源岗位专属图标。
+spriteTypes = {
+	spriteType = { name = "GFX_job_artifact_community_coordinator_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_community_coordinator_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_vein_surveyor_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_vein_surveyor_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_recycling_technician_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_recycling_technician_v1.dds" alwaystransparent = yes }
+}

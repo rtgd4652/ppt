@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[3]
 BATCHES = {
     '01': 'artifact_manufacturing_job_icons.gfx',
     '02': 'artifact_observation_job_icons.gfx',
+    '03': 'artifact_community_resource_job_icons.gfx',
 }
 
 
@@ -49,7 +50,12 @@ def main():
         outputs[batch / row['preview']] = png.getvalue()
         sprites.append(f'\tspriteType = {{ name = "GFX_job_{target}" texturefile = "{texture}" alwaystransparent = yes }}')
     gfx = ROOT / 'mod/interface' / BATCHES[options.batch]
-    comment = '# 制造岗位专属图标。' if options.batch == '01' else '# 观测与档案岗位专属图标。'
+    comments = {
+        '01': '# 制造岗位专属图标。',
+        '02': '# 观测与档案岗位专属图标。',
+        '03': '# 社区服务与资源岗位专属图标。',
+    }
+    comment = comments[options.batch]
     edits[gfx] = comment + '\nspriteTypes = {\n' + '\n'.join(sprites) + '\n}\n'
     assert not gfx.exists() or gfx.read_text(encoding='utf-8') == edits[gfx]
     for path, data in outputs.items():

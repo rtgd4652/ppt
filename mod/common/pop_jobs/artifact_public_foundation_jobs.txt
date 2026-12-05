@@ -89,7 +89,7 @@ artifact_standard_parts_worker = {
 artifact_community_coordinator = {
 	swappable_data = {
 		default = {
-			icon = "entertainer"
+			icon = "artifact_community_coordinator_painted"
 		}
 	}
 	category = specialist
