@@ -3,7 +3,7 @@ artifact_tarot_analyst = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = physicist
+			icon = "artifact_tarot_analyst_painted"
 		}
 	}
 	category = specialist
@@ -139,7 +139,7 @@ artifact_destiny_researcher = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = physicist
+			icon = "artifact_destiny_researcher_painted"
 		}
 	}
 	category = specialist
@@ -440,7 +440,7 @@ artifact_memory_curator = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = culture_worker
+			icon = "artifact_memory_curator_painted"
 		}
 	}
 	category = specialist

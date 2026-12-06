@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_tarot_analyst",
+      "title": "塔罗分析员",
+      "legacy_icon": "physicist",
+      "prompt": "Original sci-fi job icon, two navy gold star cards connected by short cyan inference line. Bold simple silhouette legible at 30px, square complete centered true transparent RGBA cutout with margins, no typography or scenery.",
+      "source": "sources/artifact_tarot_analyst_v1.png",
+      "preview": "exports/artifact_tarot_analyst_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-a72e1065-9c6a-4577-8dbc-c3c2753c594a.png"
+    },
+    {
+      "key": "artifact_destiny_researcher",
+      "title": "中央庭研究主管",
+      "legacy_icon": "physicist",
+      "prompt": "Original sci-fi job icon, silver command console with bold cyan optical ring and amber supervisor node. Bold simple silhouette legible at 30px, square complete centered true transparent RGBA cutout with margins, no typography or scenery.",
+      "source": "sources/artifact_destiny_researcher_v1.png",
+      "preview": "exports/artifact_destiny_researcher_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-518d78a6-b6b1-4319-85a4-ee36e532354c.png"
+    },
+    {
+      "key": "artifact_memory_curator",
+      "title": "中央庭记述官",
+      "legacy_icon": "culture_worker",
+      "prompt": "Original sci-fi job icon, one glowing violet memory prism in a silver archival fork. Bold simple silhouette legible at 30px, square complete centered true transparent RGBA cutout with margins, no typography or scenery.",
+      "source": "sources/artifact_memory_curator_v1.png",
+      "preview": "exports/artifact_memory_curator_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-8939ddeb-588e-49bb-8655-60b2b582ce7d.png"
+    }
+  ]
+}
