@@ -11,6 +11,7 @@ BATCHES = {
     '01': 'artifact_manufacturing_job_icons.gfx',
     '02': 'artifact_observation_job_icons.gfx',
     '03': 'artifact_community_resource_job_icons.gfx',
+    '04': 'artifact_energy_refining_job_icons.gfx',
 }
 
 
@@ -54,6 +55,7 @@ def main():
         '01': '# 制造岗位专属图标。',
         '02': '# 观测与档案岗位专属图标。',
         '03': '# 社区服务与资源岗位专属图标。',
+        '04': '# 供能与精炼岗位专属图标。',
     }
     comment = comments[options.batch]
     edits[gfx] = comment + '\nspriteTypes = {\n' + '\n'.join(sprites) + '\n}\n'

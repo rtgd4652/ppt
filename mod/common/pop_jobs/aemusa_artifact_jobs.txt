@@ -270,7 +270,7 @@ artifact_phase_technician = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = technician
+			icon = "artifact_phase_technician_painted"
 		}
 	}
 	category = specialist
@@ -396,7 +396,7 @@ artifact_rare_resonator = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = gas_refiner
+			icon = "artifact_rare_resonator_painted"
 		}
 	}
 	category = specialist

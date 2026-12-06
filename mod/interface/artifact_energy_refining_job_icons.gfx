@@ -1,0 +1,6 @@
+# 供能与精炼岗位专属图标。
+spriteTypes = {
+	spriteType = { name = "GFX_job_artifact_phase_technician_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_phase_technician_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_rare_resonator_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_rare_resonator_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_directed_resonator_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_directed_resonator_v1.dds" alwaystransparent = yes }
+}

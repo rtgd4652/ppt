@@ -1,6 +1,6 @@
 # 定向精炼师：三类互斥主产物，调整期回到原配方。
 artifact_directed_resonator = {
-	swappable_data = { default = { icon = gas_refiner } }
+	swappable_data = { default = { icon = "artifact_directed_resonator_painted" } }
 	category = specialist
 	tags = { strategic_resource volatile_motes rare_crystals exotic_gases }
 	possible_pre_triggers = { has_owner = yes is_being_purged = no is_being_assimilated = no is_sapient = yes }

@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_phase_technician",
+      "title": "相位供能师",
+      "legacy_icon": "technician",
+      "prompt": "Original small sci-fi job icon depicting cyan electric pulse between two alloy electrodes. Bold silhouette that reads at 30px. Centered square true transparent RGBA cutout with margins, silver and navy, no text or backdrop.",
+      "source": "sources/artifact_phase_technician_v1.png",
+      "preview": "exports/artifact_phase_technician_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-8137513c-a1a3-4924-b000-a25dfc63839c.png"
+    },
+    {
+      "key": "artifact_rare_resonator",
+      "title": "稀有共鸣精炼师",
+      "legacy_icon": "gas_refiner",
+      "prompt": "Original small sci-fi job icon depicting three samples of violet crystal, amber granules and teal vapor in one compact rack. Bold silhouette that reads at 30px. Centered square true transparent RGBA cutout with margins, silver and navy, no text or backdrop.",
+      "source": "sources/artifact_rare_resonator_v1.png",
+      "preview": "exports/artifact_rare_resonator_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-6be68534-98cf-4dfc-8bd6-b32f5ce82a99.png"
+    },
+    {
+      "key": "artifact_directed_resonator",
+      "title": "定向共鸣精炼师",
+      "legacy_icon": "gas_refiner",
+      "prompt": "Original small sci-fi job icon depicting single bright violet crystal at selected outlet of a silver Y selector. Bold silhouette that reads at 30px. Centered square true transparent RGBA cutout with margins, silver and navy, no text or backdrop.",
+      "source": "sources/artifact_directed_resonator_v1.png",
+      "preview": "exports/artifact_directed_resonator_30.png",
+      "definition": "mod/common/pop_jobs/artifact_civil_supply_jobs.txt",
+      "source_output": "exec-c214ab3e-a787-4c7b-96c1-9b95a101a834.png"
+    }
+  ]
+}
