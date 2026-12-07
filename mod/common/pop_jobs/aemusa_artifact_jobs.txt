@@ -312,7 +312,7 @@ artifact_crossing_merchant = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = merchant
+			icon = "artifact_crossing_merchant_painted"
 		}
 	}
 	category = specialist
@@ -482,7 +482,7 @@ artifact_covenant_envoy = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = priest
+			icon = "artifact_covenant_envoy_painted"
 		}
 	}
 	category = specialist
@@ -525,7 +525,7 @@ artifact_relic_curator = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = bureaucrat
+			icon = "artifact_relic_curator_painted"
 		}
 	}
 	category = specialist

@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_crossing_merchant",
+      "title": "交界贸易协调员",
+      "legacy_icon": "merchant",
+      "prompt": "Original sci-fi job icon: two copper freight capsules passing in opposite directions through a silver exchange link. Bold readable silhouette at 30px, centered square isolated complete true transparent RGBA cutout, silver and navy, no text or scenery.",
+      "source": "sources/artifact_crossing_merchant_v1.png",
+      "preview": "exports/artifact_crossing_merchant_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-0dde4408-c34e-4d72-a813-1a746b1b1b5b.png"
+    },
+    {
+      "key": "artifact_covenant_envoy",
+      "title": "星海契约使",
+      "legacy_icon": "priest",
+      "prompt": "Original sci-fi job icon: two navy and silver interlocking treaty seals framing a bright gold star. Bold readable silhouette at 30px, centered square isolated complete true transparent RGBA cutout, silver and navy, no text or scenery.",
+      "source": "sources/artifact_covenant_envoy_v1.png",
+      "preview": "exports/artifact_covenant_envoy_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-6a5cf317-589c-4284-a64a-c34b1677de61.png"
+    },
+    {
+      "key": "artifact_relic_curator",
+      "title": "旧日文物编录师",
+      "legacy_icon": "bureaucrat",
+      "prompt": "Original sci-fi job icon: one ancient warm gold fragment cradled above a cyan index plate. Bold readable silhouette at 30px, centered square isolated complete true transparent RGBA cutout, silver and navy, no text or scenery.",
+      "source": "sources/artifact_relic_curator_v1.png",
+      "preview": "exports/artifact_relic_curator_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-d8be84db-23d2-4100-a3db-ae637a0e8d39.png"
+    }
+  ]
+}
