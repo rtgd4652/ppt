@@ -184,7 +184,7 @@ artifact_resonance_metallurgist = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = foundry
+			icon = "artifact_resonance_metallurgist_painted"
 		}
 	}
 	category = specialist
@@ -354,7 +354,7 @@ artifact_phase_miner = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = miner
+			icon = "artifact_phase_miner_painted"
 		}
 	}
 	category = specialist
@@ -569,7 +569,7 @@ artifact_life_cultivator = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = healthcare
+			icon = "artifact_life_cultivator_painted"
 		}
 	}
 	category = specialist

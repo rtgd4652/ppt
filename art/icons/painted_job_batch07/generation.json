@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_resonance_metallurgist",
+      "title": "共鸣合金师",
+      "legacy_icon": "foundry",
+      "prompt": "Original sci-fi strategy UI job icon depicting one glowing amber alloy ingot suspended between two small cyan induction jaws. Bold simple silhouette legible at 30 pixels. Square centered complete cutout with clear margins, true transparent RGBA, navy and silver structures, no text and no backdrop.",
+      "source": "sources/artifact_resonance_metallurgist_v1.png",
+      "preview": "exports/artifact_resonance_metallurgist_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-a42295f0-0215-45b9-ae1c-67926646d485.png"
+    },
+    {
+      "key": "artifact_phase_miner",
+      "title": "相位采掘员",
+      "legacy_icon": "miner",
+      "prompt": "Original sci-fi strategy UI job icon depicting one turquoise-veined dark ore fragment emerging from paired silver phase clamps. Bold simple silhouette legible at 30 pixels. Square centered complete cutout with clear margins, true transparent RGBA, navy and silver structures, no text and no backdrop.",
+      "source": "sources/artifact_phase_miner_v1.png",
+      "preview": "exports/artifact_phase_miner_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-0d92b897-69ae-405c-85e3-39cd3cd14baa.png"
+    },
+    {
+      "key": "artifact_life_cultivator",
+      "title": "生命巡礼师",
+      "legacy_icon": "healthcare",
+      "prompt": "Original sci-fi strategy UI job icon depicting one vivid green sprout cradled in a small silver circular bioculture vessel. Bold simple silhouette legible at 30 pixels. Square centered complete cutout with clear margins, true transparent RGBA, navy and silver structures, no text and no backdrop.",
+      "source": "sources/artifact_life_cultivator_v1.png",
+      "preview": "exports/artifact_life_cultivator_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-92a421f6-5471-4504-be59-95db0e844caa.png"
+    }
+  ]
+}
