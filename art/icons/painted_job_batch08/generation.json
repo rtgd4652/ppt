@@ -1,0 +1,27 @@
+{
+  "tool": "built-in image_gen",
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "artifact_black_gate_warden",
+      "title": "黑门守望者",
+      "legacy_icon": "enforcer",
+      "prompt": "Original sci-fi job icon, bulky silver protective shield enclosing a dark purple portal slit. Strong simple compact silhouette legible at 30 pixels, centered square complete true transparent RGBA cutout, no text or background.",
+      "source": "sources/artifact_black_gate_warden_v1.png",
+      "preview": "exports/artifact_black_gate_warden_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-0a9e5b3c-8bfb-4bf1-a4e7-71f7e33089cd.png"
+    },
+    {
+      "key": "artifact_fleet_coordinator",
+      "title": "命运舰务官",
+      "legacy_icon": "soldier",
+      "prompt": "Original sci-fi job icon, three tiny silver spaceship silhouettes in formation around a cyan command beacon. Strong simple compact silhouette legible at 30 pixels, centered square complete true transparent RGBA cutout, no text or background.",
+      "source": "sources/artifact_fleet_coordinator_v1.png",
+      "preview": "exports/artifact_fleet_coordinator_30.png",
+      "definition": "mod/common/pop_jobs/aemusa_artifact_jobs.txt",
+      "source_output": "exec-20745a92-5701-4567-9139-fd25a5e0a8e0.png"
+    }
+  ]
+}

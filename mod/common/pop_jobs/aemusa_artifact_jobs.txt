@@ -95,7 +95,7 @@ artifact_black_gate_warden = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = enforcer
+			icon = "artifact_black_gate_warden_painted"
 		}
 	}
 	category = specialist
@@ -612,7 +612,7 @@ artifact_fleet_coordinator = {
 	# 暂用相近职能的原版图标，保留本岗位名称、描述与数值。
 	swappable_data = {
 		default = {
-			icon = soldier
+			icon = "artifact_fleet_coordinator_painted"
 		}
 	}
 	category = specialist

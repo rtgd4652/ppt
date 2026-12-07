@@ -1,0 +1,5 @@
+# 黑门守望与舰务岗位专属图标。
+spriteTypes = {
+	spriteType = { name = "GFX_job_artifact_black_gate_warden_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_black_gate_warden_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_job_artifact_fleet_coordinator_painted" texturefile = "gfx/interface/icons/aemusa_painted_jobs/job_artifact_fleet_coordinator_v1.dds" alwaystransparent = yes }
+}
