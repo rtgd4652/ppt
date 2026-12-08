@@ -1,0 +1,51 @@
+{
+  "tool": "built-in image_gen",
+  "size": [
+    29,
+    29
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "leader_trait_aemusa_commander",
+      "title": "逆命之牌",
+      "legacy_sprite": "GFX_leader_trait_unyielding",
+      "prompt": "Original sci-fi game leader trait emblem: upright navy tarot card with a silver shield and one striking amber slash. Bold simple silhouette readable at 24px, silver navy and selective luminous accents, square centered complete true transparent RGBA cutout, generous margins, no text or backdrop.",
+      "source": "sources/leader_trait_aemusa_commander_v1.png",
+      "preview": "exports/leader_trait_aemusa_commander_29.png",
+      "definition": "mod/common/traits/aemusa_leader_traits.txt",
+      "source_output": "exec-569b4976-0998-4f89-9308-d422e12042c8.png"
+    },
+    {
+      "key": "leader_trait_aemusa_official",
+      "title": "命运织网",
+      "legacy_sprite": "GFX_leader_trait_intellectual",
+      "prompt": "Original sci-fi game leader trait emblem: three gold nodes connected by curved cyan threads framing a small navy card. Bold simple silhouette readable at 24px, silver navy and selective luminous accents, square centered complete true transparent RGBA cutout, generous margins, no text or backdrop.",
+      "source": "sources/leader_trait_aemusa_official_v1.png",
+      "preview": "exports/leader_trait_aemusa_official_29.png",
+      "definition": "mod/common/traits/aemusa_leader_traits.txt",
+      "source_output": "exec-cfe8441a-177c-409f-bea4-e72def75b9eb.png"
+    },
+    {
+      "key": "leader_trait_aemusa_scientist",
+      "title": "星图演算",
+      "legacy_sprite": "GFX_leader_trait_inspired",
+      "prompt": "Original sci-fi game leader trait emblem: a silver circular astrolabe with three cyan star nodes and one amber reference point. Bold simple silhouette readable at 24px, silver navy and selective luminous accents, square centered complete true transparent RGBA cutout, generous margins, no text or backdrop.",
+      "source": "sources/leader_trait_aemusa_scientist_v1.png",
+      "preview": "exports/leader_trait_aemusa_scientist_29.png",
+      "definition": "mod/common/traits/aemusa_leader_traits.txt",
+      "source_output": "exec-786cef95-e1c2-4d34-b957-ea66cf4d80af.png"
+    },
+    {
+      "key": "leader_trait_aemusa_fate_sovereign",
+      "title": "命运主宰",
+      "legacy_sprite": "GFX_leader_trait_intellectual",
+      "prompt": "Original sci-fi game leader trait emblem: one navy star tarot card above two converging magenta golden trajectories forming a regal but simple emblem. Bold simple silhouette readable at 24px, silver navy and selective luminous accents, square centered complete true transparent RGBA cutout, generous margins, no text or backdrop.",
+      "source": "sources/leader_trait_aemusa_fate_sovereign_v1.png",
+      "preview": "exports/leader_trait_aemusa_fate_sovereign_29.png",
+      "definition": "mod/common/traits/aemusa_fate_sovereign_identity.txt",
+      "source_output": "exec-b2eea577-c42a-4cd9-99e2-0af51f66de92.png"
+    }
+  ]
+}

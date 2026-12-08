@@ -2,7 +2,7 @@
 leader_trait_aemusa_commander = {
     # 沿用原版分层图标接口，避免引擎寻找不存在的同名 DDS。
     icon = {
-        layer = { icon = "GFX_leader_trait_unyielding" }
+        layer = { icon = "GFX_leader_trait_aemusa_commander_painted" }
     }
     cost = 0 # 专属特质不占用特质点。
     initial = no # 不在常规领袖生成界面中出现。
@@ -17,7 +17,7 @@ leader_trait_aemusa_commander = {
 # 行政官专属特质：适用于爱缪莎担任总督时。
 leader_trait_aemusa_official = {
     icon = {
-        layer = { icon = "GFX_leader_trait_intellectual" }
+        layer = { icon = "GFX_leader_trait_aemusa_official_painted" }
     }
     cost = 0 # 专属特质不占用特质点。
     initial = no # 不在常规领袖生成界面中出现。
@@ -33,7 +33,7 @@ leader_trait_aemusa_official = {
 # 科学家专属特质：适用于爱缪莎指挥科学船时。
 leader_trait_aemusa_scientist = {
     icon = {
-        layer = { icon = "GFX_leader_trait_inspired" }
+        layer = { icon = "GFX_leader_trait_aemusa_scientist_painted" }
     }
     cost = 0 # 专属特质不占用特质点。
     initial = no # 不在常规领袖生成界面中出现。

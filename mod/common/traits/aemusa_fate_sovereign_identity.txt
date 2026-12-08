@@ -3,7 +3,7 @@
 leader_trait_aemusa_fate_sovereign = {
     icon = {
         layer = {
-            icon = "GFX_leader_trait_intellectual"
+            icon = "GFX_leader_trait_aemusa_fate_sovereign_painted"
         }
     }
     cost = 0
