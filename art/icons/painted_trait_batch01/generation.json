@@ -4,7 +4,8 @@
     29,
     29
   ],
-  "art_review_status": "draft_pending_human_review",
+  "art_review_status": "appearance_accepted",
+  "appearance_feedback": "2026-12-08 用户批准四张图标的外观。",
   "runtime_status": "pending",
   "assets": [
     {
