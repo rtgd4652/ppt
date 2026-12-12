@@ -47,7 +47,7 @@ leader_trait_aemusa_scientist = {
 # 三人身份特质沿用旧键兼容存档；正式能力由独立任务和指定目标效果提供。
 leader_trait_seth_official = {
     icon = {
-        layer = { icon = "GFX_leader_trait_charismatic" }
+        layer = { icon = "GFX_leader_trait_seth_official_painted" }
     }
     cost = 0 # 专属特质不占用特质点。
     initial = no # 不在常规领袖生成界面中出现。
@@ -58,7 +58,7 @@ leader_trait_seth_official = {
 # 切换仍使用同一赛斯，不能随机获得其身份。
 leader_trait_seth_commander = {
     icon = {
-        layer = { icon = "GFX_leader_trait_charismatic" }
+        layer = { icon = "GFX_leader_trait_seth_commander_painted" }
     }
     cost = 0
     initial = no
@@ -69,7 +69,7 @@ leader_trait_seth_commander = {
 # 幽桐的校准收益只属于当前射界内的指定舰队。
 leader_trait_yutong_commander = {
     icon = {
-        layer = { icon = "GFX_leader_trait_unyielding" }
+        layer = { icon = "GFX_leader_trait_yutong_commander_painted" }
     }
     cost = 0 # 专属特质不占用特质点。
     initial = no # 不在常规领袖生成界面中出现。
@@ -80,7 +80,7 @@ leader_trait_yutong_commander = {
 # 阿米特是共同履行保护约定的守护者，不额外创建领袖或舰船。
 leader_trait_rabi_commander = {
     icon = {
-        layer = { icon = "GFX_leader_trait_resilient" }
+        layer = { icon = "GFX_leader_trait_rabi_commander_painted" }
     }
     cost = 0 # 专属特质不占用特质点。
     initial = no # 不在常规领袖生成界面中出现。

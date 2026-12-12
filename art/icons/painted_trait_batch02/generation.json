@@ -1,0 +1,47 @@
+{
+  "tool": "built-in image_gen",
+  "size": [
+    29,
+    29
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "leader_trait_seth_official",
+      "title": "羽蛇神杖",
+      "legacy_sprite": "GFX_leader_trait_charismatic",
+      "source_output": "exec-6f49bb34-d6b4-4362-8c5b-f9775f33ff54.png",
+      "source": "sources/leader_trait_seth_official_v1.png",
+      "preview": "exports/leader_trait_seth_official_29.png",
+      "prompt": "Original sci-fi strategy game trait emblem: gold feathered serpent staff around a cyan civic request seal. Bold simple silhouette readable at 29 pixels, navy silver gold and cyan accents, square centered full isolated transparent RGBA cutout, generous margins, no text or scenery."
+    },
+    {
+      "key": "leader_trait_seth_commander",
+      "title": "羽蛇神杖：现场救援",
+      "legacy_sprite": "GFX_leader_trait_charismatic",
+      "source_output": "exec-253d7367-8567-4708-9d34-8714c1abeee4.png",
+      "source": "sources/leader_trait_seth_commander_v1.png",
+      "preview": "exports/leader_trait_seth_commander_29.png",
+      "prompt": "Original sci-fi strategy game trait emblem: gold feathered serpent staff above a bold cyan rescue beacon and protective arc. Bold simple silhouette readable at 29 pixels, navy silver gold and cyan accents, square centered full isolated transparent RGBA cutout, generous margins, no text or scenery."
+    },
+    {
+      "key": "leader_trait_yutong_commander",
+      "title": "神弓・甘狄拔",
+      "legacy_sprite": "GFX_leader_trait_unyielding",
+      "source_output": "exec-b731e289-ce1a-4c90-87e8-395ee36ce4b9.png",
+      "source": "sources/leader_trait_yutong_commander_v1.png",
+      "preview": "exports/leader_trait_yutong_commander_29.png",
+      "prompt": "Original sci-fi strategy game trait emblem: one ceremonial silver crescent bow with a turquoise string over an amber arc. Bold simple silhouette readable at 29 pixels, navy silver gold and cyan accents, square centered full isolated transparent RGBA cutout, generous margins, no text or scenery."
+    },
+    {
+      "key": "leader_trait_rabi_commander",
+      "title": "阿米特的守则",
+      "legacy_sprite": "GFX_leader_trait_resilient",
+      "source_output": "exec-ecafc5ba-7f45-46e3-9448-335f795a9e89.png",
+      "source": "sources/leader_trait_rabi_commander_v1.png",
+      "preview": "exports/leader_trait_rabi_commander_29.png",
+      "prompt": "Original sci-fi strategy game trait emblem: angular silver crocodile-headed guardian silhouette inside a compact amber protection shield. Bold simple silhouette readable at 29 pixels, navy silver gold and cyan accents, square centered full isolated transparent RGBA cutout, generous margins, no text or scenery."
+    }
+  ]
+}
