@@ -1,0 +1,4 @@
+spriteTypes = {
+	spriteType = { name = "GFX_leader_trait_cc_antoniva_identity_painted" texturefile = "gfx/interface/icons/aemusa_painted_traits/leader_trait_cc_antoniva_identity_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_leader_trait_cc_yanhua_identity_painted" texturefile = "gfx/interface/icons/aemusa_painted_traits/leader_trait_cc_yanhua_identity_v1.dds" alwaystransparent = yes }
+}

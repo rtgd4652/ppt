@@ -1,0 +1,38 @@
+{
+  "tool": "built-in image_gen",
+  "size": [
+    29,
+    29
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "leader_trait_cc_antoniva_identity",
+      "title": "方舟的守护者",
+      "legacy_icon": "GFX_leader_trait_intellectual",
+      "prompt": "Original space strategy trait icon depicting a silver folded spatial arch enclosing a luminous violet miniature ark. Strong bold simple silhouette legible at 29px, polished silver and navy, square centered full isolated cutout, true transparent alpha, generous margin, no text or backdrop.",
+      "source": "sources/leader_trait_cc_antoniva_identity_v1.png",
+      "preview": "exports/leader_trait_cc_antoniva_identity_29.png",
+      "source_output": "exec-4d425e6b-9b07-4a25-b930-e0bc06ca90ea.png"
+    },
+    {
+      "key": "leader_trait_cc_yanhua_identity",
+      "title": "态势研判",
+      "legacy_icon": "GFX_leader_trait_unyielding",
+      "prompt": "Original space strategy trait icon depicting a dark navy tactical display with one amber contact and two converging cyan evidence traces. Strong bold simple silhouette legible at 29px, polished silver and navy, square centered full isolated cutout, true transparent alpha, generous margin, no text or backdrop.",
+      "source": "sources/leader_trait_cc_yanhua_identity_v1.png",
+      "preview": "exports/leader_trait_cc_yanhua_identity_29.png",
+      "source_output": "exec-afefd6c9-b1ff-4217-b3b0-d125ee29654e.png"
+    },
+    {
+      "key": "trait_artifact_resonance",
+      "title": "神器使契约",
+      "legacy_icon": "gfx/interface/icons/traits/trait_resilient.dds",
+      "prompt": "Original space strategy trait icon depicting two broad interlocking silver bands holding a bright cyan human-shaped guardian seal with a gold heart. Strong bold simple silhouette legible at 29px, polished silver and navy, square centered full isolated cutout, true transparent alpha, generous margin, no text or backdrop.",
+      "source": "sources/trait_artifact_resonance_v1.png",
+      "preview": "exports/trait_artifact_resonance_29.png",
+      "source_output": "exec-253acccf-5bbd-422b-800b-82cacfd83ab4.png"
+    }
+  ]
+}
