@@ -1,0 +1,47 @@
+{
+  "tool": "built-in image_gen",
+  "size": [
+    29,
+    29
+  ],
+  "art_review_status": "draft_pending_human_review",
+  "runtime_status": "pending",
+  "assets": [
+    {
+      "key": "leader_trait_ar_an_identity",
+      "title": "时序学习",
+      "legacy_sprite": "GFX_leader_trait_intellectual",
+      "prompt": "Original sci-fi strategy leader trait badge, a silver clock arc with three staggered cyan time marks and a small gold memory chip. Strong simple silhouette clear at 29px, polished navy and silver painterly design, square centered isolated true transparent RGBA cutout, clear margin, no writing or backdrop.",
+      "source": "sources/leader_trait_ar_an_identity_v1.png",
+      "preview": "exports/leader_trait_ar_an_identity_29.png",
+      "source_output": "exec-24275b55-568c-4081-b91d-db14c8e0bf9e.png"
+    },
+    {
+      "key": "leader_trait_ar_greysa_identity",
+      "title": "生命档案",
+      "legacy_sprite": "GFX_leader_trait_intellectual",
+      "prompt": "Original sci-fi strategy leader trait badge, a green luminous pulse line on a silver medical record folio. Strong simple silhouette clear at 29px, polished navy and silver painterly design, square centered isolated true transparent RGBA cutout, clear margin, no writing or backdrop.",
+      "source": "sources/leader_trait_ar_greysa_identity_v1.png",
+      "preview": "exports/leader_trait_ar_greysa_identity_29.png",
+      "source_output": "exec-3fb491fc-0c5c-4f94-ac55-eec69dcc22cf.png"
+    },
+    {
+      "key": "leader_trait_ar_wenzi_identity",
+      "title": "经纬共局",
+      "legacy_sprite": "GFX_leader_trait_intellectual",
+      "prompt": "Original sci-fi strategy leader trait badge, one black and one white go stone placed on a gold square grid of just three crossing lines. Strong simple silhouette clear at 29px, polished navy and silver painterly design, square centered isolated true transparent RGBA cutout, clear margin, no writing or backdrop.",
+      "source": "sources/leader_trait_ar_wenzi_identity_v1.png",
+      "preview": "exports/leader_trait_ar_wenzi_identity_29.png",
+      "source_output": "exec-e7420d74-3c95-494d-ab28-5e2e543feb8e.png"
+    },
+    {
+      "key": "leader_trait_ar_li_identity",
+      "title": "责任投资",
+      "legacy_sprite": "GFX_leader_trait_intellectual",
+      "prompt": "Original sci-fi strategy leader trait badge, a gold contract seal clasping one silver engineering beam with amber highlights. Strong simple silhouette clear at 29px, polished navy and silver painterly design, square centered isolated true transparent RGBA cutout, clear margin, no writing or backdrop.",
+      "source": "sources/leader_trait_ar_li_identity_v1.png",
+      "preview": "exports/leader_trait_ar_li_identity_29.png",
+      "source_output": "exec-56208a51-dd31-43df-b518-33fff59668e7.png"
+    }
+  ]
+}

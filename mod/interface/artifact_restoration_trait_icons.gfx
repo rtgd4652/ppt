@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = { name = "GFX_leader_trait_ar_an_identity_painted" texturefile = "gfx/interface/icons/aemusa_painted_traits/leader_trait_ar_an_identity_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_leader_trait_ar_greysa_identity_painted" texturefile = "gfx/interface/icons/aemusa_painted_traits/leader_trait_ar_greysa_identity_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_leader_trait_ar_wenzi_identity_painted" texturefile = "gfx/interface/icons/aemusa_painted_traits/leader_trait_ar_wenzi_identity_v1.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_leader_trait_ar_li_identity_painted" texturefile = "gfx/interface/icons/aemusa_painted_traits/leader_trait_ar_li_identity_v1.dds" alwaystransparent = yes }
+}
