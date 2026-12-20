@@ -4,6 +4,8 @@
 
 ## 当前授权与工作状态
 
+12月20日用户认可外围工业平台方向。近景作为重复单元，节点全貌候选见本地 core_studies_20261220/industrial_node_02.png，分层工业区、四向主梁与朝向核心的三排织机接口。全貌待审，尚未建模。
+
 12月20日用户认可 AD 核心与整体造型，外围改工业建筑群。本地 core_studies_20261220/industrial_node_01.png 为首张近景候选，未定稿，比例建议见 docs/art/cross_system_core_concept.md。
 
 12月20日常驻态概念候选：原型 core_studies_20261220/AD_core.png 和 AD_full.png，仅本地。断层恒星与金青丝束，三角双锥加厚，未定稿，非游戏实显。七层和色彩属草图选择，远近景丝束数量待统一。
