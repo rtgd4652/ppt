@@ -4,6 +4,8 @@
 
 ## 当前授权与工作状态
 
+12月20日常驻态概念候选：原型 core_studies_20261220/AD_core.png 和 AD_full.png，仅本地。断层恒星与金青丝束，三角双锥加厚，未定稿，非游戏实显。七层和色彩属草图选择，远近景丝束数量待统一。
+
 12月20日用户确认[中央核心四形态](docs/art/cross_system_core_concept.md)。A断层恒星＋D命运织机常驻，B观测、C推演、D改写、A闭合。原型 core_studies_20261220 下四图仅本地。下条旧扇形三站方案已弃用。下一步常驻合成稿，动画未验。
 
 12月20日命运之冠D候选：本地原型 crown_D/concept.png、Crown_D.blend、build.py 及 top、side、angled 三视图。依实测四点搭建闭环与三组牌阵，仅构图灰模，待审，未接游戏。
