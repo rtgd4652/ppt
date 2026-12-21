@@ -1,8 +1,16 @@
 # 跨 AI 接手入口
 
-更新于 2026-11-26。接手前先读本页、[AGENTS](AGENTS.md)及[当前清单](docs/TODO.md)。窗口和隔离档操作按需查阅[操作说明](docs/AGENT_OPERATIONS.md)。
+更新于 2026-12-21。接手前先读本页、[AGENTS](AGENTS.md)及[当前清单](docs/TODO.md)。窗口和隔离档操作按需查阅[操作说明](docs/AGENT_OPERATIONS.md)。
 
 ## 当前授权与工作状态
+
+2026-12-21 [跨星系巨构完整设计交接](reports/cross_system_design_handoff_2026-12-21.md)。当前确认 AD 常驻核心、三角双锥及工业平台方向。第二版节点全貌未定稿，下一项为外围工业节点第三版。以下按时间倒序的旧候选和暂停状态仅作历史记录。原定时任务已删除。
+
+**新会话接手提示**
+
+> 继续群星 Mod 跨星系巨构设计。先读 simple_leader_edict/AGENTS.md、HANDOFF.md、docs/TODO.md 当前事项与 reports/cross_system_design_handoff_2026-12-21.md。查看原型 core_studies_20261220 下 AD_full、AD_core、industrial_node_01 和 02 原图。保留已确认的核心与双锥，制作单个外围工业节点第三版斜俯视概念图，重点改进分层、功能分区、超常技术与尺度感。模型图片仅本地，沿用简化验收和左侧副屏规则，本阶段不用开游戏，不恢复定时任务。
+
+## 历史检查点
 
 12月20日用户认可外围工业平台方向。近景作为重复单元，节点全貌候选见本地 core_studies_20261220/industrial_node_02.png，分层工业区、四向主梁与朝向核心的三排织机接口。全貌待审，尚未建模。
 

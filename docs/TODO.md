@@ -1,8 +1,10 @@
 # 当前执行清单
 
-更新于 2026-11-28。先读[跨 AI 接手入口](../HANDOFF.md)，全项目状态见[PROJECT_STATUS](PROJECT_STATUS.md)。早期已完成项保存在[历史快照](../project/history/TODO_before_handoff_2026-10-31.md)。
+更新于 2026-12-21。先读[跨 AI 接手入口](../HANDOFF.md)，全项目状态见[PROJECT_STATUS](PROJECT_STATUS.md)。早期已完成项保存在[历史快照](../project/history/TODO_before_handoff_2026-10-31.md)。
 
 ## 当前接手点
+
+- [ ] 12月21日 跨星系巨构下一项为外围工业节点第三版概念图。见[完整设计交接](../reports/cross_system_design_handoff_2026-12-21.md)。保留双锥与 AD 核心，旧航路数值仅供原型参考。
 
 - [x] 11月23日结局通讯页加入固定科研状态，择途级三段接入近／中／远网格，打包检查文本直接引用的模型和贴图。新页面排版与远景切换并入一次后续观察。
 
