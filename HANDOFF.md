@@ -4,7 +4,7 @@
 
 ## 当前授权与工作状态
 
-2026-12-28 晚（用户放开今晚时间限制）完成首批剧情文案润色：依据世界观圣经、宇宙论、1.0 叙事约束与十人标准角色档案，润色 `mod/localisation/simp_chinese/central_court_l_simp_chinese.yml`（开局背景、安托涅瓦与晏华通讯/方舟/研判）、`artifact_companions_l_simp_chinese.yml`（赛斯、幽桐、拉比与阿米特通讯）、`artifact_restoration_l_simp_chinese.yml`（安、格蕾莎、雯梓、丽招募/职责/立项通讯，消除原四处重复百科文案）、`simple_leader_edict_l_simp_chinese.yml`（起源简介修正“轮回已落幕”、爱缪莎通讯及主线序章至第六章全部场景与对白）。全部保留原本地化键、占位符、颜色码与 UTF-8 BOM；`python -B tools/validation/check_mod.py` 静态通过（340 脚本、289 事件、2628 中文键，0 错误）。后续待润色批次：第七–十章、专属危机 `aemusa_exclusive_l_simp_chinese.yml`、终章与三结局 `aemusa_ms_finale_l_simp_chinese.yml` 等。
+2026-12-28 晚（用户放开今晚时间限制）完成十名神器使口吻人物卡与首批剧情文案润色及精修：新增 `docs/design/artifact_users_voice_cards_v1.0.md`（整合十人标准档案、八份个人支线、安《无垢的人偶》／安托涅瓦《避世的方舟》及《正轨的箱庭》《深渊的步伐》《飘零的自由者》跨主线出场依据与 OOC 红线）；并据此完成及精修 `central_court_l_simp_chinese.yml`、`artifact_companions_l_simp_chinese.yml`、`artifact_restoration_l_simp_chinese.yml`、`simple_leader_edict_l_simp_chinese.yml`（含起源修正、十人通讯口吻精修及主线序章–第六章）。全部保留原键名、占位符、颜色码与 UTF-8 BOM；`python -B tools/validation/check_mod.py` 静态通过（340 脚本、289 事件、2628 中文键，0 错误）。后续待润色批次：第七章（`1000–1260`）、第八–十章 `aemusa_investigation_l_simp_chinese.yml`、专属危机 `aemusa_exclusive_l_simp_chinese.yml`、终章与三结局 `aemusa_ms_finale_l_simp_chinese.yml`。
 
 2026-12-28 外围节点空间原型已完成本地静态验收。tools/prototypes/aemusa_cross_system_megastructure/periphery_20261228/ 下用 Blender 5.1 后台依次运行 build.py、export.py。仅隔离 C 档 20 sys/BU 换网格与分区贴图，保留 Gemini 黑洞模拟事件，A/B、正式包、双锥和核心未改。移开梁端、分层工业岸、四段悬浮能源区、分叉织机。183276 三角面 11 块回读通过，中心垂直净空保守半径 26.28 sys。system、well、inside 为本地 Blender 预览。未启动游戏，隔离档沿用原 12.sav，缺 DLC 时不可假定能载入。下一步仅左副屏验证 C 直推中心、低角度遮挡与黑洞光照下的 Normal B 分区，勿覆盖用户存档。
 
