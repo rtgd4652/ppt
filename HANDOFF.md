@@ -4,6 +4,8 @@
 
 ## 当前授权与工作状态
 
+2026-12-28 晚（续）完成 1.0 十名核心神器使原著剧情与名场面逐页整理集：`docs/design/character_story_compendium_v1.0/`（含 `README.md` 及 `01_antoniva.md` 至 `10_li.md`）。全部基于 `knowledge/story/pages/*.md` 清洗原文核对提取（覆盖个人支线、安《无垢的人偶》／安托涅瓦《避世的方舟》专属主线及多线跨主线出场原词，避免摘要丢失关键情绪与名场面），并明确标注埃索林在当前本地原著剧情文件中未出场。下一步可直接对照该整理集与口吻人物卡推进第二批 Mod 剧情润色（第七章 `1000–1260`、第八–十章 `aemusa_investigation_l_simp_chinese.yml`、专属危机 `aemusa_exclusive_l_simp_chinese.yml`、终章三结局 `aemusa_ms_finale_l_simp_chinese.yml`）。
+
 2026-12-28 晚（用户放开今晚时间限制）完成十名神器使口吻人物卡与首批剧情文案润色及精修：新增 `docs/design/artifact_users_voice_cards_v1.0.md`（整合十人标准档案、八份个人支线、安《无垢的人偶》／安托涅瓦《避世的方舟》及《正轨的箱庭》《深渊的步伐》《飘零的自由者》跨主线出场依据与 OOC 红线）；并据此完成及精修 `central_court_l_simp_chinese.yml`、`artifact_companions_l_simp_chinese.yml`、`artifact_restoration_l_simp_chinese.yml`、`simple_leader_edict_l_simp_chinese.yml`（含起源修正、十人通讯口吻精修及主线序章–第六章）。全部保留原键名、占位符、颜色码与 UTF-8 BOM；`python -B tools/validation/check_mod.py` 静态通过（340 脚本、289 事件、2628 中文键，0 错误）。后续待润色批次：第七章（`1000–1260`）、第八–十章 `aemusa_investigation_l_simp_chinese.yml`、专属危机 `aemusa_exclusive_l_simp_chinese.yml`、终章与三结局 `aemusa_ms_finale_l_simp_chinese.yml`。
 
 2026-12-28 外围节点空间原型已完成本地静态验收。tools/prototypes/aemusa_cross_system_megastructure/periphery_20261228/ 下用 Blender 5.1 后台依次运行 build.py、export.py。仅隔离 C 档 20 sys/BU 换网格与分区贴图，保留 Gemini 黑洞模拟事件，A/B、正式包、双锥和核心未改。移开梁端、分层工业岸、四段悬浮能源区、分叉织机。183276 三角面 11 块回读通过，中心垂直净空保守半径 26.28 sys。system、well、inside 为本地 Blender 预览。未启动游戏，隔离档沿用原 12.sav，缺 DLC 时不可假定能载入。下一步仅左副屏验证 C 直推中心、低角度遮挡与黑洞光照下的 Normal B 分区，勿覆盖用户存档。
