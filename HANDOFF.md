@@ -4,6 +4,8 @@
 
 ## 当前授权与工作状态
 
+2026-12-28 晚（用户放开今晚时间限制）完成首批剧情文案润色：依据世界观圣经、宇宙论、1.0 叙事约束与十人标准角色档案，润色 `mod/localisation/simp_chinese/central_court_l_simp_chinese.yml`（开局背景、安托涅瓦与晏华通讯/方舟/研判）、`artifact_companions_l_simp_chinese.yml`（赛斯、幽桐、拉比与阿米特通讯）、`artifact_restoration_l_simp_chinese.yml`（安、格蕾莎、雯梓、丽招募/职责/立项通讯，消除原四处重复百科文案）、`simple_leader_edict_l_simp_chinese.yml`（起源简介修正“轮回已落幕”、爱缪莎通讯及主线序章至第六章全部场景与对白）。全部保留原本地化键、占位符、颜色码与 UTF-8 BOM；`python -B tools/validation/check_mod.py` 静态通过（340 脚本、289 事件、2628 中文键，0 错误）。后续待润色批次：第七–十章、专属危机 `aemusa_exclusive_l_simp_chinese.yml`、终章与三结局 `aemusa_ms_finale_l_simp_chinese.yml` 等。
+
 2026-12-28 外围节点空间原型已完成本地静态验收。tools/prototypes/aemusa_cross_system_megastructure/periphery_20261228/ 下用 Blender 5.1 后台依次运行 build.py、export.py。仅隔离 C 档 20 sys/BU 换网格与分区贴图，保留 Gemini 黑洞模拟事件，A/B、正式包、双锥和核心未改。移开梁端、分层工业岸、四段悬浮能源区、分叉织机。183276 三角面 11 块回读通过，中心垂直净空保守半径 26.28 sys。system、well、inside 为本地 Blender 预览。未启动游戏，隔离档沿用原 12.sav，缺 DLC 时不可假定能载入。下一步仅左副屏验证 C 直推中心、低角度遮挡与黑洞光照下的 Normal B 分区，勿覆盖用户存档。
 
 2026-12-27 22:15 光照实测完成。用户正常游戏只加载正式 Mod，未加载探针，保持原窗口。隔离实例 12.sav 缺 DLC，改用 light_probe_20261227 现有目录本体新局，播放集仅 sites、driver，新增 driver_mod/events/probe.txt 及 common/on_actions/probe.txt。不要重跑生成器或控制台文件。4.6.2 (2206) 左副屏地联 2200.01.01 暂停，profile/logs/game.log 在 22:14:36/53 分别记录 V5LIGHT_C/B。太阳可见实体隐藏、恒星灯设零，同址同镜头 C 甲板过曝，B 非灯带自发光归零后偏暗，金橙流与灯窗可见。未实际移除天体。F11 未见独立图片，依据现场画面和日志。两条探针本地化缺失。已退出测试进程。下一步测试低强度装甲及局部补光，避免全图统一发光。该隔离灯光覆盖严禁直接合入正式包。
