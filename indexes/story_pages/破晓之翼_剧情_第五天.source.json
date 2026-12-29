@@ -1,0 +1,159 @@
+{
+  "title": "破晓之翼/剧情/第五天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%A0%B4%E6%99%93%E4%B9%8B%E7%BF%BC/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%94%E5%A4%A9",
+  "page_id": 8869,
+  "touched": "",
+  "last_sync": "2026-12-29T13:36:08.174Z",
+  "story_scope": "main_story",
+  "route": "破晓之翼",
+  "chapter": "主线剧情 15",
+  "day": "第五天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：咬紧牙关什么也不说",
+      "character_count": 35
+    },
+    {
+      "level": 4,
+      "title": "选项：说谎",
+      "character_count": 799
+    },
+    {
+      "level": 4,
+      "title": "版本：新版",
+      "character_count": 78
+    },
+    {
+      "level": 4,
+      "title": "版本：旧版",
+      "character_count": 1006
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 15
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 1080
+    },
+    {
+      "level": 4,
+      "title": "选项：先解放古街",
+      "character_count": 1494
+    },
+    {
+      "level": 4,
+      "title": "选项：先解放城区",
+      "character_count": 3209
+    },
+    {
+      "level": 4,
+      "title": "选项：承诺",
+      "character_count": 42
+    },
+    {
+      "level": 4,
+      "title": "选项：我没有别的选择吧",
+      "character_count": 2719
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "咬紧牙关什么也不说",
+        "说谎"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "source_version",
+      "repeatable": false,
+      "options": [
+        "新版",
+        "旧版"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "先解放古街",
+        "先解放城区"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "承诺",
+        "我没有别的选择吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 5
+    }
+  ],
+  "article_links": [
+    "破晓之翼/剧情/第六天",
+    "破晓之翼/剧情",
+    "破晓之翼/剧情/第四天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/破晓之翼_剧情_第五天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/破晓之翼_剧情_第五天.md"
+}

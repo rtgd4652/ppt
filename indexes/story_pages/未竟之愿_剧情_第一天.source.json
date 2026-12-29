@@ -1,0 +1,374 @@
+{
+  "title": "未竟之愿/剧情/第一天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%9C%AA%E7%AB%9F%E4%B9%8B%E6%84%BF/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%80%E5%A4%A9",
+  "page_id": 15560,
+  "touched": "",
+  "last_sync": "2026-12-29T13:32:43.751Z",
+  "story_scope": "main_story",
+  "route": "深渊回声",
+  "chapter": "主线剧情 13",
+  "day": "第一天（未竟之愿）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：有",
+      "character_count": 11
+    },
+    {
+      "level": 4,
+      "title": "选项：没有",
+      "character_count": 600
+    },
+    {
+      "level": 4,
+      "title": "选项：攻击希罗",
+      "character_count": 111
+    },
+    {
+      "level": 4,
+      "title": "选项：质问希罗",
+      "character_count": 782
+    },
+    {
+      "level": 4,
+      "title": "选项：不相信希罗",
+      "character_count": 350
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战胜利",
+      "character_count": 758
+    },
+    {
+      "level": 4,
+      "title": "选项：开枪",
+      "character_count": 435
+    },
+    {
+      "level": 4,
+      "title": "选项：不开枪",
+      "character_count": 695
+    },
+    {
+      "level": 4,
+      "title": "选项：温和安抚",
+      "character_count": 91
+    },
+    {
+      "level": 4,
+      "title": "选项：关心伤势",
+      "character_count": 937
+    },
+    {
+      "level": 4,
+      "title": "选项：再一次？",
+      "character_count": 101
+    },
+    {
+      "level": 4,
+      "title": "选项：箱庭？",
+      "character_count": 283
+    },
+    {
+      "level": 4,
+      "title": "选项：不继续追问了",
+      "character_count": 19
+    },
+    {
+      "level": 4,
+      "title": "选项：箱庭？",
+      "character_count": 302
+    },
+    {
+      "level": 4,
+      "title": "选项：再一次？",
+      "character_count": 81
+    },
+    {
+      "level": 4,
+      "title": "选项：不继续追问了",
+      "character_count": 19
+    },
+    {
+      "level": 4,
+      "title": "选项：不继续追问了",
+      "character_count": 917
+    },
+    {
+      "level": 4,
+      "title": "选项：看护塞拉菲姆",
+      "character_count": 1670
+    },
+    {
+      "level": 4,
+      "title": "选项：本日内巡查海湾侧城",
+      "character_count": 0
+    },
+    {
+      "level": 4,
+      "title": "选项：未巡查海湾侧城",
+      "character_count": 773
+    },
+    {
+      "level": 4,
+      "title": "选项：保险起见将塞拉菲姆拘禁",
+      "character_count": 288
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战失败",
+      "character_count": 1144
+    },
+    {
+      "level": 4,
+      "title": "选项：将枪指向希罗",
+      "character_count": 186
+    },
+    {
+      "level": 4,
+      "title": "选项：将枪指向塞拉菲姆",
+      "character_count": 956
+    },
+    {
+      "level": 4,
+      "title": "选项：犹豫",
+      "character_count": 1425
+    },
+    {
+      "level": 4,
+      "title": "选项：将枪指向希罗",
+      "character_count": 186
+    },
+    {
+      "level": 4,
+      "title": "选项：将枪指向塞拉菲姆",
+      "character_count": 956
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "有",
+        "没有"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "攻击希罗",
+        "质问希罗"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "不相信希罗",
+        "犹豫"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "剧情战胜利",
+        "剧情战失败"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 3,
+      "parent_option": "不相信希罗",
+      "depth": 1,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "开枪",
+        "不开枪"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "温和安抚",
+        "关心伤势"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "再一次？",
+        "箱庭？",
+        "不继续追问了"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "箱庭？",
+        "不继续追问了"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 7,
+      "parent_option": "再一次？",
+      "depth": 3,
+      "tree_index": 8
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "再一次？",
+        "不继续追问了"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 7,
+      "parent_option": "箱庭？",
+      "depth": 3,
+      "tree_index": 9
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "看护塞拉菲姆",
+        "保险起见将塞拉菲姆拘禁"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 10
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "本日内巡查海湾侧城",
+        "未巡查海湾侧城"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 10,
+      "parent_option": "看护塞拉菲姆",
+      "depth": 3,
+      "tree_index": 11
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "将枪指向希罗",
+        "将枪指向塞拉菲姆"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "剧情战失败",
+      "depth": 2,
+      "tree_index": 12
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "将枪指向希罗",
+        "将枪指向塞拉菲姆"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 3,
+      "parent_option": "犹豫",
+      "depth": 1,
+      "tree_index": 13
+    }
+  ],
+  "article_links": [
+    "未竟之愿/剧情/第二天",
+    "深渊回声/剧情",
+    "心之空穴/剧情/最终日1",
+    "未竟之愿/剧情/最终日"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/未竟之愿_剧情_第一天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/未竟之愿_剧情_第一天.md"
+}

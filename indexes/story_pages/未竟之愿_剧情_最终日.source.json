@@ -1,0 +1,222 @@
+{
+  "title": "未竟之愿/剧情/最终日",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%9C%AA%E7%AB%9F%E4%B9%8B%E6%84%BF/%E5%89%A7%E6%83%85/%E6%9C%80%E7%BB%88%E6%97%A5",
+  "page_id": 15579,
+  "touched": "",
+  "last_sync": "2026-12-29T13:32:53.884Z",
+  "story_scope": "main_story",
+  "route": "深渊回声",
+  "chapter": "主线剧情 13",
+  "day": "最终日（未竟之愿）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "条件：剧情战胜利",
+      "character_count": 1038
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战胜利",
+      "character_count": 1495
+    },
+    {
+      "level": 4,
+      "title": "选项：修正偏离的世界线",
+      "character_count": 57
+    },
+    {
+      "level": 4,
+      "title": "选项：保存无人记得的其他世界的可能性",
+      "character_count": 148
+    },
+    {
+      "level": 4,
+      "title": "选项：实现所有人的愿望",
+      "character_count": 13
+    },
+    {
+      "level": 4,
+      "title": "选项：让世界不要再次毁灭",
+      "character_count": 139
+    },
+    {
+      "level": 4,
+      "title": "选项：奇迹",
+      "character_count": 10
+    },
+    {
+      "level": 4,
+      "title": "选项：无意义的轮回",
+      "character_count": 149
+    },
+    {
+      "level": 4,
+      "title": "选项：(没有意义)",
+      "character_count": 10
+    },
+    {
+      "level": 4,
+      "title": "选项：(没有意义了)",
+      "character_count": 10
+    },
+    {
+      "level": 4,
+      "title": "选项：(没有人知道愿望是如何实现的)",
+      "character_count": 10
+    },
+    {
+      "level": 4,
+      "title": "选项：(没有人会记得曾许下的愿望)",
+      "character_count": 76
+    },
+    {
+      "level": 4,
+      "title": "选项：(神明本身也没有存在的意义)",
+      "character_count": 6
+    },
+    {
+      "level": 4,
+      "title": "选项：(不要再做徒劳的努力了)",
+      "character_count": 1005
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战失败",
+      "character_count": 904
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战失败",
+      "character_count": 2057
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "剧情战胜利",
+        "剧情战失败"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "剧情战胜利",
+        "剧情战失败"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "剧情战胜利",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "修正偏离的世界线",
+        "保存无人记得的其他世界的可能性"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "实现所有人的愿望",
+        "让世界不要再次毁灭"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "奇迹",
+        "无意义的轮回"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "(没有意义)",
+        "(没有意义了)",
+        "(没有人知道愿望是如何实现的)",
+        "(没有人会记得曾许下的愿望)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "(神明本身也没有存在的意义)",
+        "(不要再做徒劳的努力了)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "剧情战胜利",
+      "depth": 2,
+      "tree_index": 7
+    }
+  ],
+  "article_links": [
+    "未竟之愿/剧情/第一天",
+    "深渊回声/剧情"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/未竟之愿_剧情_最终日.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/未竟之愿_剧情_最终日.md"
+}

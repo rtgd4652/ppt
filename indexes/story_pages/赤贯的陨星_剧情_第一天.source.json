@@ -1,0 +1,111 @@
+{
+  "title": "赤贯的陨星/剧情/第一天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E8%B5%A4%E8%B4%AF%E7%9A%84%E9%99%A8%E6%98%9F/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%80%E5%A4%A9",
+  "page_id": 12663,
+  "touched": "",
+  "last_sync": "2026-12-29T13:38:50.587Z",
+  "story_scope": "main_story",
+  "route": "赤贯的陨星",
+  "chapter": "主线剧情 16",
+  "day": "第一天",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：迦楼罗现在不是我们的敌人。",
+      "character_count": 23
+    },
+    {
+      "level": 4,
+      "title": "选项：不能让神器使面对千式落单战斗。",
+      "character_count": 868
+    },
+    {
+      "level": 4,
+      "title": "选项：冲向克洛斯",
+      "character_count": 1202
+    },
+    {
+      "level": 4,
+      "title": "选项：冲向雷音",
+      "character_count": 2141
+    },
+    {
+      "level": 4,
+      "title": "选项：找到了战胜千式的杀手锏",
+      "character_count": 6
+    },
+    {
+      "level": 4,
+      "title": "选项：未能找到战胜千式的杀手锏",
+      "character_count": 45
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "迦楼罗现在不是我们的敌人。",
+        "不能让神器使面对千式落单战斗。"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "冲向克洛斯",
+        "冲向雷音"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "找到了战胜千式的杀手锏",
+        "未能找到战胜千式的杀手锏"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    }
+  ],
+  "article_links": [
+    "赤贯的陨星/剧情/第二天",
+    "赤贯的陨星/剧情",
+    "鏖战/剧情/最终日",
+    "重生/剧情/最终日",
+    "雷音"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/赤贯的陨星_剧情_第一天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/赤贯的陨星_剧情_第一天.md"
+}

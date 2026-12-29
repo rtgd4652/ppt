@@ -1,0 +1,56 @@
+{
+  "title": "黑匣白花/剧情/第六天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E9%BB%91%E5%8C%A3%E7%99%BD%E8%8A%B1/%E5%89%A7%E6%83%85/%E7%AC%AC%E5%85%AD%E5%A4%A9",
+  "page_id": 14486,
+  "touched": "",
+  "last_sync": "2026-12-29T13:33:50.585Z",
+  "story_scope": "main_story",
+  "route": "黑匣白花",
+  "chapter": "主线剧情 14",
+  "day": "第六天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：跟赛哈姆一起去",
+      "character_count": 7078
+    },
+    {
+      "level": 4,
+      "title": "选项：坚持让赛哈姆执行原本的任务",
+      "character_count": 504
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "跟赛哈姆一起去",
+        "坚持让赛哈姆执行原本的任务"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [
+    "黑匣白花/剧情/第七天",
+    "黑匣白花/剧情",
+    "黑匣白花/剧情/第五天",
+    "正轨的箱庭"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/黑匣白花_剧情_第六天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/黑匣白花_剧情_第六天.md"
+}

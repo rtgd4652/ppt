@@ -1,0 +1,87 @@
+{
+  "title": "最后一杯酒/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%9C%80%E5%90%8E%E4%B8%80%E6%9D%AF%E9%85%92/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 12674,
+  "touched": "",
+  "last_sync": "2026-12-29T13:39:10.928Z",
+  "story_scope": "main_story",
+  "route": "赤贯的陨星",
+  "chapter": "主线剧情 16",
+  "day": "第二天（最后一杯酒）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：绝望",
+      "character_count": 19
+    },
+    {
+      "level": 4,
+      "title": "选项：希望",
+      "character_count": 102
+    },
+    {
+      "level": 4,
+      "title": "选项：虚无",
+      "character_count": 5945
+    },
+    {
+      "level": 4,
+      "title": "选项：想要承担起责任",
+      "character_count": 285
+    },
+    {
+      "level": 4,
+      "title": "选项：已经累了",
+      "character_count": 282
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "绝望",
+        "希望",
+        "虚无"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "想要承担起责任",
+        "已经累了"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    }
+  ],
+  "article_links": [
+    "赤贯的陨星/剧情/第三天",
+    "赤贯的陨星/剧情",
+    "最后一杯酒/剧情/第一天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/最后一杯酒_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/最后一杯酒_剧情_第二天.md"
+}

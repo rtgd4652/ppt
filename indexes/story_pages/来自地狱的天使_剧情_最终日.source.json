@@ -1,0 +1,132 @@
+{
+  "title": "来自地狱的天使/剧情/最终日",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%9D%A5%E8%87%AA%E5%9C%B0%E7%8B%B1%E7%9A%84%E5%A4%A9%E4%BD%BF/%E5%89%A7%E6%83%85/%E6%9C%80%E7%BB%88%E6%97%A5",
+  "page_id": 17231,
+  "touched": "",
+  "last_sync": "2026-12-29T13:31:12.588Z",
+  "story_scope": "main_story",
+  "route": "堕天使的挽歌",
+  "chapter": "主线剧情 12",
+  "day": "最终日（来自地狱的天使）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：完成任务",
+      "character_count": 524
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 49
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 2091
+    },
+    {
+      "level": 4,
+      "title": "选项：没有人能命令我",
+      "character_count": 68
+    },
+    {
+      "level": 4,
+      "title": "选项：我不会丢下你",
+      "character_count": 329
+    },
+    {
+      "level": 4,
+      "title": "选项：在你说清楚之前，我是不会走的",
+      "character_count": 16
+    },
+    {
+      "level": 4,
+      "title": "选项：难道你想……",
+      "character_count": 1143
+    },
+    {
+      "level": 4,
+      "title": "选项：未能完成任务",
+      "character_count": 59
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "完成任务",
+        "未能完成任务"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "完成任务",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "没有人能命令我",
+        "我不会丢下你"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "完成任务",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "在你说清楚之前，我是不会走的",
+        "难道你想……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "完成任务",
+      "depth": 1,
+      "tree_index": 4
+    }
+  ],
+  "article_links": [
+    "来自地狱的天使/剧情/第一天",
+    "堕天使的挽歌/剧情"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/来自地狱的天使_剧情_最终日.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/来自地狱的天使_剧情_最终日.md"
+}

@@ -1,0 +1,81 @@
+{
+  "title": "深渊回声/剧情/第四天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%B7%B1%E6%B8%8A%E5%9B%9E%E5%A3%B0/%E5%89%A7%E6%83%85/%E7%AC%AC%E5%9B%9B%E5%A4%A9",
+  "page_id": 15472,
+  "touched": "",
+  "last_sync": "2026-12-29T13:32:29.583Z",
+  "story_scope": "main_story",
+  "route": "深渊回声",
+  "chapter": "主线剧情 13",
+  "day": "第四天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：中央庭不是你的敌人",
+      "character_count": 6
+    },
+    {
+      "level": 4,
+      "title": "选项：希罗这么做确实很令人生气",
+      "character_count": 125
+    },
+    {
+      "level": 4,
+      "title": "选项：和希罗不一样",
+      "character_count": 103
+    },
+    {
+      "level": 4,
+      "title": "选项：那不重要",
+      "character_count": 810
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "中央庭不是你的敌人",
+        "希罗这么做确实很令人生气"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "和希罗不一样",
+        "那不重要"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    }
+  ],
+  "article_links": [
+    "深渊回声/剧情/第五天",
+    "深渊回声/剧情",
+    "深渊回声/剧情/第三天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/深渊回声_剧情_第四天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/深渊回声_剧情_第四天.md"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "堕天使的挽歌/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E5%A0%95%E5%A4%A9%E4%BD%BF%E7%9A%84%E6%8C%BD%E6%AD%8C/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 17114,
+  "touched": "",
+  "last_sync": "2026-12-29T13:30:23.118Z",
+  "story_scope": "main_story",
+  "route": "堕天使的挽歌",
+  "chapter": "主线剧情 12",
+  "day": "第二天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：拒绝阿撒兹勒，隐瞒真相",
+      "character_count": 6
+    },
+    {
+      "level": 4,
+      "title": "选项：听从阿撒兹勒，将真相告诉达尔维拉",
+      "character_count": 9
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "拒绝阿撒兹勒，隐瞒真相",
+        "听从阿撒兹勒，将真相告诉达尔维拉"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [
+    "堕天使的挽歌/剧情/第三天",
+    "堕天使的挽歌/剧情",
+    "来自地狱的天使/剧情/第二天",
+    "破碎之日/剧情/第二天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/堕天使的挽歌_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/堕天使的挽歌_剧情_第二天.md"
+}

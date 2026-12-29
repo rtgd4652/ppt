@@ -1,0 +1,170 @@
+{
+  "title": "赤贯的陨星/剧情/第三天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E8%B5%A4%E8%B4%AF%E7%9A%84%E9%99%A8%E6%98%9F/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%89%E5%A4%A9",
+  "page_id": 12660,
+  "touched": "",
+  "last_sync": "2026-12-29T13:38:37.297Z",
+  "story_scope": "main_story",
+  "route": "赤贯的陨星",
+  "chapter": "主线剧情 16",
+  "day": "第三天",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：我们也可以信任你吗？",
+      "character_count": 29
+    },
+    {
+      "level": 4,
+      "title": "选项：你不会向迦楼罗出卖我们吧？",
+      "character_count": 1182
+    },
+    {
+      "level": 4,
+      "title": "选项：完成全部救援任务",
+      "character_count": 1374
+    },
+    {
+      "level": 4,
+      "title": "选项：这是炫耀吗？这绝对是炫耀吧……",
+      "character_count": 10
+    },
+    {
+      "level": 4,
+      "title": "选项：好 厉 害 啊。（棒读）",
+      "character_count": 483
+    },
+    {
+      "level": 4,
+      "title": "选项：任意救援任务未完成",
+      "character_count": 1245
+    },
+    {
+      "level": 4,
+      "title": "选项：为什么要救他",
+      "character_count": 103
+    },
+    {
+      "level": 4,
+      "title": "选项：“前”救世主？",
+      "character_count": 299
+    },
+    {
+      "level": 4,
+      "title": "选项：想要拯救世界",
+      "character_count": 60
+    },
+    {
+      "level": 4,
+      "title": "选项：这里有我喜欢的人",
+      "character_count": 20
+    },
+    {
+      "level": 4,
+      "title": "选项：我也不知道",
+      "character_count": 242
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我们也可以信任你吗？",
+        "你不会向迦楼罗出卖我们吧？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "完成全部救援任务",
+        "任意救援任务未完成"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "这是炫耀吗？这绝对是炫耀吧……",
+        "好 厉 害 啊。（棒读）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "完成全部救援任务",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "为什么要救他",
+        "“前”救世主？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "任意救援任务未完成",
+      "depth": 1,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "想要拯救世界",
+        "这里有我喜欢的人",
+        "我也不知道"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "任意救援任务未完成",
+      "depth": 1,
+      "tree_index": 5
+    }
+  ],
+  "article_links": [
+    "赤贯的陨星/剧情/第四天",
+    "赤贯的陨星/剧情",
+    "最后一杯酒/剧情/第二天",
+    "赤贯的陨星/剧情/第二天",
+    "晏华",
+    "安托涅瓦"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/赤贯的陨星_剧情_第三天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/赤贯的陨星_剧情_第三天.md"
+}

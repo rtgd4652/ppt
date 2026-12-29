@@ -1,0 +1,132 @@
+{
+  "title": "深渊回声/剧情/第七天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%B7%B1%E6%B8%8A%E5%9B%9E%E5%A3%B0/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%83%E5%A4%A9",
+  "page_id": 15418,
+  "touched": "",
+  "last_sync": "2026-12-29T13:32:06.397Z",
+  "story_scope": "main_story",
+  "route": "深渊回声",
+  "chapter": "主线剧情 13",
+  "day": "第七天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：你是？",
+      "character_count": 24
+    },
+    {
+      "level": 4,
+      "title": "选项：你是在对我说话吗？还是在自言自语？",
+      "character_count": 146
+    },
+    {
+      "level": 4,
+      "title": "选项：跟上去看看",
+      "character_count": 260
+    },
+    {
+      "level": 4,
+      "title": "选项：继续跟上去",
+      "character_count": 1577
+    },
+    {
+      "level": 4,
+      "title": "选项：这里不安全，追上去",
+      "character_count": 823
+    },
+    {
+      "level": 4,
+      "title": "选项：好像被讨厌了，不追了吧",
+      "character_count": 754
+    },
+    {
+      "level": 4,
+      "title": "选项：回头",
+      "character_count": 66
+    },
+    {
+      "level": 4,
+      "title": "选项：没什么奇怪的",
+      "character_count": 45
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "你是？",
+        "你是在对我说话吗？还是在自言自语？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "跟上去看看",
+        "没什么奇怪的"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "继续跟上去",
+        "回头"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "跟上去看看",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "这里不安全，追上去",
+        "好像被讨厌了，不追了吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 3,
+      "parent_option": "继续跟上去",
+      "depth": 2,
+      "tree_index": 4
+    }
+  ],
+  "article_links": [
+    "深渊回声/剧情",
+    "深渊回声/剧情/第六天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/深渊回声_剧情_第七天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/深渊回声_剧情_第七天.md"
+}

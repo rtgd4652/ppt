@@ -1,0 +1,451 @@
+{
+  "title": "来自地狱的天使/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%9D%A5%E8%87%AA%E5%9C%B0%E7%8B%B1%E7%9A%84%E5%A4%A9%E4%BD%BF/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 17113,
+  "touched": "",
+  "last_sync": "2026-12-29T13:30:52.603Z",
+  "story_scope": "main_story",
+  "route": "堕天使的挽歌",
+  "chapter": "主线剧情 12",
+  "day": "第二天（来自地狱的天使）",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：很美丽的画",
+      "character_count": 104
+    },
+    {
+      "level": 4,
+      "title": "选项：令人不适的画",
+      "character_count": 1059
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 40
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 191
+    },
+    {
+      "level": 4,
+      "title": "选项：一定不是什么好事",
+      "character_count": 25
+    },
+    {
+      "level": 4,
+      "title": "选项：感觉又有人要遭殃了",
+      "character_count": 357
+    },
+    {
+      "level": 4,
+      "title": "选项：上前劝导",
+      "character_count": 94
+    },
+    {
+      "level": 4,
+      "title": "选项：命令阿撒兹勒出手",
+      "character_count": 1612
+    },
+    {
+      "level": 4,
+      "title": "选项：无法接受",
+      "character_count": 149
+    },
+    {
+      "level": 4,
+      "title": "选项：这也是没办法的事情",
+      "character_count": 1191
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 20
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 2114
+    },
+    {
+      "level": 4,
+      "title": "选项：但是你背叛了达尔维拉",
+      "character_count": 14
+    },
+    {
+      "level": 4,
+      "title": "选项：我并不怀疑你的诚信",
+      "character_count": 1487
+    },
+    {
+      "level": 4,
+      "title": "选项：你已经脱离了达尔维拉？",
+      "character_count": 20
+    },
+    {
+      "level": 4,
+      "title": "选项：达尔维拉怎么样了？",
+      "character_count": 128
+    },
+    {
+      "level": 4,
+      "title": "选项：怎么才能让你获得真正的自由？",
+      "character_count": 55
+    },
+    {
+      "level": 4,
+      "title": "选项：达尔维拉会发生什么？",
+      "character_count": 145
+    },
+    {
+      "level": 4,
+      "title": "选项：魔性值达到100",
+      "character_count": 557
+    },
+    {
+      "level": 4,
+      "title": "选项：想要成为神",
+      "character_count": 195
+    },
+    {
+      "level": 4,
+      "title": "选项：想要保护世界",
+      "character_count": 420
+    },
+    {
+      "level": 4,
+      "title": "选项：告诉他们",
+      "character_count": 152
+    },
+    {
+      "level": 4,
+      "title": "选项：什么也不说",
+      "character_count": 326
+    },
+    {
+      "level": 4,
+      "title": "选项：一起去拯救世界吧",
+      "character_count": 273
+    },
+    {
+      "level": 4,
+      "title": "选项：世界会怎样，我根本就不在乎",
+      "character_count": 362
+    },
+    {
+      "level": 4,
+      "title": "选项：我愿意",
+      "character_count": 380
+    },
+    {
+      "level": 4,
+      "title": "选项：拒绝",
+      "character_count": 69
+    },
+    {
+      "level": 4,
+      "title": "选项：结下契约",
+      "character_count": 380
+    },
+    {
+      "level": 4,
+      "title": "选项：拒绝",
+      "character_count": 595
+    },
+    {
+      "level": 4,
+      "title": "选项：魔性值未满100",
+      "character_count": 75
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 375
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 405
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "很美丽的画",
+        "令人不适的画"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "一定不是什么好事",
+        "感觉又有人要遭殃了"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "上前劝导",
+        "命令阿撒兹勒出手"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "无法接受",
+        "这也是没办法的事情"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "但是你背叛了达尔维拉",
+        "我并不怀疑你的诚信"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "你已经脱离了达尔维拉？",
+        "达尔维拉怎么样了？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 8
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "怎么才能让你获得真正的自由？",
+        "达尔维拉会发生什么？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 9
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "魔性值达到100",
+        "魔性值未满100"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 10
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "想要成为神",
+        "想要保护世界"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 10,
+      "parent_option": "魔性值达到100",
+      "depth": 1,
+      "tree_index": 11
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "告诉他们",
+        "什么也不说"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 10,
+      "parent_option": "魔性值达到100",
+      "depth": 1,
+      "tree_index": 12
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "一起去拯救世界吧",
+        "世界会怎样，我根本就不在乎"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 10,
+      "parent_option": "魔性值达到100",
+      "depth": 1,
+      "tree_index": 13
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我愿意",
+        "拒绝"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 10,
+      "parent_option": "魔性值达到100",
+      "depth": 1,
+      "tree_index": 14
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "结下契约",
+        "拒绝"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 14,
+      "parent_option": "拒绝",
+      "depth": 2,
+      "tree_index": 15
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 10,
+      "parent_option": "魔性值未满100",
+      "depth": 1,
+      "tree_index": 16
+    }
+  ],
+  "article_links": [
+    "堕天使的挽歌/剧情/第三天",
+    "堕天使的挽歌/剧情",
+    "来自地狱的天使/剧情/第一天",
+    "堕天使的挽歌/剧情/第二天",
+    "觐见神明之人（来自地狱的天使）/剧情/第一天",
+    "达尔维拉",
+    "觐见神明之人（堕天使的挽歌）/剧情/第一天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/来自地狱的天使_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/来自地狱的天使_剧情_第二天.md"
+}

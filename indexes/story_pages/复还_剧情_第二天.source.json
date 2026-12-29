@@ -1,0 +1,185 @@
+{
+  "title": "复还/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E5%A4%8D%E8%BF%98/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 18528,
+  "touched": "",
+  "last_sync": "2026-12-29T13:40:37.020Z",
+  "story_scope": "main_story",
+  "route": "终焉的命轮",
+  "chapter": "主线剧情 17",
+  "day": "第二天（复还）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：收集齐三青鸟之翎",
+      "character_count": 367
+    },
+    {
+      "level": 4,
+      "title": "选项：交给我吧",
+      "character_count": 24
+    },
+    {
+      "level": 4,
+      "title": "选项：你也要小心",
+      "character_count": 1131
+    },
+    {
+      "level": 4,
+      "title": "选项：想拯救安托涅瓦",
+      "character_count": 56
+    },
+    {
+      "level": 4,
+      "title": "选项：尊重安托涅瓦的想法",
+      "character_count": 1220
+    },
+    {
+      "level": 4,
+      "title": "选项：未收集齐三青鸟之翎",
+      "character_count": 532
+    },
+    {
+      "level": 4,
+      "title": "选项：交给我吧",
+      "character_count": 24
+    },
+    {
+      "level": 4,
+      "title": "选项：你也要小心",
+      "character_count": 1098
+    },
+    {
+      "level": 4,
+      "title": "选项：想拯救安托涅瓦",
+      "character_count": 56
+    },
+    {
+      "level": 4,
+      "title": "选项：尊重安托涅瓦的想法",
+      "character_count": 2214
+    },
+    {
+      "level": 4,
+      "title": "选项：完全不明白",
+      "character_count": 33
+    },
+    {
+      "level": 4,
+      "title": "选项：你是想要成神吗？",
+      "character_count": 614
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "收集齐三青鸟之翎",
+        "未收集齐三青鸟之翎"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "交给我吧",
+        "你也要小心"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "收集齐三青鸟之翎",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "想拯救安托涅瓦",
+        "尊重安托涅瓦的想法"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "收集齐三青鸟之翎",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "交给我吧",
+        "你也要小心"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "未收集齐三青鸟之翎",
+      "depth": 1,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "想拯救安托涅瓦",
+        "尊重安托涅瓦的想法"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "未收集齐三青鸟之翎",
+      "depth": 1,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "完全不明白",
+        "你是想要成神吗？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 6
+    }
+  ],
+  "article_links": [
+    "复还/剧情/第三天",
+    "终焉的命轮/剧情",
+    "复还/剧情/第一天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/复还_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/复还_剧情_第二天.md"
+}

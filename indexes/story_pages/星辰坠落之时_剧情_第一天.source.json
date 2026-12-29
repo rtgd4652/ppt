@@ -1,0 +1,56 @@
+{
+  "title": "星辰坠落之时/剧情/第一天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%98%9F%E8%BE%B0%E5%9D%A0%E8%90%BD%E4%B9%8B%E6%97%B6/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%80%E5%A4%A9",
+  "page_id": 8912,
+  "touched": "",
+  "last_sync": "2026-12-29T13:36:34.167Z",
+  "story_scope": "main_story",
+  "route": "破晓之翼",
+  "chapter": "主线剧情 15",
+  "day": "第一天（星辰坠落之时）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：完成主线任务",
+      "character_count": 1383
+    },
+    {
+      "level": 4,
+      "title": "选项：未完成主线任务",
+      "character_count": 240
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "完成主线任务",
+        "未完成主线任务"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [
+    "星辰坠落之时/剧情/第二天",
+    "破晓之翼/剧情",
+    "星辰坠落之时/剧情/最终日",
+    "终结（星辰坠落之时）/剧情/最终日"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/星辰坠落之时_剧情_第一天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/星辰坠落之时_剧情_第一天.md"
+}

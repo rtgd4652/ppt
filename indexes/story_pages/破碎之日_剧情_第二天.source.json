@@ -1,0 +1,398 @@
+{
+  "title": "破碎之日/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%A0%B4%E7%A2%8E%E4%B9%8B%E6%97%A5/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 15429,
+  "touched": "",
+  "last_sync": "2026-12-29T13:30:32.736Z",
+  "story_scope": "main_story",
+  "route": "堕天使的挽歌",
+  "chapter": "主线剧情 12",
+  "day": "第二天（破碎之日）",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：因为我想要相信你",
+      "character_count": 188
+    },
+    {
+      "level": 4,
+      "title": "选项：因为我想要救你",
+      "character_count": 2296
+    },
+    {
+      "level": 4,
+      "title": "选项：你妈妈离开你的时候，你多大？",
+      "character_count": 23
+    },
+    {
+      "level": 4,
+      "title": "选项：你的妈妈是怎么……",
+      "character_count": 659
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 28
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 831
+    },
+    {
+      "level": 4,
+      "title": "选项：我觉得你是错的",
+      "character_count": 169
+    },
+    {
+      "level": 4,
+      "title": "选项：关于刚刚的事……",
+      "character_count": 1201
+    },
+    {
+      "level": 4,
+      "title": "选项：我偏要管",
+      "character_count": 71
+    },
+    {
+      "level": 4,
+      "title": "选项：你自己来吧",
+      "character_count": 5375
+    },
+    {
+      "level": 4,
+      "title": "选项：那是因为达尔维拉很温柔",
+      "character_count": 44
+    },
+    {
+      "level": 4,
+      "title": "选项：一定是因为它喜欢你",
+      "character_count": 80
+    },
+    {
+      "level": 4,
+      "title": "选项：信任也是很重要的",
+      "character_count": 75
+    },
+    {
+      "level": 4,
+      "title": "选项：什么都怀疑很累吧",
+      "character_count": 111
+    },
+    {
+      "level": 4,
+      "title": "选项：你信任东方古街吗？",
+      "character_count": 225
+    },
+    {
+      "level": 4,
+      "title": "选项：你信任我吗？",
+      "character_count": 298
+    },
+    {
+      "level": 4,
+      "title": "选项：获得了力量后，你想干什么？",
+      "character_count": 185
+    },
+    {
+      "level": 4,
+      "title": "选项：为什么一直戴着面具？",
+      "character_count": 248
+    },
+    {
+      "level": 4,
+      "title": "选项：盯着达尔维拉",
+      "character_count": 91
+    },
+    {
+      "level": 4,
+      "title": "选项：乖乖闭嘴",
+      "character_count": 78
+    },
+    {
+      "level": 4,
+      "title": "选项：人性值达到100",
+      "character_count": 863
+    },
+    {
+      "level": 4,
+      "title": "选项：一起粉碎希罗的阴谋吧！",
+      "character_count": 28
+    },
+    {
+      "level": 4,
+      "title": "选项：……",
+      "character_count": 464
+    },
+    {
+      "level": 4,
+      "title": "选项：就是现在！",
+      "character_count": 13
+    },
+    {
+      "level": 4,
+      "title": "选项：……",
+      "character_count": 440
+    },
+    {
+      "level": 4,
+      "title": "选项：人性值未满100",
+      "character_count": 75
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 375
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 405
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "因为我想要相信你",
+        "因为我想要救你"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "你妈妈离开你的时候，你多大？",
+        "你的妈妈是怎么……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我觉得你是错的",
+        "关于刚刚的事……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我偏要管",
+        "你自己来吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "那是因为达尔维拉很温柔",
+        "一定是因为它喜欢你"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "信任也是很重要的",
+        "什么都怀疑很累吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "你信任东方古街吗？",
+        "你信任我吗？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 8
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "获得了力量后，你想干什么？",
+        "为什么一直戴着面具？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 9
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "盯着达尔维拉",
+        "乖乖闭嘴"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 10
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "人性值达到100",
+        "人性值未满100"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 11
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "一起粉碎希罗的阴谋吧！",
+        "……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 11,
+      "parent_option": "人性值达到100",
+      "depth": 1,
+      "tree_index": 12
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "就是现在！",
+        "……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 11,
+      "parent_option": "人性值达到100",
+      "depth": 1,
+      "tree_index": 13
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 11,
+      "parent_option": "人性值未满100",
+      "depth": 1,
+      "tree_index": 14
+    }
+  ],
+  "article_links": [
+    "堕天使的挽歌/剧情/第三天",
+    "堕天使的挽歌/剧情",
+    "破碎之日/剧情/第一天",
+    "觐见神明之人（破碎之日）/剧情/第一天",
+    "堕天使的挽歌/剧情/第二天",
+    "达尔维拉"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/破碎之日_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/破碎之日_剧情_第二天.md"
+}
