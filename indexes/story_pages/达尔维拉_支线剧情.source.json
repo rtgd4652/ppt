@@ -1,0 +1,129 @@
+{
+  "title": "达尔维拉/支线剧情",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E8%BE%BE%E5%B0%94%E7%BB%B4%E6%8B%89/%E6%94%AF%E7%BA%BF%E5%89%A7%E6%83%85",
+  "page_id": 8221,
+  "touched": "",
+  "last_sync": "2026-12-29T14:21:44.521Z",
+  "story_scope": "character_side_story",
+  "route": "达尔维拉",
+  "chapter": "达尔维拉个人支线",
+  "day": "完整支线",
+  "categories": [
+    "使用tbui时间轴的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：这样也太无情了",
+      "character_count": 100
+    },
+    {
+      "level": 4,
+      "title": "选项：你说的没错",
+      "character_count": 797
+    },
+    {
+      "level": 4,
+      "title": "选项：我相信你（正确选项）",
+      "character_count": 37
+    },
+    {
+      "level": 4,
+      "title": "选项：我在怀疑你（错误选项）",
+      "character_count": 2031
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 29
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 799
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 57
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 852
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "这样也太无情了",
+        "你说的没错"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我相信你（正确选项）",
+        "我在怀疑你（错误选项）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "保留页面中的对白、剧情段落与选择树；攻略条件不自动转化为人物事实。",
+  "manual_structure_reference": "支线剧情/神器使",
+  "raw_markdown_path": "raw/huiji/stories/达尔维拉_支线剧情.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/达尔维拉_支线剧情.md"
+}

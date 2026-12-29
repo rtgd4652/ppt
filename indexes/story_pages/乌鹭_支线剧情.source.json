@@ -1,0 +1,77 @@
+{
+  "title": "乌鹭/支线剧情",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E4%B9%8C%E9%B9%AD/%E6%94%AF%E7%BA%BF%E5%89%A7%E6%83%85",
+  "page_id": 7721,
+  "touched": "",
+  "last_sync": "2026-12-29T14:23:21.779Z",
+  "story_scope": "character_side_story",
+  "route": "乌鹭",
+  "chapter": "乌鹭个人支线",
+  "day": "完整支线",
+  "categories": [
+    "使用tbui时间轴的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：还是希望能再商量一下",
+      "character_count": 363
+    },
+    {
+      "level": 4,
+      "title": "选项：就按照他说的来吧",
+      "character_count": 1364
+    },
+    {
+      "level": 4,
+      "title": "选项：好的，知道了，马上就到。",
+      "character_count": 0
+    },
+    {
+      "level": 4,
+      "title": "选项：好的，我待会儿就到。",
+      "character_count": 3468
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "还是希望能再商量一下",
+        "就按照他说的来吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "好的，知道了，马上就到。",
+        "好的，我待会儿就到。"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "保留页面中的对白、剧情段落与选择树；攻略条件不自动转化为人物事实。",
+  "manual_structure_reference": "支线剧情/神器使",
+  "raw_markdown_path": "raw/huiji/stories/乌鹭_支线剧情.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/乌鹭_支线剧情.md"
+}

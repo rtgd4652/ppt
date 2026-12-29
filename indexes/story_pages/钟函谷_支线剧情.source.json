@@ -1,0 +1,129 @@
+{
+  "title": "钟函谷/支线剧情",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E9%92%9F%E5%87%BD%E8%B0%B7/%E6%94%AF%E7%BA%BF%E5%89%A7%E6%83%85",
+  "page_id": 7761,
+  "touched": "",
+  "last_sync": "2026-12-29T14:21:18.310Z",
+  "story_scope": "character_side_story",
+  "route": "钟函谷",
+  "chapter": "钟函谷个人支线",
+  "day": "完整支线",
+  "categories": [
+    "使用tbui时间轴的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：您哪位啊？",
+      "character_count": 136
+    },
+    {
+      "level": 4,
+      "title": "选项：？？？",
+      "character_count": 200
+    },
+    {
+      "level": 4,
+      "title": "选项：？？？？？",
+      "character_count": 115
+    },
+    {
+      "level": 4,
+      "title": "选项：垃圾短信？",
+      "character_count": 179
+    },
+    {
+      "level": 4,
+      "title": "选项：啥？",
+      "character_count": 162
+    },
+    {
+      "level": 4,
+      "title": "选项：什么火？你要传火？",
+      "character_count": 218
+    },
+    {
+      "level": 4,
+      "title": "选项：……",
+      "character_count": 79
+    },
+    {
+      "level": 4,
+      "title": "选项：………………",
+      "character_count": 6278
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "您哪位啊？",
+        "？？？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "？？？？？",
+        "垃圾短信？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "啥？",
+        "什么火？你要传火？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "……",
+        "………………"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "保留页面中的对白、剧情段落与选择树；攻略条件不自动转化为人物事实。",
+  "manual_structure_reference": "支线剧情/神器使",
+  "raw_markdown_path": "raw/huiji/stories/钟函谷_支线剧情.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/钟函谷_支线剧情.md"
+}

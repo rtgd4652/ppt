@@ -7,9 +7,12 @@ const { CharacterCollector } = require("../src/character-collector");
 
 const HOME_URL = "https://f7d.huijiwiki.com/wiki/%E9%A6%96%E9%A1%B5";
 
-// Milestone 1 验收对象：默认收集安托涅瓦。
-// 这里不是特例逻辑；传入任意页面标题都走同一条 collect_character(title) 流程。
-const title = process.argv.slice(2).join(" ").trim() || "安托涅瓦";
+// 支持单角色与 --batch 批量采集；默认使用免登录公开网页 DOM 模式。
+const commandArgs = process.argv.slice(2);
+const batchMode = commandArgs[0] === "--batch";
+const titles = batchMode
+  ? commandArgs.slice(1).map((v) => v.trim()).filter(Boolean)
+  : [commandArgs.join(" ").trim() || "安托涅瓦"];
 
 async function main() {
   const browser = new BrowserManager({
@@ -23,7 +26,7 @@ async function main() {
     await browser.goto(HOME_URL);
     await browser.wait_ready({ timeout: 60_000, settleMs: 1000 });
 
-    const wikiClient = new WikiClient(browser);
+    const wikiClient = new WikiClient(browser, { preferWeb: true });
     const rawParser = new Parser();
     const cleanParser = new CleanCharacterParser();
     const collector = new CharacterCollector({
@@ -35,16 +38,30 @@ async function main() {
       indexRoot: path.resolve(__dirname, "..", "..", "..", "indexes"),
     });
 
-    const result = await collector.collect_character(title);
+    for (let i = 0; i < titles.length; i += 1) {
+      const title = titles[i];
+      try {
+        const result = await collector.collect_character(title);
 
-    console.log("角色知识卡生成完成。");
-    console.log(`标题：${result.title}`);
-    console.log(`分类数量：${result.categoryCount}`);
-    console.log(`链接数量：${result.linkCount}`);
-    console.log(`图片索引数量：${result.imageCount}`);
-    console.log(`Raw Markdown：${result.rawMarkdownPath}`);
-    console.log(`Clean Markdown：${result.markdownPath}`);
-    console.log(`图片索引：${result.imageIndexPath}`);
+        console.log("角色知识卡生成完成。");
+        console.log(`标题：${result.title}`);
+        console.log(`分类数量：${result.categoryCount}`);
+        console.log(`链接数量：${result.linkCount}`);
+        console.log(`图片索引数量：${result.imageCount}`);
+        console.log(`Raw Markdown：${result.rawMarkdownPath}`);
+        console.log(`Clean Markdown：${result.markdownPath}`);
+        console.log(`图片索引：${result.imageIndexPath}`);
+        if (batchMode && i < titles.length - 1) {
+          await new Promise((resolve) => setTimeout(resolve, 2000));
+        }
+      } catch (err) {
+        if (batchMode && /页面不存在/.test(String(err.message || err))) {
+          console.warn(`跳过不存在的角色页面（红链）：${title}`);
+          continue;
+        }
+        throw err;
+      }
+    }
   } finally {
     await browser.close();
   }

@@ -1,0 +1,29 @@
+{
+  "title": "希罗",
+  "last_sync": "2026-12-29T14:02:58.471Z",
+  "images": {
+    "portraits": [],
+    "illustrations": [],
+    "skins": [],
+    "icons": [
+      {
+        "name": "Dialogue icon 希罗.png",
+        "url": "",
+        "file_page": "https://f7d.huijiwiki.com/wiki/File%3ADialogue_icon_%E5%B8%8C%E7%BD%97.png",
+        "width": null,
+        "height": null,
+        "mime": ""
+      },
+      {
+        "name": "100px-Dialogue_icon_希罗.png",
+        "url": "https://huiji-thumb.huijistatic.com/f7d/uploads/thumb/c/c1/Dialogue_icon_%E5%B8%8C%E7%BD%97.png/100px-Dialogue_icon_%E5%B8%8C%E7%BD%97.png",
+        "file_page": "",
+        "width": 100,
+        "height": 127,
+        "mime": ""
+      }
+    ],
+    "voice": [],
+    "other": []
+  }
+}

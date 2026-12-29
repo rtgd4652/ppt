@@ -1,0 +1,337 @@
+{
+  "title": "零/支线剧情",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E9%9B%B6/%E6%94%AF%E7%BA%BF%E5%89%A7%E6%83%85",
+  "page_id": 8034,
+  "touched": "",
+  "last_sync": "2026-12-29T14:23:55.629Z",
+  "story_scope": "character_side_story",
+  "route": "零",
+  "chapter": "零个人支线",
+  "day": "完整支线",
+  "categories": [
+    "使用tbui时间轴的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：怎么了？",
+      "character_count": 20
+    },
+    {
+      "level": 4,
+      "title": "选项：好像想到了什么？",
+      "character_count": 124
+    },
+    {
+      "level": 4,
+      "title": "选项：一个人没问题吗？",
+      "character_count": 52
+    },
+    {
+      "level": 4,
+      "title": "选项：不需要和我汇报的",
+      "character_count": 247
+    },
+    {
+      "level": 4,
+      "title": "选项：因为很担心你",
+      "character_count": 21
+    },
+    {
+      "level": 4,
+      "title": "选项：这附近很危险",
+      "character_count": 351
+    },
+    {
+      "level": 4,
+      "title": "选项：这回还是不让我跟着吗？",
+      "character_count": 35
+    },
+    {
+      "level": 4,
+      "title": "选项：我带你一起去吧",
+      "character_count": 1360
+    },
+    {
+      "level": 4,
+      "title": "选项：其实都非常艰难啊",
+      "character_count": 57
+    },
+    {
+      "level": 4,
+      "title": "选项：主要难的不是黑门……",
+      "character_count": 307
+    },
+    {
+      "level": 4,
+      "title": "选项：这你都找得到啊……",
+      "character_count": 54
+    },
+    {
+      "level": 4,
+      "title": "选项：哇不要看",
+      "character_count": 867
+    },
+    {
+      "level": 4,
+      "title": "选项：阻止他胡说八道",
+      "character_count": 61
+    },
+    {
+      "level": 4,
+      "title": "选项：算了听他说吧",
+      "character_count": 620
+    },
+    {
+      "level": 4,
+      "title": "选项：我冤枉啊",
+      "character_count": 24
+    },
+    {
+      "level": 4,
+      "title": "选项：我已经是大人了",
+      "character_count": 216
+    },
+    {
+      "level": 4,
+      "title": "选项：对这个食物有阴影",
+      "character_count": 25
+    },
+    {
+      "level": 4,
+      "title": "选项：被人当成羊腿咬过",
+      "character_count": 224
+    },
+    {
+      "level": 4,
+      "title": "选项：不能有这种想法！",
+      "character_count": 4
+    },
+    {
+      "level": 4,
+      "title": "选项：太危险了！",
+      "character_count": 316
+    },
+    {
+      "level": 4,
+      "title": "选项：讲之前那头大鱼",
+      "character_count": 86
+    },
+    {
+      "level": 4,
+      "title": "选项：讲遇到的神器使",
+      "character_count": 820
+    },
+    {
+      "level": 4,
+      "title": "选项：一定没问题的",
+      "character_count": 26
+    },
+    {
+      "level": 4,
+      "title": "选项：还有很多地方没看过呢",
+      "character_count": 57
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "怎么了？",
+        "好像想到了什么？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "一个人没问题吗？",
+        "不需要和我汇报的"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "因为很担心你",
+        "这附近很危险"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "这回还是不让我跟着吗？",
+        "我带你一起去吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "其实都非常艰难啊",
+        "主要难的不是黑门……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "这你都找得到啊……",
+        "哇不要看"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "阻止他胡说八道",
+        "算了听他说吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我冤枉啊",
+        "我已经是大人了"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 8
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "对这个食物有阴影",
+        "被人当成羊腿咬过"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 9
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "不能有这种想法！",
+        "太危险了！"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 10
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "讲之前那头大鱼",
+        "讲遇到的神器使"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 11
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "一定没问题的",
+        "还有很多地方没看过呢"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 12
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "保留页面中的对白、剧情段落与选择树；攻略条件不自动转化为人物事实。",
+  "manual_structure_reference": "支线剧情/神器使",
+  "raw_markdown_path": "raw/huiji/stories/零_支线剧情.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/零_支线剧情.md"
+}

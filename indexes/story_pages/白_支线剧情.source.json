@@ -1,0 +1,233 @@
+{
+  "title": "白/支线剧情",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%99%BD/%E6%94%AF%E7%BA%BF%E5%89%A7%E6%83%85",
+  "page_id": 7762,
+  "touched": "",
+  "last_sync": "2026-12-29T14:22:59.137Z",
+  "story_scope": "character_side_story",
+  "route": "白",
+  "chapter": "白个人支线",
+  "day": "完整支线",
+  "categories": [
+    "使用tbui时间轴的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：快从我的床上下来！",
+      "character_count": 15
+    },
+    {
+      "level": 4,
+      "title": "选项：唉，随你开心吧……",
+      "character_count": 736
+    },
+    {
+      "level": 4,
+      "title": "选项：可能会有危险，你还是留在中央庭里。",
+      "character_count": 18
+    },
+    {
+      "level": 4,
+      "title": "选项：不行！不要妨碍我的工作！",
+      "character_count": 611
+    },
+    {
+      "level": 4,
+      "title": "选项：喜欢啊！",
+      "character_count": 19
+    },
+    {
+      "level": 4,
+      "title": "选项：我也说不好……",
+      "character_count": 257
+    },
+    {
+      "level": 4,
+      "title": "选项：西比尔存活",
+      "character_count": 218
+    },
+    {
+      "level": 4,
+      "title": "选项：为什么要让白也一起去啊……",
+      "character_count": 27
+    },
+    {
+      "level": 4,
+      "title": "选项：会不会有什么危险……",
+      "character_count": 364
+    },
+    {
+      "level": 4,
+      "title": "选项：嗯，我相信白。我们去那里找找看吧！",
+      "character_count": 4
+    },
+    {
+      "level": 4,
+      "title": "选项：废墟里可能有危险，还是别去了……",
+      "character_count": 3685
+    },
+    {
+      "level": 4,
+      "title": "选项：唉真拿你没办法，买买买，两个都买！",
+      "character_count": 13
+    },
+    {
+      "level": 4,
+      "title": "选项：不行不行，原则就是原则，只能挑一样！",
+      "character_count": 3653
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战胜利",
+      "character_count": 1210
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战失败",
+      "character_count": 1495
+    },
+    {
+      "level": 4,
+      "title": "选项：西比尔死亡",
+      "character_count": 1655
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "快从我的床上下来！",
+        "唉，随你开心吧……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "可能会有危险，你还是留在中央庭里。",
+        "不行！不要妨碍我的工作！"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "喜欢啊！",
+        "我也说不好……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "西比尔存活",
+        "西比尔死亡"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "为什么要让白也一起去啊……",
+        "会不会有什么危险……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "西比尔存活",
+      "depth": 1,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "嗯，我相信白。我们去那里找找看吧！",
+        "废墟里可能有危险，还是别去了……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "西比尔存活",
+      "depth": 1,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "唉真拿你没办法，买买买，两个都买！",
+        "不行不行，原则就是原则，只能挑一样！"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "西比尔存活",
+      "depth": 1,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "剧情战胜利",
+        "剧情战失败"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "西比尔存活",
+      "depth": 1,
+      "tree_index": 8
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "保留页面中的对白、剧情段落与选择树；攻略条件不自动转化为人物事实。",
+  "manual_structure_reference": "支线剧情/神器使",
+  "raw_markdown_path": "raw/huiji/stories/白_支线剧情.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/白_支线剧情.md"
+}

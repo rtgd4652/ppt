@@ -1,0 +1,23 @@
+{
+  "title": "珈儿/支线剧情",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%8F%88%E5%84%BF/%E6%94%AF%E7%BA%BF%E5%89%A7%E6%83%85",
+  "page_id": 7716,
+  "touched": "",
+  "last_sync": "2026-12-29T14:21:05.140Z",
+  "story_scope": "character_side_story",
+  "route": "珈儿",
+  "chapter": "珈儿个人支线",
+  "day": "完整支线",
+  "categories": [
+    "使用tbui时间轴的页面"
+  ],
+  "sections": [],
+  "choice_trees": [],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "保留页面中的对白、剧情段落与选择树；攻略条件不自动转化为人物事实。",
+  "manual_structure_reference": "支线剧情/神器使",
+  "raw_markdown_path": "raw/huiji/stories/珈儿_支线剧情.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/珈儿_支线剧情.md"
+}
