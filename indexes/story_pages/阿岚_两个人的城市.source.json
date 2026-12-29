@@ -1,0 +1,101 @@
+{
+  "title": "阿岚/两个人的城市",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E9%98%BF%E5%B2%9A/%E4%B8%A4%E4%B8%AA%E4%BA%BA%E7%9A%84%E5%9F%8E%E5%B8%82",
+  "page_id": 7468,
+  "touched": "",
+  "last_sync": "2026-12-29T14:39:22.648Z",
+  "story_scope": "character_ending",
+  "route": "飘零的自由者",
+  "chapter": "主线剧情 5",
+  "day": "最终日（两个人的城市·阿岚）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：总感觉有点恐怖……",
+      "character_count": 23
+    },
+    {
+      "level": 4,
+      "title": "选项：是很有灵魂的画作呢。",
+      "character_count": 465
+    },
+    {
+      "level": 4,
+      "title": "选项：陪阿岚欣赏古画",
+      "character_count": 10
+    },
+    {
+      "level": 4,
+      "title": "选项：陪阿岚欣赏很多古画",
+      "character_count": 765
+    },
+    {
+      "level": 4,
+      "title": "选项：不管发生什么，我都会一直陪着你。",
+      "character_count": 34
+    },
+    {
+      "level": 4,
+      "title": "选项：难过的话就哭出来吧。",
+      "character_count": 247
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "总感觉有点恐怖……",
+        "是很有灵魂的画作呢。"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "陪阿岚欣赏古画",
+        "陪阿岚欣赏很多古画"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "不管发生什么，我都会一直陪着你。",
+        "难过的话就哭出来吧。"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 3
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "《飘零的自由者》结局《两个人的城市》中与所选神器使共度最后一天的专属对白。",
+  "manual_structure_reference": "两个人的城市/剧情/最终日",
+  "raw_markdown_path": "raw/huiji/stories/阿岚_两个人的城市.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/阿岚_两个人的城市.md"
+}

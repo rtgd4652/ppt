@@ -1,0 +1,49 @@
+{
+  "title": "伊斯卡里奥/两个人的城市",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E4%BC%8A%E6%96%AF%E5%8D%A1%E9%87%8C%E5%A5%A5/%E4%B8%A4%E4%B8%AA%E4%BA%BA%E7%9A%84%E5%9F%8E%E5%B8%82",
+  "page_id": 7671,
+  "touched": "",
+  "last_sync": "2026-12-29T14:39:40.087Z",
+  "story_scope": "character_ending",
+  "route": "飘零的自由者",
+  "chapter": "主线剧情 5",
+  "day": "最终日（两个人的城市·伊斯卡里奥）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：请带我一起去吧",
+      "character_count": 154
+    },
+    {
+      "level": 4,
+      "title": "选项：我不想",
+      "character_count": 123
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "请带我一起去吧",
+        "我不想"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [],
+  "image_names": [],
+  "legacy_video_evidence": [],
+  "manual_structure_note": "《飘零的自由者》结局《两个人的城市》中与所选神器使共度最后一天的专属对白。",
+  "manual_structure_reference": "两个人的城市/剧情/最终日",
+  "raw_markdown_path": "raw/huiji/stories/伊斯卡里奥_两个人的城市.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/伊斯卡里奥_两个人的城市.md"
+}

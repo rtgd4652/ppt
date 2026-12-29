@@ -231,6 +231,21 @@ function inferStoryOptions(pageTitle) {
     };
   }
 
+  // 《飘零的自由者》结局“两个人的城市”各角色专属最终日。
+  const twoPersonCityMatch = pageTitle.match(/^(.+)\/两个人的城市$/u);
+  if (twoPersonCityMatch) {
+    const character = twoPersonCityMatch[1].trim();
+    return {
+      storyScope: "character_ending",
+      route: "飘零的自由者",
+      chapter: "主线剧情 5",
+      day: `最终日（两个人的城市·${character}）`,
+      legacyVideoEvidence: [],
+      manualStructureNote: "《飘零的自由者》结局《两个人的城市》中与所选神器使共度最后一天的专属对白。",
+      manualStructureReference: "两个人的城市/剧情/最终日",
+    };
+  }
+
   const pageContext = PAGE_CONTEXTS.get(pageTitle);
   const marker = "/剧情/";
   const markerIndex = pageTitle.indexOf(marker);
