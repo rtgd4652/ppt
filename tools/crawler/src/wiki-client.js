@@ -8,6 +8,8 @@ class WikiClient {
 
     this.browser = browser;
     this.apiEndpoint = options.apiEndpoint || DEFAULT_API_ENDPOINT;
+    this.wikiBaseUrl = options.wikiBaseUrl || "https://f7d.huijiwiki.com/wiki/";
+    this.apiGated = Boolean(options.preferWeb);
   }
 
   // 封装 MediaWiki API 请求。Collector 不允许直接拼 API，必须走这里。
@@ -36,7 +38,12 @@ class WikiClient {
   }
 
   // 获取单页完整信息：页面基础信息、分类、解析后的 HTML、链接和页面引用图片名。
+  // 当灰机 Wiki 对匿名 api.php 返回 huiji-gate-denied 时，自动切换为公开网页 DOM 读取模式。
   async get_page(title) {
+    if (this.apiGated) {
+      return this.#get_page_via_web(title);
+    }
+
     const info = await this.request({
       action: "query",
       prop: "info|categories",
@@ -44,6 +51,11 @@ class WikiClient {
       cllimit: "500",
       redirects: "1",
     });
+
+    if (info.error?.code === "huiji-gate-denied") {
+      this.apiGated = true;
+      return this.#get_page_via_web(title);
+    }
 
     const page = info.query?.pages?.[0];
     if (!page || page.missing) {
@@ -58,6 +70,11 @@ class WikiClient {
       disableeditsection: "1",
     });
 
+    if (parsed.error?.code === "huiji-gate-denied") {
+      this.apiGated = true;
+      return this.#get_page_via_web(title);
+    }
+
     const parse = parsed.parse;
 
     return {
@@ -65,7 +82,7 @@ class WikiClient {
       displayTitle: parse.displaytitle || parse.title || page.title,
       pageid: page.pageid,
       touched: page.touched,
-      sourceUrl: `https://f7d.huijiwiki.com/wiki/${encodeURIComponent(page.title).replace(/%20/g, "_")}`,
+      sourceUrl: `${this.wikiBaseUrl}${encodeURIComponent(page.title).replace(/%20/g, "_")}`,
       categories: (page.categories || []).map((item) => item.title.replace(/^分类:/, "")),
       html: parse.text || "",
       imageNames: parse.images || [],
@@ -74,6 +91,141 @@ class WikiClient {
       raw: {
         info,
         parsed,
+      },
+    };
+  }
+
+  // 直接打开公开 Wiki 网页并从渲染后的 DOM 提取正文与元数据（免登录灰机账号）。
+  async #get_page_via_web(title) {
+    const normalizedPath = String(title || "").trim().replace(/ /g, "_");
+    const targetUrl = `${this.wikiBaseUrl}${encodeURIComponent(normalizedPath).replace(/%2F/gi, "/")}`;
+
+    await this.browser.goto(targetUrl);
+    await this.browser.wait_ready({ settleMs: 1200 });
+
+    const extracted = await this.browser.page.evaluate(() => {
+      const mwConfig = window.mw && window.mw.config && typeof window.mw.config.get === "function"
+        ? window.mw.config
+        : null;
+
+      const wgPageName = mwConfig ? mwConfig.get("wgPageName") : "";
+      const wgTitle = mwConfig ? mwConfig.get("wgTitle") : "";
+      const wgArticleId = mwConfig ? Number(mwConfig.get("wgArticleId") || 0) : null;
+      const wgCategories = mwConfig ? mwConfig.get("wgCategories") || [] : [];
+      const firstHeadingEl = document.querySelector("#firstHeading");
+      const displayTitle = firstHeadingEl ? firstHeadingEl.textContent.trim() : "";
+
+      const noArticle = Boolean(document.querySelector(".noarticletext")) || (mwConfig && wgArticleId === 0);
+      const parserOutput =
+        document.querySelector("#mw-content-text .mw-parser-output") ||
+        document.querySelector("#mw-content-text");
+
+      if (noArticle) {
+        return {
+          missing: true,
+          blocked: false,
+          title: wgPageName ? wgPageName.replace(/_/g, " ") : displayTitle,
+          url: window.location.href,
+        };
+      }
+
+      if (!parserOutput) {
+        return {
+          missing: false,
+          blocked: true,
+          title: document.title || "",
+          preview: (document.body?.innerText || "").slice(0, 200),
+          url: window.location.href,
+        };
+      }
+
+      // 克隆 DOM 并移除编辑按钮，避免正文混入“[编辑]”标签。
+      const clone = parserOutput.cloneNode(true);
+      clone.querySelectorAll(".mw-editsection").forEach((el) => el.remove());
+
+      const linkSet = new Set();
+      clone.querySelectorAll('a[href^="/wiki/"]').forEach((a) => {
+        const href = a.getAttribute("href") || "";
+        const rawSlug = href.slice("/wiki/".length).split("#")[0].split("?")[0];
+        if (!rawSlug) return;
+        try {
+          const decoded = decodeURIComponent(rawSlug).replace(/_/g, " ");
+          if (!/^(特殊|Special|分类|Category|文件|File|模板|Template|帮助|Help|用户|User|讨论|Talk):/i.test(decoded)) {
+            linkSet.add(decoded);
+          }
+        } catch {
+          // 忽略非法编码链接
+        }
+      });
+
+      const imageSet = new Set();
+      clone.querySelectorAll("img").forEach((img) => {
+        const alt = (img.getAttribute("alt") || "").trim();
+        if (alt && /\.(png|jpe?g|gif|webp|svg)$/i.test(alt)) {
+          imageSet.add(alt);
+        }
+      });
+      clone.querySelectorAll('a[href*="/wiki/File:"], a[href*="/wiki/%E6%96%87%E4%BB%B6:"]').forEach((a) => {
+        const href = a.getAttribute("href") || "";
+        const rawSlug = href.slice("/wiki/".length).split("#")[0].split("?")[0];
+        try {
+          const decoded = decodeURIComponent(rawSlug).replace(/^(File|文件):/i, "").replace(/_/g, " ");
+          if (decoded) imageSet.add(decoded);
+        } catch {
+          // 忽略
+        }
+      });
+
+      const sections = [];
+      clone.querySelectorAll("h2, h3, h4").forEach((heading, idx) => {
+        const line = heading.textContent.trim();
+        if (!line) return;
+        sections.push({
+          index: String(idx + 1),
+          level: heading.tagName.slice(1),
+          line,
+        });
+      });
+
+      return {
+        missing: false,
+        title: (wgPageName || wgTitle || displayTitle).replace(/_/g, " "),
+        displayTitle: displayTitle || (wgPageName || wgTitle).replace(/_/g, " "),
+        pageid: wgArticleId || null,
+        touched: "",
+        sourceUrl: window.location.href,
+        categories: Array.isArray(wgCategories) ? wgCategories : [],
+        html: clone.innerHTML,
+        imageNames: Array.from(imageSet),
+        links: Array.from(linkSet).map((t) => ({ ns: 0, title: t })),
+        sections,
+      };
+    });
+
+    if (!extracted || extracted.blocked) {
+      throw new Error(
+        `页面加载受限（可能触发站点频率限制或临时验证）：${title} | 标题=${extracted?.title || ""} | 预览=${extracted?.preview || ""}`
+      );
+    }
+
+    if (extracted.missing) {
+      throw new Error(`页面不存在：${title}`);
+    }
+
+    return {
+      title: extracted.title || title,
+      displayTitle: extracted.displayTitle || extracted.title || title,
+      pageid: extracted.pageid,
+      touched: extracted.touched || "",
+      sourceUrl: extracted.sourceUrl || targetUrl,
+      categories: extracted.categories || [],
+      html: extracted.html || "",
+      imageNames: extracted.imageNames || [],
+      links: extracted.links || [],
+      sections: extracted.sections || [],
+      raw: {
+        mode: "web_dom",
+        url: extracted.sourceUrl || targetUrl,
       },
     };
   }
@@ -135,6 +287,24 @@ class WikiClient {
     }
 
     const images = [];
+    if (this.apiGated) {
+      for (const name of cleanNames) {
+        const clean = name.replace(/^(File|文件):/, "");
+        images.push({
+          title: `File:${clean}`,
+          name: clean,
+          file_page: `${this.wikiBaseUrl}${encodeURIComponent(`File:${clean}`).replace(/%20/g, "_")}`,
+          url: "",
+          mime: "",
+          size: null,
+          width: null,
+          height: null,
+          missing: false,
+        });
+      }
+      return images;
+    }
+
     for (const chunk of chunks) {
       const titles = chunk
         .map((name) => (name.startsWith("File:") || name.startsWith("文件:") ? name : `File:${name}`))
@@ -146,6 +316,11 @@ class WikiClient {
         titles,
         iiprop: "url|mime|size|dimensions",
       });
+
+      if (response.error?.code === "huiji-gate-denied") {
+        this.apiGated = true;
+        return this.get_image_info(cleanNames);
+      }
 
       for (const page of response.query?.pages || []) {
         const info = page.imageinfo?.[0];

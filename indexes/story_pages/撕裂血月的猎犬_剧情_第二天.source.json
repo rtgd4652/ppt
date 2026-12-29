@@ -1,0 +1,112 @@
+{
+  "title": "撕裂血月的猎犬/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%92%95%E8%A3%82%E8%A1%80%E6%9C%88%E7%9A%84%E7%8C%8E%E7%8A%AC/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 18642,
+  "touched": "",
+  "last_sync": "2026-12-29T13:09:55.254Z",
+  "story_scope": "main_story",
+  "route": "撕裂血月的猎犬",
+  "chapter": "主线剧情 8",
+  "day": "第二天",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：伊萨克很危险",
+      "character_count": 42
+    },
+    {
+      "level": 4,
+      "title": "选项：那孩子并不危险",
+      "character_count": 166
+    },
+    {
+      "level": 4,
+      "title": "选项：返回中央庭求助",
+      "character_count": 2845
+    },
+    {
+      "level": 4,
+      "title": "选项：直接阻止希罗",
+      "character_count": 2363
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战胜利",
+      "character_count": 616
+    },
+    {
+      "level": 4,
+      "title": "条件：剧情战失败",
+      "character_count": 2257
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "伊萨克很危险",
+        "那孩子并不危险"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "返回中央庭求助",
+        "直接阻止希罗"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "剧情战胜利",
+        "剧情战失败"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 2,
+      "parent_option": "直接阻止希罗",
+      "depth": 1,
+      "tree_index": 3
+    }
+  ],
+  "article_links": [
+    "撕裂血月的猎犬/剧情/第三天",
+    "撕裂血月的猎犬/剧情",
+    "守夜人/剧情/第一天",
+    "黄昏黎明/剧情/第一天",
+    "伊萨克",
+    "撕裂血月的猎犬/剧情/在城市中追查猎犬"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/撕裂血月的猎犬_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/撕裂血月的猎犬_剧情_第二天.md"
+}

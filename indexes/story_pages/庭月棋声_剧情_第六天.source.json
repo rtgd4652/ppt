@@ -1,0 +1,89 @@
+{
+  "title": "庭月棋声/剧情/第六天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E5%BA%AD%E6%9C%88%E6%A3%8B%E5%A3%B0/%E5%89%A7%E6%83%85/%E7%AC%AC%E5%85%AD%E5%A4%A9",
+  "page_id": 8877,
+  "touched": "",
+  "last_sync": "2026-12-29T13:11:35.435Z",
+  "story_scope": "main_story",
+  "route": "庭月棋声",
+  "chapter": "主线剧情 9",
+  "day": "第六天",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：指挥使（男）",
+      "character_count": 34
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使（女）",
+      "character_count": 1366
+    },
+    {
+      "level": 4,
+      "title": "选项：那就一起来拯救世界吧！",
+      "character_count": 290
+    },
+    {
+      "level": 4,
+      "title": "选项：还真是理想主义啊……",
+      "character_count": 6765
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使（男）",
+        "指挥使（女）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "那就一起来拯救世界吧！",
+        "还真是理想主义啊……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    }
+  ],
+  "article_links": [
+    "庭月棋声/剧情/第七天",
+    "庭月棋声/剧情",
+    "庭月棋声/剧情/第五天",
+    "赛哈姆"
+  ],
+  "image_names": [
+    "CG 139.png",
+    "Item event 085.png",
+    "Item event 086.png",
+    "Item event 087.png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/庭月棋声_剧情_第六天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/庭月棋声_剧情_第六天.md"
+}

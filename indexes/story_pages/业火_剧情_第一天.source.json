@@ -1,0 +1,187 @@
+{
+  "title": "业火/剧情/第一天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E4%B8%9A%E7%81%AB/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%80%E5%A4%A9",
+  "page_id": 15660,
+  "touched": "",
+  "last_sync": "2026-12-29T13:13:34.958Z",
+  "story_scope": "main_story",
+  "route": "般若之怒",
+  "chapter": "主线剧情 10",
+  "day": "第一天（业火）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：找到古书残页或完成后勤任务",
+      "character_count": 159
+    },
+    {
+      "level": 4,
+      "title": "选项：我们也是古街的一员",
+      "character_count": 26
+    },
+    {
+      "level": 4,
+      "title": "选项：这是指挥使的责任",
+      "character_count": 2240
+    },
+    {
+      "level": 4,
+      "title": "选项：放心吧，雯梓没事",
+      "character_count": 42
+    },
+    {
+      "level": 4,
+      "title": "选项：雯梓还在和敌人战斗",
+      "character_count": 613
+    },
+    {
+      "level": 4,
+      "title": "选项：既未找到古书残页又未能完成后勤任务",
+      "character_count": 5600
+    },
+    {
+      "level": 4,
+      "title": "选项：第二天找到古书残页或完成后勤任务",
+      "character_count": 51
+    },
+    {
+      "level": 4,
+      "title": "选项：营救全部同伴",
+      "character_count": 899
+    },
+    {
+      "level": 4,
+      "title": "选项：未能营救全部同伴",
+      "character_count": 205
+    },
+    {
+      "level": 4,
+      "title": "选项：继续行动",
+      "character_count": 89
+    },
+    {
+      "level": 4,
+      "title": "选项：就此放弃",
+      "character_count": 92
+    },
+    {
+      "level": 4,
+      "title": "选项：第二天既未找到古书残页又未能完成后勤任务",
+      "character_count": 485
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "找到古书残页或完成后勤任务",
+        "既未找到古书残页又未能完成后勤任务"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我们也是古街的一员",
+        "这是指挥使的责任"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "找到古书残页或完成后勤任务",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "放心吧，雯梓没事",
+        "雯梓还在和敌人战斗"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "找到古书残页或完成后勤任务",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "第二天找到古书残页或完成后勤任务",
+        "第二天既未找到古书残页又未能完成后勤任务"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "营救全部同伴",
+        "未能营救全部同伴"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "第二天找到古书残页或完成后勤任务",
+      "depth": 1,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "继续行动",
+        "就此放弃"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 5,
+      "parent_option": "未能营救全部同伴",
+      "depth": 2,
+      "tree_index": 6
+    }
+  ],
+  "article_links": [
+    "般若之怒/剧情/第二天",
+    "般若之怒/剧情",
+    "业火/剧情/最终日",
+    "业火/剧情/特殊灭世",
+    "业火/剧情/特殊灭世1"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/业火_剧情_第一天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/业火_剧情_第一天.md"
+}

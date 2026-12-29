@@ -1,0 +1,365 @@
+{
+  "title": "箱庭之钥/剧情/第四天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%AE%B1%E5%BA%AD%E4%B9%8B%E9%92%A5%2F%E5%89%A7%E6%83%85%2F%E7%AC%AC%E5%9B%9B%E5%A4%A9",
+  "page_id": 16173,
+  "touched": "2024-05-03T16:22:23Z",
+  "last_sync": "2026-12-29T12:54:24.321Z",
+  "story_scope": "main_story",
+  "route": "箱庭之钥",
+  "chapter": "主线剧情 11",
+  "day": "第四天",
+  "categories": [
+    "含有受损文件链接的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "条件：第五天选择伊斯卡里奥",
+      "character_count": 691
+    },
+    {
+      "level": 4,
+      "title": "选项：好吧……",
+      "character_count": 195
+    },
+    {
+      "level": 4,
+      "title": "选项：你应该不会拿去做坏事吧……",
+      "character_count": 2213
+    },
+    {
+      "level": 4,
+      "title": "选项：冷静点",
+      "character_count": 8
+    },
+    {
+      "level": 4,
+      "title": "选项：小声点",
+      "character_count": 625
+    },
+    {
+      "level": 4,
+      "title": "条件：第五天选择希罗",
+      "character_count": 5075
+    },
+    {
+      "level": 4,
+      "title": "选项：还给他",
+      "character_count": 4917
+    },
+    {
+      "level": 4,
+      "title": "选项：不还给他",
+      "character_count": 12523
+    },
+    {
+      "level": 4,
+      "title": "选项：……",
+      "character_count": 570
+    },
+    {
+      "level": 4,
+      "title": "选项：所谓的真相……",
+      "character_count": 2700
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 51
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 523
+    },
+    {
+      "level": 4,
+      "title": "选项：如果珈儿强行要走您也拦不住",
+      "character_count": 875
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 37
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 55
+    },
+    {
+      "level": 4,
+      "title": "选项：争取说服",
+      "character_count": 2146
+    },
+    {
+      "level": 4,
+      "title": "选项：你说什么呢，我们不是平等的同伴吗？",
+      "character_count": 327
+    },
+    {
+      "level": 4,
+      "title": "选项：请尽情依靠我吧。",
+      "character_count": 399
+    },
+    {
+      "level": 4,
+      "title": "条件：已解放中央城区",
+      "character_count": 0
+    },
+    {
+      "level": 4,
+      "title": "条件：未解放中央城区",
+      "character_count": 0
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "第五天选择伊斯卡里奥",
+        "第五天选择希罗"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "好吧……",
+        "你应该不会拿去做坏事吧……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "第五天选择伊斯卡里奥",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "冷静点",
+        "小声点"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "第五天选择伊斯卡里奥",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "还给他",
+        "不还给他"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "……",
+        "所谓的真相……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "如果珈儿强行要走您也拦不住",
+        "争取说服"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 7,
+      "parent_option": "如果珈儿强行要走您也拦不住",
+      "depth": 1,
+      "tree_index": 8
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "你说什么呢，我们不是平等的同伴吗？",
+        "请尽情依靠我吧。"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 9
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "state_condition",
+      "repeatable": false,
+      "options": [
+        "已解放中央城区",
+        "未解放中央城区"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 10
+    }
+  ],
+  "article_links": [
+    "「命剪」艾露比",
+    "「无头」阿岚",
+    "「死神」屠怯怯",
+    "「雷神」虎彻",
+    "「重装修女」瑟雷斯",
+    "「XIII」伊斯卡里奥",
+    "白夜之笼/剧情/第三天",
+    "神之一闪/剧情/第三天",
+    "神明坠落/剧情/第三天",
+    "箱庭之钥/剧情",
+    "箱庭之钥/剧情/第五天"
+  ],
+  "image_names": [
+    "Dialogue_icon_塞拉菲姆(黑影).png",
+    "Dialogue_icon_晏华(黑影).png",
+    "Dialogue_icon_指挥使.png",
+    "Dialogue_icon_.png",
+    "Dialogue_icon_伊斯卡里奥.png",
+    "Dialogue_icon_珈儿.png",
+    "手账CG_神之一闪.png",
+    "手账text_神之一闪.png",
+    "Dialogue_icon_希罗.png",
+    "Dialogue_icon_奥露西娅.png",
+    "Dialogue_icon_男10.png",
+    "Dialogue_icon_男2.png",
+    "Dialogue_icon_女4.png",
+    "Buliding_part_海湾侧城.png",
+    "Fight-level.png",
+    "Fight-level-none.png",
+    "Fight-boss-none.png",
+    "Monster_mini_icon_冥魂.png",
+    "Icon_Boss_style.png",
+    "Item_rare_无.png",
+    "Monster_mini_icon_α尘鱼.png",
+    "Monster_mini_icon_迷灯.png",
+    "Monster_mini_icon_冠女.png",
+    "Monster_mini_icon_裂晶花.png",
+    "Dialogue_icon_般若.png",
+    "Monster_mini_icon_泰坦.png",
+    "Monster_mini_icon_刀骸.png",
+    "Dialogue_icon_裂晶鸟.png",
+    "Dialogue_icon_艾露比.png",
+    "Char_mini_icon_「命剪」艾露比.png",
+    "Monster_mini_icon_机械怪物.png",
+    "Monster_mini_icon_殉道.png",
+    "Monster_mini_icon_黑魂.png",
+    "Char_mini_icon_「无头」阿岚.png",
+    "Monster_mini_icon_般若.png",
+    "Monster_mini_icon_雾生.png",
+    "Monster_mini_icon_聚晶鸟.png",
+    "Dialogue_icon_阿岚.png",
+    "Fight-boss.png",
+    "Char_mini_icon_「死神」屠怯怯.png",
+    "Monster_mini_icon_风镰.png",
+    "Monster_mini_icon_幻瞳.png",
+    "Dialogue_icon_屠怯怯.png",
+    "Dialogue_icon_赛斯.png",
+    "Buliding_part_旧城区.png",
+    "Dialogue_icon_格雷穆.png",
+    "Monster_mini_icon_鬼哭.png",
+    "Dialogue_icon_伊萨克.png",
+    "Char_mini_icon_「雷神」虎彻.png",
+    "Dialogue_icon_虎彻.png",
+    "Monster_mini_icon_蛮骨.png",
+    "Char_mini_icon_「重装修女」瑟雷斯.png",
+    "Monster_mini_icon_巨阙.png",
+    "Dialogue_icon_瑟雷斯.png",
+    "Char_mini_icon_「XIII」伊斯卡里奥.png",
+    "CG_125.png",
+    "CG_128.png",
+    "CG_129.png",
+    "CG_130.png",
+    "Mission_type_Side.png",
+    "CG_166.png",
+    "Dialogue_icon_乌鹭.png",
+    "Dialogue_icon_羽弥.png",
+    "Dialogue_icon_珈儿妈妈.png",
+    "CG_165.png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/箱庭之钥_剧情_第四天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/箱庭之钥_剧情_第四天.md"
+}

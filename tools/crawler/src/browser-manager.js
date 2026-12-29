@@ -59,26 +59,35 @@ class BrowserManager {
     this.#assertStarted();
 
     const timeout = options.timeout || this.timeout;
-    const settleMs = options.settleMs ?? 3000;
+    const settleMs = options.settleMs ?? 1500;
 
-    await this.page.waitForLoadState("domcontentloaded", { timeout }).catch(() => {});
-    await this.page.waitForLoadState("networkidle", { timeout }).catch(() => {});
+    await this.page.waitForLoadState("domcontentloaded", { timeout: Math.min(timeout, 30_000) }).catch(() => {});
+    await this.page.waitForLoadState("networkidle", { timeout: 6_000 }).catch(() => {});
 
     const deadline = Date.now() + timeout;
     while (Date.now() < deadline) {
+      const hasWikiContent = await this.page
+        .locator("#mw-content-text")
+        .first()
+        .isVisible({ timeout: 500 })
+        .catch(() => false);
+      if (hasWikiContent) {
+        break;
+      }
+
       const title = await this.page.title().catch(() => "");
       const bodyText = await this.page.locator("body").innerText({ timeout: 1000 }).catch(() => "");
       const stillChallenge =
         /just a moment/i.test(title) ||
-        /cloudflare/i.test(bodyText) ||
+        /cloudflare/i.test(title) ||
         /checking your browser/i.test(bodyText) ||
-        /请稍候|正在检查|验证/i.test(bodyText);
+        /确认您是真人|安全检查|正在检查您的浏览器/i.test(bodyText);
 
       if (!stillChallenge) {
         break;
       }
 
-      await this.page.waitForTimeout(2000);
+      await this.page.waitForTimeout(1500);
     }
 
     await this.page.waitForTimeout(settleMs);

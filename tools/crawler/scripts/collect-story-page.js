@@ -67,6 +67,65 @@ const PAGE_CONTEXTS = new Map([
   ["记忆的种子/剧情/最终日", { route: "飘零的自由者", chapter: "主线剧情 5", day: "最终日（记忆的种子）" }],
   ["两个人的城市/剧情/最终日", { route: "飘零的自由者", chapter: "主线剧情 5", day: "最终日（两个人的城市）" }],
   ["终结（飘零的自由者）/剧情/最终日", { route: "飘零的自由者", chapter: "主线剧情 5", day: "最终日（终结）" }],
+  // 主线剧情 6：护佑与毁灭的羽翼
+  ["纯白的救济/剧情/第四天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第四天（纯白的救济）" }],
+  ["纯白的救济/剧情/第三天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第三天（纯白的救济）" }],
+  ["纯白的救济/剧情/第二天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第二天（纯白的救济）" }],
+  ["纯白的救济/剧情/第一天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第一天（纯白的救济）" }],
+  ["纯白的救济/剧情/最终日", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "最终日（纯白的救济）" }],
+  ["漆黑的终音/剧情/第四天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第四天（漆黑的终音）" }],
+  ["漆黑的终音/剧情/第三天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第三天（漆黑的终音）" }],
+  ["漆黑的终音/剧情/第二天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第二天（漆黑的终音）" }],
+  ["漆黑的终音/剧情/第一天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第一天（漆黑的终音）" }],
+  ["漆黑的终音/剧情/最终日", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "最终日（漆黑的终音）" }],
+  ["折翼残响/剧情/第一天", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "第一天（折翼残响）" }],
+  ["折翼残响/剧情/最终日", { route: "护佑与毁灭的羽翼", chapter: "主线剧情 6", day: "最终日（折翼残响）" }],
+  // 主线剧情 7：育种者之章
+  ["庇护之树/剧情/第一天", { route: "育种者之章", chapter: "主线剧情 7", day: "第一天（庇护之树）" }],
+  ["庇护之树/剧情/最终日", { route: "育种者之章", chapter: "主线剧情 7", day: "最终日（庇护之树）" }],
+  ["神之嘲讽/剧情/第一天", { route: "育种者之章", chapter: "主线剧情 7", day: "第一天（神之嘲讽）" }],
+  ["神之嘲讽/剧情/最终日", { route: "育种者之章", chapter: "主线剧情 7", day: "最终日（神之嘲讽）" }],
+  // 主线剧情 8：撕裂血月的猎犬
+  ["黄昏黎明/剧情/第一天", { route: "撕裂血月的猎犬", chapter: "主线剧情 8", day: "第一天（黄昏黎明）" }],
+  ["守夜人/剧情/第一天", { route: "撕裂血月的猎犬", chapter: "主线剧情 8", day: "第一天（守夜人）" }],
+  ["黄昏的祈祷者/剧情/最终日", { route: "撕裂血月的猎犬", chapter: "主线剧情 8", day: "最终日（黄昏的祈祷者）" }],
+  ["黎明的见证者/剧情/最终日", { route: "撕裂血月的猎犬", chapter: "主线剧情 8", day: "最终日（黎明的见证者）" }],
+  ["守夜人/剧情/最终日", { route: "撕裂血月的猎犬", chapter: "主线剧情 8", day: "最终日（守夜人）" }],
+  ["子夜的毁灭者/剧情/没有完成任何任务/最终日", { route: "撕裂血月的猎犬", chapter: "主线剧情 8", day: "最终日（子夜的毁灭者）" }],
+  // 主线剧情 9：庭月棋声
+  ["没有你的世界/剧情/第一天", { route: "庭月棋声", chapter: "主线剧情 9", day: "第一天（没有你的世界）" }],
+  ["没有你的世界/剧情/最终日", { route: "庭月棋声", chapter: "主线剧情 9", day: "最终日（没有你的世界）" }],
+  ["紧紧相握的双手/剧情/第一天", { route: "庭月棋声", chapter: "主线剧情 9", day: "第一天（紧紧相握的双手）" }],
+  ["紧紧相握的双手/剧情/最终日", { route: "庭月棋声", chapter: "主线剧情 9", day: "最终日（紧紧相握的双手）" }],
+  ["觐见神明之人/剧情/第一天", { route: "庭月棋声", chapter: "主线剧情 9", day: "第一天（觐见神明之人）" }],
+  ["觐见神明之人/剧情/最终日", { route: "庭月棋声", chapter: "主线剧情 9", day: "最终日（觐见神明之人）" }],
+  // 主线剧情 10：般若之怒
+  ["轮回/剧情/第一天", { route: "般若之怒", chapter: "主线剧情 10", day: "第一天（轮回）" }],
+  ["轮回/剧情/最终日", { route: "般若之怒", chapter: "主线剧情 10", day: "最终日（轮回）" }],
+  ["业火/剧情/第一天", { route: "般若之怒", chapter: "主线剧情 10", day: "第一天（业火）" }],
+  ["业火/剧情/最终日", { route: "般若之怒", chapter: "主线剧情 10", day: "最终日（业火）" }],
+  ["轮回/剧情/特殊灭世", { route: "般若之怒", chapter: "主线剧情 10", day: "特殊灭世（轮回）" }],
+  ["业火/剧情/特殊灭世", { route: "般若之怒", chapter: "主线剧情 10", day: "特殊灭世（业火）" }],
+  ["业火/剧情/特殊灭世1", { route: "般若之怒", chapter: "主线剧情 10", day: "特殊灭世 1（业火）" }],
+  // “箱庭之钥”从第三天起分化为“神之一闪”“白夜之笼”“神明坠落”三条分支及各自终结线。
+  ["神之一闪/剧情/第三天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第三天（神之一闪）" }],
+  ["神之一闪/剧情/第二天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第二天（神之一闪）" }],
+  ["神之一闪/剧情/第一天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第一天（神之一闪）" }],
+  ["神之一闪/剧情/最终日", { route: "箱庭之钥", chapter: "主线剧情 11", day: "最终日（神之一闪）" }],
+  ["终结(神之一闪)/剧情/第一天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第一天（终结·神之一闪）" }],
+  ["终结(神之一闪)/剧情/最终日", { route: "箱庭之钥", chapter: "主线剧情 11", day: "最终日（终结·神之一闪）" }],
+  ["白夜之笼/剧情/第三天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第三天（白夜之笼）" }],
+  ["白夜之笼/剧情/第二天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第二天（白夜之笼）" }],
+  ["白夜之笼/剧情/第一天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第一天（白夜之笼）" }],
+  ["白夜之笼/剧情/最终日", { route: "箱庭之钥", chapter: "主线剧情 11", day: "最终日（白夜之笼）" }],
+  ["终结(白夜之笼)/剧情/第一天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第一天（终结·白夜之笼）" }],
+  ["终结(白夜之笼)/剧情/最终日", { route: "箱庭之钥", chapter: "主线剧情 11", day: "最终日（终结·白夜之笼）" }],
+  ["神明坠落/剧情/第三天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第三天（神明坠落）" }],
+  ["神明坠落/剧情/第二天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第二天（神明坠落）" }],
+  ["神明坠落/剧情/第一天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第一天（神明坠落）" }],
+  ["神明坠落/剧情/最终日", { route: "箱庭之钥", chapter: "主线剧情 11", day: "最终日（神明坠落）" }],
+  ["终结(神明坠落)/剧情/第一天", { route: "箱庭之钥", chapter: "主线剧情 11", day: "第一天（终结·神明坠落）" }],
+  ["终结(神明坠落)/剧情/最终日", { route: "箱庭之钥", chapter: "主线剧情 11", day: "最终日（终结·神明坠落）" }],
 ]);
 
 // 已确认章节归属的主线名称集中维护：采集器只写入已有人工作为依据的分类，
@@ -77,6 +136,12 @@ const ROUTE_CONTEXTS = new Map([
   ["避世的方舟", { chapter: "主线剧情 3" }],
   ["深渊的步伐", { chapter: "主线剧情 4" }],
   ["飘零的自由者", { chapter: "主线剧情 5" }],
+  ["护佑与毁灭的羽翼", { chapter: "主线剧情 6" }],
+  ["育种者之章", { chapter: "主线剧情 7" }],
+  ["撕裂血月的猎犬", { chapter: "主线剧情 8" }],
+  ["庭月棋声", { chapter: "主线剧情 9" }],
+  ["般若之怒", { chapter: "主线剧情 10" }],
+  ["箱庭之钥", { chapter: "主线剧情 11" }],
 ]);
 
 // 从标准“路线/剧情/阶段”页面名提取元数据，避免把第七天的标签错误复用到后续页面。
@@ -130,23 +195,35 @@ async function main() {
     await browser.wait_ready({ timeout: 60_000, settleMs: 1000 });
 
     const collector = new StoryCollector({
-      wikiClient: new WikiClient(browser),
+      wikiClient: new WikiClient(browser, { preferWeb: true }),
       storyParser: new StoryParser(),
       outputRoot: path.resolve(__dirname, "..", "..", "..", "knowledge"),
       rawRoot: path.resolve(__dirname, "..", "..", "..", "raw"),
       indexRoot: path.resolve(__dirname, "..", "..", "..", "indexes"),
     });
 
-    for (const title of titles) {
-      const result = await collector.collect_story_page(title, inferStoryOptions(title));
+    for (let i = 0; i < titles.length; i += 1) {
+      const title = titles[i];
+      try {
+        const result = await collector.collect_story_page(title, inferStoryOptions(title));
 
-      console.log("剧情 Wiki 页面采集完成。");
-      console.log(`标题：${result.title}`);
-      console.log(`章节数量：${result.sectionCount}`);
-      console.log(`页面链接数量：${result.linkCount}`);
-      console.log(`Raw Markdown：${result.rawMarkdownPath}`);
-      console.log(`Clean Markdown：${result.markdownPath}`);
-      console.log(`来源索引：${result.sourceIndexPath}`);
+        console.log("剧情 Wiki 页面采集完成。");
+        console.log(`标题：${result.title}`);
+        console.log(`章节数量：${result.sectionCount}`);
+        console.log(`页面链接数量：${result.linkCount}`);
+        console.log(`Raw Markdown：${result.rawMarkdownPath}`);
+        console.log(`Clean Markdown：${result.markdownPath}`);
+        console.log(`来源索引：${result.sourceIndexPath}`);
+        if (batchMode && i < titles.length - 1) {
+          await new Promise((resolve) => setTimeout(resolve, 2500));
+        }
+      } catch (err) {
+        if (batchMode && /页面不存在/.test(String(err.message || err))) {
+          console.warn(`跳过不存在的页面（红链）：${title}`);
+          continue;
+        }
+        throw err;
+      }
     }
   } finally {
     await browser.close();

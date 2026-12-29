@@ -1,0 +1,81 @@
+{
+  "title": "般若之怒/剧情/第五天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E8%88%AC%E8%8B%A5%E4%B9%8B%E6%80%92/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%BA%94%E5%A4%A9",
+  "page_id": 15470,
+  "touched": "",
+  "last_sync": "2026-12-29T13:12:53.707Z",
+  "story_scope": "main_story",
+  "route": "般若之怒",
+  "chapter": "主线剧情 10",
+  "day": "第五天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 43
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 981
+    },
+    {
+      "level": 4,
+      "title": "选项：告诉安托涅瓦",
+      "character_count": 240
+    },
+    {
+      "level": 4,
+      "title": "选项：还是不说了吧……",
+      "character_count": 704
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "告诉安托涅瓦",
+        "还是不说了吧……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 2
+    }
+  ],
+  "article_links": [
+    "般若之怒/剧情/第六天",
+    "般若之怒/剧情",
+    "般若之怒/剧情/第四天"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/般若之怒_剧情_第五天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/般若之怒_剧情_第五天.md"
+}

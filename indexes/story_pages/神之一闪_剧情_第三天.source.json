@@ -1,0 +1,312 @@
+{
+  "title": "神之一闪/剧情/第三天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%A5%9E%E4%B9%8B%E4%B8%80%E9%97%AA%2F%E5%89%A7%E6%83%85%2F%E7%AC%AC%E4%B8%89%E5%A4%A9",
+  "page_id": 17248,
+  "touched": "2024-05-03T16:25:29Z",
+  "last_sync": "2026-12-29T12:54:27.276Z",
+  "story_scope": "main_story",
+  "route": "箱庭之钥",
+  "chapter": "主线剧情 11",
+  "day": "第三天（神之一闪）",
+  "categories": [
+    "使用危险模板的页面"
+  ],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：解放中央城区",
+      "character_count": 41
+    },
+    {
+      "level": 4,
+      "title": "选项：已完成神之一闪与白夜之笼结局",
+      "character_count": 176
+    },
+    {
+      "level": 4,
+      "title": "选项：未完成前置结局",
+      "character_count": 1370
+    },
+    {
+      "level": 4,
+      "title": "选项：阻止怪物",
+      "character_count": 1830
+    },
+    {
+      "level": 4,
+      "title": "选项：我相信珈儿",
+      "character_count": 991
+    },
+    {
+      "level": 4,
+      "title": "选项：珈儿保持这样子就好",
+      "character_count": 153
+    },
+    {
+      "level": 4,
+      "title": "选项：我支持你！",
+      "character_count": 511
+    },
+    {
+      "level": 4,
+      "title": "选项：让珈儿使用增幅器",
+      "character_count": 446
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 30
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 614
+    },
+    {
+      "level": 4,
+      "title": "选项：暂时还需忍耐",
+      "character_count": 6
+    },
+    {
+      "level": 4,
+      "title": "选项：对怪物行为提前预警",
+      "character_count": 6
+    },
+    {
+      "level": 4,
+      "title": "选项：未解放中央城区",
+      "character_count": 245
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 642
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 2816
+    },
+    {
+      "level": 4,
+      "title": "选项：我相信珈儿",
+      "character_count": 905
+    },
+    {
+      "level": 4,
+      "title": "选项：珈儿保持这样子就好",
+      "character_count": 153
+    },
+    {
+      "level": 4,
+      "title": "选项：我支持你！",
+      "character_count": 511
+    },
+    {
+      "level": 4,
+      "title": "选项：让珈儿使用增幅器",
+      "character_count": 446
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 30
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 528
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "解放中央城区",
+        "未解放中央城区"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "已完成神之一闪与白夜之笼结局",
+        "未完成前置结局"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "解放中央城区",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "阻止怪物",
+        "暂时还需忍耐",
+        "对怪物行为提前预警"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "解放中央城区",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我相信珈儿",
+        "让珈儿使用增幅器"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 3,
+      "parent_option": "阻止怪物",
+      "depth": 2,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "珈儿保持这样子就好",
+        "我支持你！"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "我相信珈儿",
+      "depth": 3,
+      "tree_index": 5
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 4,
+      "parent_option": "让珈儿使用增幅器",
+      "depth": 3,
+      "tree_index": 6
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "未解放中央城区",
+      "depth": 1,
+      "tree_index": 7
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "我相信珈儿",
+        "让珈儿使用增幅器"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "未解放中央城区",
+      "depth": 1,
+      "tree_index": 8
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "珈儿保持这样子就好",
+        "我支持你！"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 8,
+      "parent_option": "我相信珈儿",
+      "depth": 2,
+      "tree_index": 9
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 8,
+      "parent_option": "让珈儿使用增幅器",
+      "depth": 2,
+      "tree_index": 10
+    }
+  ],
+  "article_links": [
+    "白夜之笼/剧情/第三天",
+    "神之一闪/剧情/第二天",
+    "神明坠落/剧情/第三天",
+    "箱庭之钥/剧情",
+    "箱庭之钥/剧情/第四天"
+  ],
+  "image_names": [
+    "Dialogue_icon_.png",
+    "Dialogue_icon_魔偶.png",
+    "Dialogue_icon_珈儿.png",
+    "Dialogue_icon_指挥使.png",
+    "Dialogue_icon_希罗.png",
+    "Dialogue_icon_雷切尔.png",
+    "Dialogue_icon_黑影人.png",
+    "Dialogue_icon_罗纳克.png",
+    "手账CG_神之一闪.png",
+    "手账text_神之一闪.png",
+    "Dialogue_icon_珈儿妈妈.png",
+    "Dialogue_icon_安.png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/神之一闪_剧情_第三天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/神之一闪_剧情_第三天.md"
+}

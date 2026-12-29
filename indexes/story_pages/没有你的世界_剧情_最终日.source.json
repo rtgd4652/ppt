@@ -1,0 +1,83 @@
+{
+  "title": "没有你的世界/剧情/最终日",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%B2%A1%E6%9C%89%E4%BD%A0%E7%9A%84%E4%B8%96%E7%95%8C/%E5%89%A7%E6%83%85/%E6%9C%80%E7%BB%88%E6%97%A5",
+  "page_id": 9000,
+  "touched": "",
+  "last_sync": "2026-12-29T13:12:12.163Z",
+  "story_scope": "main_story",
+  "route": "庭月棋声",
+  "chapter": "主线剧情 9",
+  "day": "最终日（没有你的世界）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：（战斗胜利）",
+      "character_count": 1193
+    },
+    {
+      "level": 4,
+      "title": "选项：（战斗胜利）",
+      "character_count": 12
+    },
+    {
+      "level": 4,
+      "title": "选项：（战斗失败）",
+      "character_count": 1221
+    },
+    {
+      "level": 4,
+      "title": "选项：（战斗失败）",
+      "character_count": 621
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "（战斗胜利）",
+        "（战斗失败）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "（战斗胜利）",
+        "（战斗失败）"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "（战斗胜利）",
+      "depth": 1,
+      "tree_index": 2
+    }
+  ],
+  "article_links": [
+    "没有你的世界/剧情/第一天",
+    "庭月棋声/剧情"
+  ],
+  "image_names": [
+    "CG 144.png",
+    "CG 146.png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/没有你的世界_剧情_最终日.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/没有你的世界_剧情_最终日.md"
+}

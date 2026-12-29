@@ -1,0 +1,188 @@
+{
+  "title": "白夜之笼/剧情/第二天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%99%BD%E5%A4%9C%E4%B9%8B%E7%AC%BC%2F%E5%89%A7%E6%83%85%2F%E7%AC%AC%E4%BA%8C%E5%A4%A9",
+  "page_id": 16178,
+  "touched": "2024-05-03T16:22:41Z",
+  "last_sync": "2026-12-29T12:54:39.899Z",
+  "story_scope": "main_story",
+  "route": "箱庭之钥",
+  "chapter": "主线剧情 11",
+  "day": "第二天（白夜之笼）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：救出安托涅瓦",
+      "character_count": 1246
+    },
+    {
+      "level": 4,
+      "title": "选项：神器附着？",
+      "character_count": 41
+    },
+    {
+      "level": 4,
+      "title": "选项：你的眼睛……",
+      "character_count": 575
+    },
+    {
+      "level": 4,
+      "title": "选项：什么时候才能见你？",
+      "character_count": 42
+    },
+    {
+      "level": 4,
+      "title": "选项：你真的没问题吗？",
+      "character_count": 307
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(男)",
+      "character_count": 34
+    },
+    {
+      "level": 4,
+      "title": "选项：指挥使(女)",
+      "character_count": 6883
+    },
+    {
+      "level": 4,
+      "title": "选项：完成晏华的任务",
+      "character_count": 0
+    },
+    {
+      "level": 4,
+      "title": "选项：未能完成晏华的任务",
+      "character_count": 0
+    },
+    {
+      "level": 4,
+      "title": "选项：未救出安托涅瓦",
+      "character_count": 3969
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "救出安托涅瓦",
+        "未救出安托涅瓦"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "神器附着？",
+        "你的眼睛……"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "救出安托涅瓦",
+      "depth": 1,
+      "tree_index": 2
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "什么时候才能见你？",
+        "你真的没问题吗？"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "救出安托涅瓦",
+      "depth": 1,
+      "tree_index": 3
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "指挥使(男)",
+        "指挥使(女)"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "救出安托涅瓦",
+      "depth": 1,
+      "tree_index": 4
+    },
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "完成晏华的任务",
+        "未能完成晏华的任务"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": 1,
+      "parent_option": "救出安托涅瓦",
+      "depth": 1,
+      "tree_index": 5
+    }
+  ],
+  "article_links": [
+    "白夜之笼/剧情/第一天",
+    "白夜之笼/剧情/第三天",
+    "神之一闪/剧情/第一天",
+    "箱庭之钥/剧情",
+    "终结(白夜之笼)/剧情/第一天"
+  ],
+  "image_names": [
+    "Dialogue_icon_塞拉菲姆(黑影).png",
+    "Dialogue_icon_指挥使.png",
+    "Dialogue_icon_.png",
+    "CG_171_影像记录.png",
+    "Dialogue_icon_晏华.png",
+    "CG_171.png",
+    "手账CG_白夜之笼.png",
+    "手账text_白夜之笼.png",
+    "Mission_type_Main.png",
+    "Dialogue_icon_弗兰克丽丝.png",
+    "Dialogue_icon_钟函谷.png",
+    "Dialogue_icon_丽.png",
+    "Dialogue_icon_赛斯.png",
+    "Dialogue_icon_维尔特.png",
+    "Dialogue_icon_雷切尔.png",
+    "Dialogue_icon_蕾娜.png",
+    "Dialogue_icon_薇拉.png",
+    "Dialogue_icon_珈儿.png",
+    "Dialogue_icon_爱缪莎.png",
+    "Dialogue_icon_奥露西娅.png",
+    "Dialogue_icon_希罗.png",
+    "CG_162.png",
+    "Dialogue_icon_罗纳克.png",
+    "Dialogue_icon_芙罗拉.png",
+    "Dialogue_icon_达尔维拉.png",
+    "Dialogue_icon_安托涅瓦.png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/白夜之笼_剧情_第二天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/白夜之笼_剧情_第二天.md"
+}

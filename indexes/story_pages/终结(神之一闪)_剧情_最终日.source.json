@@ -1,0 +1,65 @@
+{
+  "title": "终结(神之一闪)/剧情/最终日",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E7%BB%88%E7%BB%93(%E7%A5%9E%E4%B9%8B%E4%B8%80%E9%97%AA)%2F%E5%89%A7%E6%83%85%2F%E6%9C%80%E7%BB%88%E6%97%A5",
+  "page_id": 16429,
+  "touched": "2023-04-19T16:02:36Z",
+  "last_sync": "2026-12-29T12:54:32.672Z",
+  "story_scope": "main_story",
+  "route": "箱庭之钥",
+  "chapter": "主线剧情 11",
+  "day": "最终日（终结·神之一闪）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：不放弃",
+      "character_count": 116
+    },
+    {
+      "level": 4,
+      "title": "选项：放弃吧",
+      "character_count": 322
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "不放弃",
+        "放弃吧"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [
+    "箱庭之钥/剧情",
+    "终结(神之一闪)/剧情/第一天"
+  ],
+  "image_names": [
+    "Dialogue_icon_.png",
+    "Dialogue_icon_希罗.png",
+    "Dialogue_icon_珈儿.png",
+    "Dialogue_icon_指挥使.png",
+    "Dialogue_icon_奥露西娅.png",
+    "Dialogue_icon_罗纳克.png",
+    "Dialogue_icon_芙罗拉.png",
+    "Dialogue_icon_达尔维拉.png",
+    "CG_12.png",
+    "Dialogue_icon_塞拉菲姆(黑影).png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/终结(神之一闪)_剧情_最终日.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/终结(神之一闪)_剧情_最终日.md"
+}

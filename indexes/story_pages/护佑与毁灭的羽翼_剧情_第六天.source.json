@@ -1,0 +1,60 @@
+{
+  "title": "护佑与毁灭的羽翼/剧情/第六天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E6%8A%A4%E4%BD%91%E4%B8%8E%E6%AF%81%E7%81%AD%E7%9A%84%E7%BE%BD%E7%BF%BC%2F%E5%89%A7%E6%83%85%2F%E7%AC%AC%E5%85%AD%E5%A4%A9",
+  "page_id": 19208,
+  "touched": "2024-05-03T16:26:18Z",
+  "last_sync": "2026-12-29T13:04:54.333Z",
+  "story_scope": "main_story",
+  "route": "护佑与毁灭的羽翼",
+  "chapter": "主线剧情 6",
+  "day": "第六天",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：在第六天结束前，点海底研究所",
+      "character_count": 613
+    },
+    {
+      "level": 4,
+      "title": "选项：未在第六天结束前，点海底研究所",
+      "character_count": 90
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "在第六天结束前，点海底研究所",
+        "未在第六天结束前，点海底研究所"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [
+    "护佑与毁灭的羽翼/剧情",
+    "护佑与毁灭的羽翼/剧情/第七天",
+    "护佑与毁灭的羽翼/剧情/第五天"
+  ],
+  "image_names": [
+    "Dialogue_icon_雷切尔.png",
+    "Dialogue_icon_.png",
+    "Dialogue_icon_羽弥.png",
+    "Dialogue_icon_指挥使.png"
+  ],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/护佑与毁灭的羽翼_剧情_第六天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/护佑与毁灭的羽翼_剧情_第六天.md"
+}

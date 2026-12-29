@@ -1,0 +1,56 @@
+{
+  "title": "黄昏黎明/剧情/第一天",
+  "source_url": "https://f7d.huijiwiki.com/wiki/%E9%BB%84%E6%98%8F%E9%BB%8E%E6%98%8E/%E5%89%A7%E6%83%85/%E7%AC%AC%E4%B8%80%E5%A4%A9",
+  "page_id": 18638,
+  "touched": "",
+  "last_sync": "2026-12-29T13:10:00.667Z",
+  "story_scope": "main_story",
+  "route": "撕裂血月的猎犬",
+  "chapter": "主线剧情 8",
+  "day": "第一天（黄昏黎明）",
+  "categories": [],
+  "sections": [
+    {
+      "level": 4,
+      "title": "选项：成功找到伊萨克",
+      "character_count": 0
+    },
+    {
+      "level": 4,
+      "title": "选项：未能找到伊萨克",
+      "character_count": 0
+    }
+  ],
+  "choice_trees": [
+    {
+      "source_structure": "html_tab",
+      "branch_type": "player_or_dialogue_choice",
+      "repeatable": false,
+      "options": [
+        "成功找到伊萨克",
+        "未能找到伊萨克"
+      ],
+      "exit_option": "",
+      "has_shared_continuation": false,
+      "extraction_status": "parsed_from_html_tab",
+      "parent_tree_index": null,
+      "parent_option": "",
+      "depth": 0,
+      "tree_index": 1
+    }
+  ],
+  "article_links": [
+    "撕裂血月的猎犬/剧情/第二天",
+    "撕裂血月的猎犬/剧情",
+    "黄昏的祈祷者/剧情/最终日",
+    "黎明的见证者/剧情/最终日"
+  ],
+  "image_names": [],
+  "legacy_video_evidence": [
+    "Bilibili BV17M4y1w7rr：仅保留为既有补充记录，不作为正文主来源"
+  ],
+  "manual_structure_note": "",
+  "manual_structure_reference": "",
+  "raw_markdown_path": "raw/huiji/stories/黄昏黎明_剧情_第一天.raw.md",
+  "clean_markdown_path": "knowledge/story/pages/黄昏黎明_剧情_第一天.md"
+}
